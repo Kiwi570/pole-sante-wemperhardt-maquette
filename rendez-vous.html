@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prendre rendez-vous et venir au Pôle Santé Wemperhardt</title>
+<meta name="description" content="Secrétariat au +352 20 33 15 97, du lundi au vendredi de 8 h 30 à 18 h. 28, Op der Haart, Wemperhardt, au 1er étage du Shopping Center Massen.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://pole-sante-wemperhardt-maquette.vercel.app/rendez-vous">
+<style>:root{--fond:#F7F4EF;--texte:#1F2B2F;--voile-fond:#386662;--ouverture-fond:#F7F4EF;--menu-fond:#F7F4EF}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/fraunces-soft.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F7F4EF">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pôle Santé Wemperhardt">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Prendre rendez-vous et venir au Pôle Santé Wemperhardt">
+<meta property="og:description" content="Secrétariat au +352 20 33 15 97, du lundi au vendredi de 8 h 30 à 18 h. 28, Op der Haart, Wemperhardt, au 1er étage du Shopping Center Massen.">
+<meta property="og:url" content="https://pole-sante-wemperhardt-maquette.vercel.app/rendez-vous">
+<meta property="og:image" content="https://pole-sante-wemperhardt-maquette.vercel.app/assets/partage/rendez-vous-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Michèle Heusdens, secrétaire médicale du Pôle Santé">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Pôle Santé Wemperhardt","url":"https://pole-sante-wemperhardt-maquette.vercel.app/","telephone":"+35220331597","email":"pole.sante.w@gmail.com","description":"Centre médical et paramédical pluridisciplinaire, au 1er étage du Shopping Center Massen à Wemperhardt. Consultations au cabinet ou à domicile, uniquement sur rendez-vous.","address":{"@type":"PostalAddress","streetAddress":"28, Op der Haart","addressLocality":"Wemperhardt","addressCountry":"LU"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"18:00"}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="72" height="72"><span data-voile-libelle>Rendez-vous et accès</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-objet" data-ouverture-objet><svg class="embleme embleme--intro" viewBox="225 125 500 500" aria-hidden="true" focusable="false"><g transform="translate(4 5)" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><circle class="embleme-cercle" cx="475" cy="370" r="232" stroke-width="9" pathLength="1"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M402 352 C356 318 336 284 344 254 C352 222 384 204 418 210 C440 214 456 228 503 280"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M478 246 C496 228 520 212 552 214 C592 218 614 252 606 292 C601 318 586 332 509 402"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M304 413 C350 381 432 374 474 402 C488 412 496 424 500 438"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M407 436 L468 468 L612 410 C634 402 650 428 628 448 C624 452 618 455 612 458 L436 545 L334 491"/></g></svg></div>
+  <p class="ouverture-nom">Pôle Santé <span>Wemperhardt</span></p>
+  <p class="ouverture-ligne">Centre médical et paramédical</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Pôle Santé Wemperhardt, accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><b>Pôle Santé</b><small>Wemperhardt</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/le-pole" data-libelle="Le pôle">Le pôle</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous et accès" aria-current="page">Rendez-vous et accès</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-tel" href="tel:+35220331597" aria-label="Appeler Secrétariat +352 20 33 15 97"><span class="tel">+352 20 33 15 97</span></a>
+      <a class="bouton" href="/rendez-vous" data-libelle="Rendez-vous et accès" aria-current="page">Prendre rendez-vous</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/professionnels" class="menu-lien" data-libelle="Professionnels">Professionnels</a></li><li style="--i:2"><a href="/le-pole" class="menu-lien" data-libelle="Le pôle">Le pôle</a></li><li style="--i:3"><a href="/rendez-vous" class="menu-lien" data-libelle="Rendez-vous et accès" aria-current="page">Rendez-vous et accès</a></li></ul>
+  <p><a class="bouton" href="tel:+35220331597">Appeler <span class="tel">+352 20 33 15 97</span></a></p>
+  <p class="menu-infos">Du lundi au vendredi, 8 h 30 – 18 h<br>Urgences : 112</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="rdv-tete" id="debut">
+  <div class="conteneur rdv-tete-grille">
+    <div class="rdv-tete-texte">
+      <p class="surtitre">Secrétariat du Pôle Santé</p>
+      <h1 class="titre-l rdv-h1" data-anime="gsap"><span class="hl-m"><span class="hl">Prendre rendez-vous</span></span></h1>
+      <a class="numero" href="tel:+35220331597" data-action-principale data-numero data-effet="numero" aria-label="Appeler le secrétariat au +352 20 33 15 97"><span class="numero-chiffre">+</span><span class="numero-chiffre">3</span><span class="numero-chiffre">5</span><span class="numero-chiffre">2</span><span class="numero-espace"> </span><span class="numero-chiffre">2</span><span class="numero-chiffre">0</span><span class="numero-espace"> </span><span class="numero-chiffre">3</span><span class="numero-chiffre">3</span><span class="numero-espace"> </span><span class="numero-chiffre">1</span><span class="numero-chiffre">5</span><span class="numero-espace"> </span><span class="numero-chiffre">9</span><span class="numero-chiffre">7</span></a>
+      <p class="chapo masque-ecran-bas" data-anime="gsap">Michèle Heusdens répond du lundi au vendredi, de 8 h 30 à 18 h, et vous oriente vers le bon professionnel.</p>
+      <p class="statut hero-statut" data-statut data-info-cle data-anime="gsap"><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Secrétariat : du lundi au vendredi, 8 h 30 – 18 h</span></p>
+    </div>
+    <div class="rdv-tete-visuel">
+      <figure class="media rdv-tete-media" data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:55% 30%">
+  <picture>
+    <img src="/assets/images/secretariat-800.webp" srcset="/assets/images/secretariat-480.webp 480w, /assets/images/secretariat-800.webp 800w" sizes="(max-width: 760px) 70vw, 34vw" alt="Michèle Heusdens, secrétaire médicale, à son bureau" width="800" height="1000" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="media-legende">Michèle Heusdens, secrétaire médicale</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="qui" id="qui-appeler">
+  <div class="conteneur qui-grille">
+    <div class="qui-tete">
+      <p class="surtitre">Qui appeler ?</p>
+      <h2 class="titre-l" data-anime="lignes">Choisissez <em>un professionnel.</em></h2>
+      <p class="chapo">Chaque professionnel a sa façon de prendre rendez-vous : le pôle vous montre la bonne.</p>
+      <div class="qui-liste" role="group" aria-label="Professionnel" data-qui-liste>
+        <button type="button" class="qui-nom" data-pro="evangelia-gkiougki" aria-pressed="false"><span>Dr Evangelia Gkiougki</span><small>Pédiatre</small></button><button type="button" class="qui-nom" data-pro="danute-paulauskaite" aria-pressed="false"><span>Danute Paulauskaite</span><small>Ergothérapeute</small></button><button type="button" class="qui-nom" data-pro="virgile-halbardier" aria-pressed="false"><span>Virgile Halbardier</span><small>Kinésithérapeute</small></button><button type="button" class="qui-nom" data-pro="celine-baltaci" aria-pressed="false"><span>Céline Baltaci</span><small>Psychologue clinicienne</small></button><button type="button" class="qui-nom" data-pro="thierry-paquay" aria-pressed="false"><span>Thierry Paquay</span><small>Ostéopathe</small></button><button type="button" class="qui-nom" data-pro="nadia-bastos" aria-pressed="false"><span>Nadia Bastos</span><small>Sage-femme</small></button><button type="button" class="qui-nom" data-pro="enaelle-graff" aria-pressed="false"><span>Enaelle Graff</span><small>Psychomotricienne</small></button><button type="button" class="qui-nom" data-pro="daria-bojanic" aria-pressed="false"><span>Daria Bojanic</span><small>Diététicienne</small></button><button type="button" class="qui-nom" data-pro="benedicte-devillers" aria-pressed="false"><span>Bénédicte Devillers</span><small>Pédicure spécialisée</small></button><button type="button" class="qui-nom" data-pro="brithany-lormiez" aria-pressed="false"><span>Brithany Lormiez</span><small>Diététicienne</small></button><button type="button" class="qui-nom" data-pro="alina-kholchenko" aria-pressed="false"><span>Alina Kholchenko</span><small>Psychologue pour enfants</small></button><button type="button" class="qui-nom" data-pro="sarah-ramos" aria-pressed="false"><span>Sarah Ramos</span><small>Sexologue</small></button>
+      </div>
+    </div>
+    <div class="aiguillage" data-aiguillage data-effet="aiguillage" aria-live="polite">
+      <div class="aiguillage-vide" data-aiguillage-vide>
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 7"/><path d="M40 62 L55 76 L82 46" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <p>Choisissez un nom dans la liste.</p>
+      </div>
+      <article class="aiguillage-carte" data-carte-pro="evangelia-gkiougki" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/evangelia-gkiougki-300.webp" srcset="/assets/images/evangelia-gkiougki-300.webp 300w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="300" height="400" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Pédiatre</p>
+          <h3 class="fiche-nom">Dr Evangelia Gkiougki</h3>
+          <p class="aiguillage-consigne">Ses rendez-vous se prennent par le secrétariat.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+35220331597"><span class="moyen-pic" aria-hidden="true">☏</span>Via le secrétariat</a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="evangelia-gkiougki">Ou demandez à être rappelé</a></p>
+        </div>
+      </article><article class="aiguillage-carte" data-carte-pro="danute-paulauskaite" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:58% 35%">
+  <picture>
+    <img src="/assets/images/danute-paulauskaite-800.webp" srcset="/assets/images/danute-paulauskaite-400.webp 400w, /assets/images/danute-paulauskaite-800.webp 800w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Ergothérapeute</p>
+          <h3 class="fiche-nom">Danute Paulauskaite</h3>
+          <p class="aiguillage-consigne">Appelez directement sa ligne.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+352621794611" aria-label="Appeler Danute Paulauskaite : +352 621 794 611"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 621 794 611</span></a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="danute-paulauskaite">Ou demandez à être rappelé</a></p>
+        </div>
+      </article><article class="aiguillage-carte" data-carte-pro="virgile-halbardier" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:51% 32%">
+  <picture>
+    <img src="/assets/images/virgile-halbardier-800.webp" srcset="/assets/images/virgile-halbardier-400.webp 400w, /assets/images/virgile-halbardier-800.webp 800w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Kinésithérapeute</p>
+          <h3 class="fiche-nom">Virgile Halbardier</h3>
+          <p class="aiguillage-consigne">Appelez directement sa ligne. Ou réservez en ligne sur Doctena.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+352661470869" aria-label="Appeler Virgile Halbardier : +352 661 470 869"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 661 470 869</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/kinesitherapeute/virgile-halbardier-2155728#26405" target="_blank" rel="noopener" aria-label="Rendez-vous en ligne sur Doctena, Virgile Halbardier (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>Rendez-vous en ligne sur Doctena</a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="virgile-halbardier">Ou demandez à être rappelé</a></p>
+        </div>
+      </article><article class="aiguillage-carte" data-carte-pro="celine-baltaci" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:54% 32%">
+  <picture>
+    <img src="/assets/images/celine-baltaci-800.webp" srcset="/assets/images/celine-baltaci-400.webp 400w, /assets/images/celine-baltaci-800.webp 800w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Psychologue clinicienne</p>
+          <h3 class="fiche-nom">Céline Baltaci</h3>
+          <p class="aiguillage-consigne">Appelez directement sa ligne. Ou réservez en ligne sur Doctena.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+352661465347" aria-label="Appeler Céline Baltaci : +352 661 465 347"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 661 465 347</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/psychologue-clinicien/celine-baltaci-1889417#24310" target="_blank" rel="noopener" aria-label="Rendez-vous en ligne sur Doctena, Céline Baltaci (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>Rendez-vous en ligne sur Doctena</a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="celine-baltaci">Ou demandez à être rappelé</a></p>
+        </div>
+      </article><article class="aiguillage-carte" data-carte-pro="thierry-paquay" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:48% 30%">
+  <picture>
+    <img src="/assets/images/thierry-paquay-800.webp" srcset="/assets/images/thierry-paquay-400.webp 400w, /assets/images/thierry-paquay-800.webp 800w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="800" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Ostéopathe</p>
+          <h3 class="fiche-nom">Thierry Paquay</h3>
+          <p class="aiguillage-consigne">Appelez directement sa ligne.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+352661189407" aria-label="Appeler Thierry Paquay : +352 661 189 407"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 661 189 407</span></a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="thierry-paquay">Ou demandez à être rappelé</a></p>
+        </div>
+      </article><article class="aiguillage-carte" data-carte-pro="nadia-bastos" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:57% 32%">
+  <picture>
+    <img src="/assets/images/nadia-bastos-800.webp" srcset="/assets/images/nadia-bastos-400.webp 400w, /assets/images/nadia-bastos-800.webp 800w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Sage-femme</p>
+          <h3 class="fiche-nom">Nadia Bastos</h3>
+          <p class="aiguillage-consigne">Appelez directement sa ligne.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+352691339272" aria-label="Appeler Nadia Bastos : +352 691 339 272"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 691 339 272</span></a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="nadia-bastos">Ou demandez à être rappelé</a></p>
+        </div>
+      </article><article class="aiguillage-carte" data-carte-pro="enaelle-graff" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:52% 35%">
+  <picture>
+    <img src="/assets/images/enaelle-graff-800.webp" srcset="/assets/images/enaelle-graff-400.webp 400w, /assets/images/enaelle-graff-800.webp 800w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="800" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Psychomotricienne</p>
+          <h3 class="fiche-nom">Enaelle Graff</h3>
+          <p class="aiguillage-consigne">Appelez directement sa ligne.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+32475297571" aria-label="Appeler Enaelle Graff : +32 475 29 75 71"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+32 475 29 75 71</span></a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="enaelle-graff">Ou demandez à être rappelé</a></p>
+        </div>
+      </article><article class="aiguillage-carte" data-carte-pro="daria-bojanic" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:59% 30%">
+  <picture>
+    <img src="/assets/images/daria-bojanic-800.webp" srcset="/assets/images/daria-bojanic-400.webp 400w, /assets/images/daria-bojanic-800.webp 800w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Diététicienne</p>
+          <h3 class="fiche-nom">Daria Bojanic</h3>
+          <p class="aiguillage-consigne">Appelez directement sa ligne.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+352621408267" aria-label="Appeler Daria Bojanic : +352 621 408 267"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 621 408 267</span></a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="daria-bojanic">Ou demandez à être rappelé</a></p>
+        </div>
+      </article><article class="aiguillage-carte" data-carte-pro="benedicte-devillers" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:48% 38%">
+  <picture>
+    <img src="/assets/images/benedicte-devillers-640.webp" srcset="/assets/images/benedicte-devillers-400.webp 400w, /assets/images/benedicte-devillers-640.webp 640w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="640" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Pédicure spécialisée</p>
+          <h3 class="fiche-nom">Bénédicte Devillers</h3>
+          <p class="aiguillage-consigne">Appelez directement sa ligne.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+352621520878" aria-label="Appeler Bénédicte Devillers : +352 621 520 878"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 621 520 878</span></a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="benedicte-devillers">Ou demandez à être rappelé</a></p>
+        </div>
+      </article><article class="aiguillage-carte" data-carte-pro="brithany-lormiez" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:53% 33%">
+  <picture>
+    <img src="/assets/images/brithany-lormiez-800.webp" srcset="/assets/images/brithany-lormiez-400.webp 400w, /assets/images/brithany-lormiez-800.webp 800w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Diététicienne</p>
+          <h3 class="fiche-nom">Brithany Lormiez</h3>
+          <p class="aiguillage-consigne">Appelez directement sa ligne. Ou réservez en ligne sur Doctena.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+32491256598" aria-label="Appeler Brithany Lormiez : +32 491 25 65 98"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+32 491 25 65 98</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/dieteticien/brithany-lormiez-1960269#24697" target="_blank" rel="noopener" aria-label="Rendez-vous en ligne sur Doctena, Brithany Lormiez (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>Rendez-vous en ligne sur Doctena</a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="brithany-lormiez">Ou demandez à être rappelé</a></p>
+        </div>
+      </article><article class="aiguillage-carte" data-carte-pro="alina-kholchenko" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:57% 25%">
+  <picture>
+    <img src="/assets/images/alina-kholchenko-680.webp" srcset="/assets/images/alina-kholchenko-400.webp 400w, /assets/images/alina-kholchenko-680.webp 680w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="680" height="907" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Psychologue pour enfants</p>
+          <h3 class="fiche-nom">Alina Kholchenko</h3>
+          <p class="aiguillage-consigne">Ses rendez-vous se prennent par le secrétariat. Ou réservez en ligne sur Doctena.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+35220331597"><span class="moyen-pic" aria-hidden="true">☏</span>Via le secrétariat</a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/psychologue/alina-kholchenko-2099388#25674" target="_blank" rel="noopener" aria-label="Rendez-vous en ligne sur Doctena, Alina Kholchenko (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>Rendez-vous en ligne sur Doctena</a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="alina-kholchenko">Ou demandez à être rappelé</a></p>
+        </div>
+      </article><article class="aiguillage-carte" data-carte-pro="sarah-ramos" hidden>
+        <figure class="media aiguillage-media" style="--cadrage:47% 30%">
+  <picture>
+    <img src="/assets/images/sarah-ramos-800.webp" srcset="/assets/images/sarah-ramos-400.webp 400w, /assets/images/sarah-ramos-800.webp 800w" sizes="(max-width: 760px) 30vw, 160px" alt="" width="800" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="fiche-metier">Sexologue</p>
+          <h3 class="fiche-nom">Sarah Ramos</h3>
+          <p class="aiguillage-consigne">Appelez directement sa ligne. Ou réservez en ligne sur Doctena.</p>
+          <p class="fiche-moyens"><a class="moyen" href="tel:+352691540088" aria-label="Appeler Sarah Ramos : +352 691 540 088"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 691 540 088</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/psychologue/sarah-ramos-2118826#26054" target="_blank" rel="noopener" aria-label="Rendez-vous en ligne sur Doctena, Sarah Ramos (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>Rendez-vous en ligne sur Doctena</a></p>
+          <p><a class="lien-fort" href="#rappel" data-rappel-pro="sarah-ramos">Ou demandez à être rappelé</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="rappel" id="rappel">
+  <div class="conteneur rappel-grille">
+    <div class="rappel-tete">
+      <p class="surtitre">Demande de rappel</p>
+      <h2 class="titre-l" data-anime="lignes">Être rappelé par le secrétariat</h2>
+      <p class="chapo">Laissez votre numéro : le secrétariat vous rappelle pendant ses heures d&#39;ouverture.</p>
+      <svg class="rappel-dessin" viewBox="0 0 160 160" aria-hidden="true" data-fx="trace" data-visuel fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M52 34 L66 34 L74 58 L62 68 C70 86 84 100 102 108 L112 96 L136 104 L136 118 C136 126 130 132 122 132 C78 130 40 92 38 48 C38 40 44 34 52 34 Z"/><path d="M104 22 C124 24 138 38 140 58"/><path d="M100 40 C112 42 120 50 122 62"/></svg>
+    </div>
+    <form class="formulaire carte-form" data-formulaire action="#" novalidate>
+      <div class="champs-2">
+        <div class="champ"><label for="r-prenom">Prénom</label><input id="r-prenom" name="prenom" autocomplete="given-name" required></div>
+        <div class="champ"><label for="r-nom">Nom</label><input id="r-nom" name="nom" autocomplete="family-name" required></div>
+      </div>
+      <div class="champ"><label for="r-tel">Téléphone</label><input id="r-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="champ"><label for="r-pro">Professionnel souhaité</label>
+        <select id="r-pro" name="pro"><option value="">Je ne sais pas encore</option><option value="evangelia-gkiougki">Dr Evangelia Gkiougki · Pédiatre</option><option value="danute-paulauskaite">Danute Paulauskaite · Ergothérapeute</option><option value="virgile-halbardier">Virgile Halbardier · Kinésithérapeute</option><option value="celine-baltaci">Céline Baltaci · Psychologue clinicienne</option><option value="thierry-paquay">Thierry Paquay · Ostéopathe</option><option value="nadia-bastos">Nadia Bastos · Sage-femme</option><option value="enaelle-graff">Enaelle Graff · Psychomotricienne</option><option value="daria-bojanic">Daria Bojanic · Diététicienne</option><option value="benedicte-devillers">Bénédicte Devillers · Pédicure spécialisée</option><option value="brithany-lormiez">Brithany Lormiez · Diététicienne</option><option value="alina-kholchenko">Alina Kholchenko · Psychologue pour enfants</option><option value="sarah-ramos">Sarah Ramos · Sexologue</option></select></div>
+      <fieldset class="champ choix">
+        <legend>Moment préféré pour le rappel</legend>
+        <label><input type="radio" name="moment" value="matin"> Le matin</label>
+        <label><input type="radio" name="moment" value="apres-midi"> L&#39;après-midi</label>
+        <label><input type="radio" name="moment" value="indifferent" checked> Peu importe</label>
+      </fieldset>
+      <div class="champ"><label for="r-message">Message (facultatif)</label><textarea id="r-message" name="message" rows="3" aria-describedby="r-aide"></textarea><p class="aide" id="r-aide">Merci de ne pas détailler ici de motif médical.</p></div>
+      <p class="mention-donnees">Vos coordonnées servent seulement à vous rappeler. Politique de confidentialité : à compléter.</p>
+      <button type="submit" class="bouton">Demander un rappel</button>
+      <p class="aide">Formulaire de démonstration : rien n&#39;est envoyé.</p>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<section class="horaires" id="horaires">
+  <div class="conteneur horaires-grille">
+    <div>
+      <p class="surtitre">Horaires</p>
+      <h2 class="titre-l" data-anime="lignes">Quand appeler</h2>
+      <dl class="horaires-liste">
+        <dt>Secrétariat téléphonique</dt>
+        <dd><span>Du lundi au vendredi</span> <strong>8 h 30 – 18 h</strong></dd>
+      </dl>
+      <p>Le week-end : le secrétariat reprend le lundi à 8 h 30.</p>
+      <p>Consultations uniquement sur rendez-vous, selon les disponibilités de chaque professionnel.</p>
+    </div>
+    <div class="journee" data-journee role="img" aria-label="Journée du secrétariat, de minuit à minuit, avec l&#39;heure actuelle à Wemperhardt">
+      <div class="journee-cadran">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><circle class="journee-fond" cx="100" cy="100" r="80" pathLength="1"/><circle class="journee-plage" cx="100" cy="100" r="80" pathLength="1"/></svg>
+        <span class="journee-aiguille" data-journee-aiguille data-effet="journee" aria-hidden="true"></span>
+        <p class="journee-heure" data-journee-heure aria-hidden="true">--:--</p>
+        <span class="journee-repere journee-repere--0" aria-hidden="true">0 h</span><span class="journee-repere journee-repere--6" aria-hidden="true">6 h</span><span class="journee-repere journee-repere--12" aria-hidden="true">12 h</span><span class="journee-repere journee-repere--18" aria-hidden="true">18 h</span>
+      </div>
+      <div class="urgence-carte">
+        <p class="urgence-112" aria-hidden="true">112</p>
+        <p><strong>En cas d&#39;urgence</strong><br>Appelez le 112, jour et nuit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="acces" id="acces">
+  <div class="conteneur acces-grille">
+    <div class="acces-texte">
+      <p class="surtitre">Accès</p>
+      <h2 class="titre-l" data-anime="lignes">28, Op der Haart <em>Wemperhardt</em></h2>
+      <p class="chapo">Au 1er étage au-dessus du Shopping Center Massen. Entrée distincte à côté de la station-service Aral, ascenseur extérieur, parking gratuit à chaque entrée de la galerie.</p>
+      <p class="acces-actions">
+        <a class="bouton" href="https://www.google.com/maps/search/?api=1&amp;query=28%20Op%20der%20Haart%20Wemperhardt%20Luxembourg" target="_blank" rel="noopener">Itinéraire <span class="visuellement-cache">(s&#39;ouvre dans un nouvel onglet)</span></a>
+        <a class="bouton bouton--contour" href="tel:+35220331597"><span class="tel">+352 20 33 15 97</span></a>
+      </p>
+      <p class="acces-email">E-mail : <a href="mailto:pole.sante.w@gmail.com">pole.sante.w@gmail.com</a></p>
+    </div>
+    <div class="acces-visuels">
+      <figure class="media acces-entree" data-fx="parallaxe" style="--cadrage:44% 40%">
+  <picture>
+    <img src="/assets/images/entree-800.webp" srcset="/assets/images/entree-480.webp 480w, /assets/images/entree-800.webp 800w" sizes="(max-width: 760px) 56vw, 26vw" alt="L&#39;entrée du Pôle Santé : enseignes du pôle et du laboratoire Ketterthill, plaques gravées et escalier vers le 1er étage" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <a class="acces-plan" href="/assets/images/plan-acces-960.webp" target="_blank" rel="noopener" data-sans-transition>
+        <figure class="media acces-plan-media" data-fx="vitesse" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/plan-acces-960.webp" srcset="/assets/images/plan-acces-480.webp 480w, /assets/images/plan-acces-960.webp 960w" sizes="(max-width: 760px) 40vw, 16vw" alt="Affiche du plan d&#39;accès du Pôle Santé avec QR code pour l&#39;itinéraire" width="960" height="1358" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Ouvrir le plan d&#39;accès <span class="visuellement-cache">(s&#39;ouvre dans un nouvel onglet)</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <div class="conteneur appel-grille">
+    <div class="appel-embleme" data-effet="coeur-trace"><svg class="embleme embleme--appel" viewBox="225 125 500 500" aria-hidden="true" focusable="false"><g transform="translate(4 5)" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><circle class="embleme-cercle" cx="475" cy="370" r="232" stroke-width="9" pathLength="1"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M402 352 C356 318 336 284 344 254 C352 222 384 204 418 210 C440 214 456 228 503 280"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M478 246 C496 228 520 212 552 214 C592 218 614 252 606 292 C601 318 586 332 509 402"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M304 413 C350 381 432 374 474 402 C488 412 496 424 500 438"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M407 436 L468 468 L612 410 C634 402 650 428 628 448 C624 452 618 455 612 458 L436 545 L334 491"/></g></svg></div>
+    <div class="appel-texte">
+      <p class="surtitre surtitre--clair">Une question, un rendez-vous ?</p>
+      <h2 class="appel-titre" data-anime="lignes">Le secrétariat <em>vous répond.</em></h2>
+      <p class="appel-chapo">Michèle Heusdens vous oriente vers le bon professionnel et prend les rendez-vous de la pédiatre et de la psychologue pour enfants.</p>
+      <p class="appel-actions">
+        <a class="bouton bouton--clair" href="tel:+35220331597" data-survol="magnetique">Appeler <span class="tel">+352 20 33 15 97</span></a>
+        <a href="/professionnels" class="bouton bouton--contour-clair" data-libelle="Professionnels">Trouver un professionnel</a>
+      </p>
+      <p class="statut statut--clair" data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Secrétariat : du lundi au vendredi, 8 h 30 – 18 h</span></p>
+      <p class="appel-urgence"><span class="appel-112" aria-hidden="true">112</span>En cas d&#39;urgence, appelez le 112.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-logo"><img src="/assets/images/logo.svg" alt="" width="48" height="48"><span><b>Pôle Santé</b> Wemperhardt</span></p>
+      <p>28, Op der Haart · Wemperhardt<br>1er étage au-dessus du Shopping Center Massen</p>
+      <p><a href="tel:+35220331597"><span class="tel">+352 20 33 15 97</span></a><br><a href="mailto:pole.sante.w@gmail.com">pole.sante.w@gmail.com</a></p>
+    </div>
+    <div>
+      <p class="pied-titre">Secrétariat</p>
+      <p>Du lundi au vendredi, 8 h 30 – 18 h<br>Uniquement sur rendez-vous</p>
+      <p class="pied-urgence">Urgences : 112</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/le-pole" data-libelle="Le pôle">Le pôle</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous et accès" aria-current="page">Rendez-vous et accès</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Pratique</p>
+      <ul>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=28%20Op%20der%20Haart%20Wemperhardt%20Luxembourg" target="_blank" rel="noopener">Itinéraire <span class="visuellement-cache">(s&#39;ouvre dans un nouvel onglet)</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales · à compléter<span class="pied-sep" aria-hidden="true"> · </span><br class="pied-br">Politique de confidentialité · à compléter</p>
+    <p>Maquette de présentation : formulaires simulés, rien n&#39;est envoyé.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+35220331597">Appeler</a>
+  <a class="bouton" href="/rendez-vous" data-libelle="Rendez-vous et accès">Rendez-vous</a>
+</div>
+<script type="application/json" id="donnees-horaires">{"fuseau":"Europe/Luxembourg","semaine":{"1":[["08:30","18:00"]],"2":[["08:30","18:00"]],"3":[["08:30","18:00"]],"4":[["08:30","18:00"]],"5":[["08:30","18:00"]]},"feries":["2026-12-25","2026-12-26","2027-01-01","2027-03-29","2027-05-01","2027-05-06","2027-05-09","2027-05-17","2027-06-23","2027-08-15","2027-11-01","2027-12-25","2027-12-26"],"textes":{"statutOuvert":"Secrétariat joignable maintenant","statutJusqua":"jusqu'à {heure}","statutBientot":"Secrétariat joignable encore {minutes} min","statutDemain":"Secrétariat joignable demain dès {heure}","statutJour":"Secrétariat joignable {jour} dès {heure}","statutPlusTard":"Secrétariat joignable aujourd'hui dès {heure}","jours":"dimanche,lundi,mardi,mercredi,jeudi,vendredi,samedi"}}</script>
+</body>
+</html>

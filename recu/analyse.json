@@ -1,0 +1,1345 @@
+{
+ "dossier": "/Users/paul/Downloads/pole-sante-wemperhardt-recu",
+ "date": "2026-12-01T15:43:56.926Z",
+ "detection": "Vision (macOS) + mesures sharp",
+ "planches": [
+  "planche.jpg"
+ ],
+ "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+ "doublons": [],
+ "images": [
+  {
+   "fichier": "acces.jpg",
+   "nom": "acces",
+   "drapeau": "produit",
+   "largeur": 2000,
+   "hauteur": 1333,
+   "ratio": "3:2",
+   "ratio_valeur": 1.5,
+   "orientation": "paysage",
+   "format": "jpeg",
+   "poids": 126302,
+   "transparence": false,
+   "sujet": {
+    "x": 7.4,
+    "y": 63.2,
+    "l": 80.9,
+    "h": 29.4,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    42,
+    78
+   ],
+   "cadrage_css": "42% 78%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.79,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "gauche",
+     "score": 0.62,
+     "ton": "clair",
+     "recouvre_sujet": 0.24
+    },
+    {
+     "cote": "droite",
+     "score": 0.42,
+     "ton": "clair",
+     "recouvre_sujet": 0.21
+    },
+    {
+     "cote": "bas",
+     "score": 0.22,
+     "ton": "clair",
+     "recouvre_sujet": 0.64
+    }
+   ],
+   "qualite": {
+    "nettete": 42.1,
+    "bruit": 0.06,
+    "compression": 1.35,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "124029c9d6c9d252",
+   "drapeaux": [
+    "produit",
+    "calme haut"
+   ]
+  },
+  {
+   "fichier": "secretariat.jpg",
+   "nom": "secretariat",
+   "drapeau": "produit",
+   "largeur": 1331,
+   "hauteur": 2000,
+   "ratio": "2:3",
+   "ratio_valeur": 0.666,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 124496,
+   "transparence": false,
+   "sujet": {
+    "x": 22.6,
+    "y": 8.1,
+    "l": 64.5,
+    "h": 56.6,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    55,
+    32
+   ],
+   "cadrage_css": "55% 32%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.69,
+     "ton": "sombre",
+     "recouvre_sujet": 0.25
+    },
+    {
+     "cote": "bas",
+     "score": 0.59,
+     "ton": "sombre",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "droite",
+     "score": 0.56,
+     "ton": "sombre",
+     "recouvre_sujet": 0.38
+    },
+    {
+     "cote": "haut",
+     "score": 0.47,
+     "ton": "sombre",
+     "recouvre_sujet": 0.5
+    }
+   ],
+   "qualite": {
+    "nettete": 7.1,
+    "bruit": 0.18,
+    "compression": 0.77,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "faf8f89a1b27f179",
+   "drapeaux": [
+    "produit",
+    "visage",
+    "calme gauche"
+   ]
+  },
+  {
+   "fichier": "acces-2.png",
+   "nom": "acces-2",
+   "drapeau": "produit",
+   "largeur": 1414,
+   "hauteur": 2000,
+   "ratio": "0.71",
+   "ratio_valeur": 0.707,
+   "orientation": "portrait",
+   "format": "png",
+   "poids": 870137,
+   "transparence": true,
+   "sujet": {
+    "x": 10.6,
+    "y": 6.6,
+    "l": 89.3,
+    "h": 89.9,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    46,
+    40
+   ],
+   "cadrage_css": "46% 40%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0,
+     "ton": "clair",
+     "recouvre_sujet": 0.66
+    },
+    {
+     "cote": "droite",
+     "score": 0,
+     "ton": "clair",
+     "recouvre_sujet": 0.9
+    },
+    {
+     "cote": "haut",
+     "score": 0,
+     "ton": "clair",
+     "recouvre_sujet": 0.72
+    },
+    {
+     "cote": "bas",
+     "score": 0,
+     "ton": "clair",
+     "recouvre_sujet": 0.8
+    }
+   ],
+   "qualite": {
+    "nettete": 74.4,
+    "bruit": 0.28,
+    "compression": 1,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": {
+    "niveau": "document",
+    "a_verifier": true,
+    "texte": "Plan d'accès · du Pôle Santé · Scannez · le QR code · pour l'itinéraire · Comment nous trouver? · 28, Op der Haart, · Wemperhardt · Au ler étage au dessus du · ",
+    "blocs": 16,
+    "surface": 24.4,
+    "details": [
+     {
+      "texte": "Plan d'accès",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "du Pôle Santé",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Scannez",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "le QR code",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "pour l'itinéraire",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Comment nous trouver?",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "28, Op der Haart,",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Wemperhardt",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Au ler étage au dessus du",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Shopping Center Massen",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Entrée distincte à côté",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "de la station-service Aral",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "433914225492f672",
+   "drapeaux": [
+    "produit",
+    "document lisible"
+   ]
+  },
+  {
+   "fichier": "osteopathe-thierry-paquay.jpg",
+   "nom": "osteopathe-thierry-paquay",
+   "drapeau": "produit",
+   "largeur": 1533,
+   "hauteur": 2000,
+   "ratio": "3:4",
+   "ratio_valeur": 0.767,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 177397,
+   "transparence": false,
+   "sujet": {
+    "x": 19.6,
+    "y": 3.6,
+    "l": 79.4,
+    "h": 65.1,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    59,
+    38
+   ],
+   "cadrage_css": "59% 38%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.57,
+     "ton": "sombre",
+     "recouvre_sujet": 0.08
+    },
+    {
+     "cote": "droite",
+     "score": 0.48,
+     "ton": "sombre",
+     "recouvre_sujet": 0.63
+    },
+    {
+     "cote": "gauche",
+     "score": 0.44,
+     "ton": "moyen",
+     "recouvre_sujet": 0.33
+    },
+    {
+     "cote": "haut",
+     "score": 0.28,
+     "ton": "moyen",
+     "recouvre_sujet": 0.71
+    }
+   ],
+   "qualite": {
+    "nettete": 9.6,
+    "bruit": 0.36,
+    "compression": 0.98,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "0f1a99999232393d",
+   "drapeaux": [
+    "produit",
+    "visage"
+   ]
+  },
+  {
+   "fichier": "bienvenue-pole-sante-wemperhardt.jpg",
+   "nom": "bienvenue-pole-sante-wemperhardt",
+   "drapeau": "produit",
+   "largeur": 2000,
+   "hauteur": 1295,
+   "ratio": "1.54",
+   "ratio_valeur": 1.544,
+   "orientation": "paysage",
+   "format": "jpeg",
+   "poids": 301577,
+   "transparence": false,
+   "sujet": {
+    "x": 14.2,
+    "y": 26,
+    "l": 73.6,
+    "h": 73.1,
+    "source": "corps"
+   },
+   "visages": 8,
+   "cadrage": [
+    51,
+    46
+   ],
+   "cadrage_css": "51% 46%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.17,
+     "ton": "clair",
+     "recouvre_sujet": 0.19
+    },
+    {
+     "cote": "gauche",
+     "score": 0.03,
+     "ton": "moyen",
+     "recouvre_sujet": 0.47
+    },
+    {
+     "cote": "droite",
+     "score": 0.02,
+     "ton": "moyen",
+     "recouvre_sujet": 0.51
+    },
+    {
+     "cote": "bas",
+     "score": 0,
+     "ton": "moyen",
+     "recouvre_sujet": 0.72
+    }
+   ],
+   "qualite": {
+    "nettete": 29.1,
+    "bruit": 0.45,
+    "compression": 1.19,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": {
+    "niveau": "marque",
+    "a_verifier": true,
+    "texte": "PÔLE SANTÉ · WEMPERHARDT · 91+382120331597 · HEDICVrE? · KE LICKI LIFE",
+    "blocs": 5,
+    "surface": 1.9,
+    "details": [
+     {
+      "texte": "PÔLE SANTÉ",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "WEMPERHARDT",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "91+382120331597",
+      "niveau": "marque"
+     },
+     {
+      "texte": "HEDICVrE?",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "KE LICKI LIFE",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "d2ca8633939b8bb2",
+   "drapeaux": [
+    "produit",
+    "8 visages",
+    "filigrane ou marque"
+   ]
+  },
+  {
+   "fichier": "professionnels-sante.jpg",
+   "nom": "professionnels-sante",
+   "drapeau": "produit",
+   "largeur": 1353,
+   "hauteur": 2000,
+   "ratio": "2:3",
+   "ratio_valeur": 0.677,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 169345,
+   "transparence": false,
+   "sujet": {
+    "x": 4.5,
+    "y": 5.7,
+    "l": 93.3,
+    "h": 67.4,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    51,
+    42
+   ],
+   "cadrage_css": "51% 42%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.62,
+     "ton": "sombre",
+     "recouvre_sujet": 0.22
+    },
+    {
+     "cote": "droite",
+     "score": 0.35,
+     "ton": "sombre",
+     "recouvre_sujet": 0.64
+    },
+    {
+     "cote": "gauche",
+     "score": 0.32,
+     "ton": "moyen",
+     "recouvre_sujet": 0.6
+    },
+    {
+     "cote": "haut",
+     "score": 0.23,
+     "ton": "moyen",
+     "recouvre_sujet": 0.78
+    }
+   ],
+   "qualite": {
+    "nettete": 8.1,
+    "bruit": 0.32,
+    "compression": 0.97,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "9894988c923729db",
+   "drapeaux": [
+    "produit",
+    "visage"
+   ]
+  },
+  {
+   "fichier": "osteopathe-thierry-paquay-2.jpg",
+   "nom": "osteopathe-thierry-paquay-2",
+   "drapeau": "produit",
+   "largeur": 1618,
+   "hauteur": 2000,
+   "ratio": "4:5",
+   "ratio_valeur": 0.809,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 247431,
+   "transparence": false,
+   "sujet": {
+    "x": 22.3,
+    "y": 8,
+    "l": 70.2,
+    "h": 60.6,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    57,
+    40
+   ],
+   "cadrage_css": "57% 40%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.45,
+     "ton": "clair",
+     "recouvre_sujet": 0.27
+    },
+    {
+     "cote": "droite",
+     "score": 0.44,
+     "ton": "clair",
+     "recouvre_sujet": 0.49
+    },
+    {
+     "cote": "haut",
+     "score": 0.44,
+     "ton": "clair",
+     "recouvre_sujet": 0.54
+    },
+    {
+     "cote": "bas",
+     "score": 0.37,
+     "ton": "moyen",
+     "recouvre_sujet": 0.07
+    }
+   ],
+   "qualite": {
+    "nettete": 16.7,
+    "bruit": 0.41,
+    "compression": 0.89,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "a54e4e9e1f191d10",
+   "drapeaux": [
+    "produit",
+    "visage"
+   ]
+  },
+  {
+   "fichier": "professionnels-sante-2.jpg",
+   "nom": "professionnels-sante-2",
+   "drapeau": "produit",
+   "largeur": 1298,
+   "hauteur": 2000,
+   "ratio": "0.65",
+   "ratio_valeur": 0.649,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 161915,
+   "transparence": false,
+   "sujet": {
+    "x": 16.1,
+    "y": 11.1,
+    "l": 75.2,
+    "h": 52.2,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    54,
+    39
+   ],
+   "cadrage_css": "54% 39%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.69,
+     "ton": "sombre",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "haut",
+     "score": 0.49,
+     "ton": "clair",
+     "recouvre_sujet": 0.51
+    },
+    {
+     "cote": "gauche",
+     "score": 0.46,
+     "ton": "moyen",
+     "recouvre_sujet": 0.31
+    },
+    {
+     "cote": "droite",
+     "score": 0.38,
+     "ton": "sombre",
+     "recouvre_sujet": 0.41
+    }
+   ],
+   "qualite": {
+    "nettete": 12,
+    "bruit": 0.39,
+    "compression": 0.93,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "000d169a0f644906",
+   "drapeaux": [
+    "produit",
+    "visage",
+    "calme bas"
+   ]
+  },
+  {
+   "fichier": "professionnels-sante-3.jpg",
+   "nom": "professionnels-sante-3",
+   "drapeau": "produit",
+   "largeur": 1534,
+   "hauteur": 2000,
+   "ratio": "3:4",
+   "ratio_valeur": 0.767,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 183861,
+   "transparence": false,
+   "sujet": {
+    "x": 9.9,
+    "y": 3.2,
+    "l": 90.1,
+    "h": 78,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    58,
+    45
+   ],
+   "cadrage_css": "58% 45%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.36,
+     "ton": "clair",
+     "recouvre_sujet": 0.59
+    },
+    {
+     "cote": "bas",
+     "score": 0.35,
+     "ton": "moyen",
+     "recouvre_sujet": 0.42
+    },
+    {
+     "cote": "haut",
+     "score": 0.23,
+     "ton": "moyen",
+     "recouvre_sujet": 0.82
+    },
+    {
+     "cote": "droite",
+     "score": 0.21,
+     "ton": "moyen",
+     "recouvre_sujet": 0.78
+    }
+   ],
+   "qualite": {
+    "nettete": 7.3,
+    "bruit": 0.3,
+    "compression": 0.74,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "463939161746ce43",
+   "drapeaux": [
+    "produit",
+    "visage"
+   ]
+  },
+  {
+   "fichier": "pedicure-specialisee-benedicte-devillers.jpg",
+   "nom": "pedicure-specialisee-benedicte-devillers",
+   "drapeau": "produit",
+   "largeur": 1523,
+   "hauteur": 2000,
+   "ratio": "3:4",
+   "ratio_valeur": 0.762,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 222993,
+   "transparence": false,
+   "sujet": {
+    "x": 18.8,
+    "y": 11.5,
+    "l": 69.3,
+    "h": 56.4,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    53,
+    42
+   ],
+   "cadrage_css": "53% 42%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.44,
+     "ton": "sombre",
+     "recouvre_sujet": 0.06
+    },
+    {
+     "cote": "droite",
+     "score": 0.38,
+     "ton": "clair",
+     "recouvre_sujet": 0.4
+    },
+    {
+     "cote": "gauche",
+     "score": 0.35,
+     "ton": "sombre",
+     "recouvre_sujet": 0.3
+    },
+    {
+     "cote": "haut",
+     "score": 0.31,
+     "ton": "moyen",
+     "recouvre_sujet": 0.47
+    }
+   ],
+   "qualite": {
+    "nettete": 11.7,
+    "bruit": 0.33,
+    "compression": 0.85,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "adadbfb696b6f7b3",
+   "drapeaux": [
+    "produit",
+    "visage"
+   ]
+  },
+  {
+   "fichier": "pedicure-specialisee-benedicte-devillers-2.jpg",
+   "nom": "pedicure-specialisee-benedicte-devillers-2",
+   "drapeau": "produit",
+   "largeur": 1136,
+   "hauteur": 1385,
+   "ratio": "0.82",
+   "ratio_valeur": 0.82,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 104174,
+   "transparence": false,
+   "sujet": {
+    "x": 16.3,
+    "y": 2.6,
+    "l": 60.9,
+    "h": 53.3,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    47,
+    31
+   ],
+   "cadrage_css": "47% 31%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.41,
+     "ton": "moyen",
+     "recouvre_sujet": 0.56
+    },
+    {
+     "cote": "droite",
+     "score": 0.38,
+     "ton": "moyen",
+     "recouvre_sujet": 0.23
+    },
+    {
+     "cote": "gauche",
+     "score": 0.25,
+     "ton": "moyen",
+     "recouvre_sujet": 0.32
+    },
+    {
+     "cote": "bas",
+     "score": 0.2,
+     "ton": "moyen",
+     "recouvre_sujet": 0
+    }
+   ],
+   "qualite": {
+    "nettete": 20.7,
+    "bruit": 0.56,
+    "compression": 1.36,
+    "faible": true,
+    "raisons": [
+     "1136 px de large"
+    ]
+   },
+   "lisible": false,
+   "empreinte": "c995b5adb5b5b4c4",
+   "drapeaux": [
+    "produit",
+    "visage",
+    "petite"
+   ]
+  },
+  {
+   "fichier": "professionnels-sante-4.jpg",
+   "nom": "professionnels-sante-4",
+   "drapeau": "produit",
+   "largeur": 1272,
+   "hauteur": 1229,
+   "ratio": "1.03",
+   "ratio_valeur": 1.035,
+   "orientation": "carre",
+   "format": "jpeg",
+   "poids": 261820,
+   "transparence": false,
+   "sujet": {
+    "x": 15.1,
+    "y": 0,
+    "l": 66.7,
+    "h": 73.6,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    48,
+    36
+   ],
+   "cadrage_css": "48% 36%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.48,
+     "ton": "sombre",
+     "recouvre_sujet": 0.16
+    },
+    {
+     "cote": "gauche",
+     "score": 0.43,
+     "ton": "clair",
+     "recouvre_sujet": 0.46
+    },
+    {
+     "cote": "droite",
+     "score": 0.41,
+     "ton": "moyen",
+     "recouvre_sujet": 0.4
+    },
+    {
+     "cote": "haut",
+     "score": 0.4,
+     "ton": "clair",
+     "recouvre_sujet": 0.67
+    }
+   ],
+   "qualite": {
+    "nettete": 10,
+    "bruit": 0.25,
+    "compression": 0.92,
+    "faible": true,
+    "raisons": [
+     "1272 px de large"
+    ]
+   },
+   "lisible": false,
+   "empreinte": "4d4f4f4d17332b17",
+   "drapeaux": [
+    "produit",
+    "visage",
+    "petite"
+   ]
+  },
+  {
+   "fichier": "osteopathe-thierry-paquay-3.jpg",
+   "nom": "osteopathe-thierry-paquay-3",
+   "drapeau": "produit",
+   "largeur": 1198,
+   "hauteur": 1073,
+   "ratio": "1.12",
+   "ratio_valeur": 1.116,
+   "orientation": "paysage",
+   "format": "jpeg",
+   "poids": 347913,
+   "transparence": false,
+   "sujet": {
+    "x": 9.9,
+    "y": 0,
+    "l": 84.7,
+    "h": 100,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    52,
+    48
+   ],
+   "cadrage_css": "52% 48%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.4,
+     "ton": "moyen",
+     "recouvre_sujet": 0.85
+    },
+    {
+     "cote": "droite",
+     "score": 0.37,
+     "ton": "sombre",
+     "recouvre_sujet": 0.87
+    },
+    {
+     "cote": "gauche",
+     "score": 0.34,
+     "ton": "moyen",
+     "recouvre_sujet": 0.75
+    },
+    {
+     "cote": "bas",
+     "score": 0.27,
+     "ton": "sombre",
+     "recouvre_sujet": 0.85
+    }
+   ],
+   "qualite": {
+    "nettete": 15.1,
+    "bruit": 0.37,
+    "compression": 0.91,
+    "faible": true,
+    "raisons": [
+     "1198 px de large"
+    ]
+   },
+   "lisible": false,
+   "empreinte": "cc86939393133331",
+   "drapeaux": [
+    "produit",
+    "visage",
+    "petite"
+   ]
+  },
+  {
+   "fichier": "osteopathe-thierry-paquay-4.jpg",
+   "nom": "osteopathe-thierry-paquay-4",
+   "drapeau": "produit",
+   "largeur": 1006,
+   "hauteur": 926,
+   "ratio": "1.09",
+   "ratio_valeur": 1.086,
+   "orientation": "paysage",
+   "format": "jpeg",
+   "poids": 454578,
+   "transparence": false,
+   "sujet": {
+    "x": 10.9,
+    "y": 0,
+    "l": 74.1,
+    "h": 86,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    48,
+    45
+   ],
+   "cadrage_css": "48% 45%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.56,
+     "ton": "clair",
+     "recouvre_sujet": 0.44
+    },
+    {
+     "cote": "droite",
+     "score": 0.47,
+     "ton": "clair",
+     "recouvre_sujet": 0.54
+    },
+    {
+     "cote": "gauche",
+     "score": 0.42,
+     "ton": "clair",
+     "recouvre_sujet": 0.63
+    },
+    {
+     "cote": "haut",
+     "score": 0.3,
+     "ton": "clair",
+     "recouvre_sujet": 0.74
+    }
+   ],
+   "qualite": {
+    "nettete": 15,
+    "bruit": 0.75,
+    "compression": 0.92,
+    "faible": true,
+    "raisons": [
+     "1006 px de large"
+    ]
+   },
+   "lisible": false,
+   "empreinte": "cd8d9696960f69f3",
+   "drapeaux": [
+    "produit",
+    "visage",
+    "petite"
+   ]
+  },
+  {
+   "fichier": "bienvenue-pole-sante-wemperhardt-2.png",
+   "nom": "bienvenue-pole-sante-wemperhardt-2",
+   "drapeau": "produit",
+   "largeur": 949,
+   "hauteur": 949,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "png",
+   "poids": 43937,
+   "transparence": true,
+   "sujet": {
+    "x": 19.1,
+    "y": 12.3,
+    "l": 74.5,
+    "h": 76.8,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    51,
+    55
+   ],
+   "cadrage_css": "51% 55%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.58,
+     "ton": "moyen",
+     "recouvre_sujet": 0.48
+    },
+    {
+     "cote": "gauche",
+     "score": 0.54,
+     "ton": "moyen",
+     "recouvre_sujet": 0.4
+    },
+    {
+     "cote": "droite",
+     "score": 0.46,
+     "ton": "moyen",
+     "recouvre_sujet": 0.65
+    },
+    {
+     "cote": "bas",
+     "score": 0.36,
+     "ton": "moyen",
+     "recouvre_sujet": 0.51
+    }
+   ],
+   "qualite": {
+    "nettete": 25,
+    "bruit": 0.07,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "949 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "PÔLE SANTÉ · WEMPERHARDT",
+    "blocs": 2,
+    "surface": 13.3,
+    "details": [
+     {
+      "texte": "PÔLE SANTÉ",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "WEMPERHARDT",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "157068f07198d841",
+   "drapeaux": [
+    "produit",
+    "petite",
+    "texte décoratif"
+   ]
+  },
+  {
+   "fichier": "presentation.jpg",
+   "nom": "presentation",
+   "drapeau": "produit",
+   "largeur": 1320,
+   "hauteur": 1711,
+   "ratio": "0.77",
+   "ratio_valeur": 0.772,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 394860,
+   "transparence": false,
+   "sujet": {
+    "x": 18.9,
+    "y": 11.6,
+    "l": 66.8,
+    "h": 72.3,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    44,
+    37
+   ],
+   "cadrage_css": "44% 37%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.36,
+     "ton": "moyen",
+     "recouvre_sujet": 0.36
+    },
+    {
+     "cote": "droite",
+     "score": 0.19,
+     "ton": "moyen",
+     "recouvre_sujet": 0.46
+    },
+    {
+     "cote": "gauche",
+     "score": 0.09,
+     "ton": "moyen",
+     "recouvre_sujet": 0.38
+    },
+    {
+     "cote": "haut",
+     "score": 0.07,
+     "ton": "moyen",
+     "recouvre_sujet": 0.45
+    }
+   ],
+   "qualite": {
+    "nettete": 22,
+    "bruit": 0.51,
+    "compression": 0.96,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "KETTERTHILL · LABORATOIRE D'ANALYSES MEDICALES · 1-Etage 71 · PÔLE SANTÉ · WEMPERHARDT · 01+362120331897 · I KELLEBLHIFT",
+    "blocs": 7,
+    "surface": 4.5,
+    "details": [
+     {
+      "texte": "KETTERTHILL",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "LABORATOIRE D'ANALYSES MEDICALES",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "1-Etage 71",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "PÔLE SANTÉ",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "WEMPERHARDT",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "01+362120331897",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "I KELLEBLHIFT",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "b0988cb830b0bc27",
+   "drapeaux": [
+    "produit",
+    "petite",
+    "texte décoratif"
+   ]
+  },
+  {
+   "fichier": "pedicure-specialisee-benedicte-devillers-3.jpg",
+   "nom": "pedicure-specialisee-benedicte-devillers-3",
+   "drapeau": "produit",
+   "largeur": 681,
+   "hauteur": 1020,
+   "ratio": "2:3",
+   "ratio_valeur": 0.668,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 46256,
+   "transparence": false,
+   "sujet": {
+    "x": 27.3,
+    "y": 3.3,
+    "l": 58.5,
+    "h": 51.3,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    57,
+    25
+   ],
+   "cadrage_css": "57% 25%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.53,
+     "ton": "moyen",
+     "recouvre_sujet": 0.16
+    },
+    {
+     "cote": "haut",
+     "score": 0.46,
+     "ton": "moyen",
+     "recouvre_sujet": 0.53
+    },
+    {
+     "cote": "droite",
+     "score": 0.43,
+     "ton": "clair",
+     "recouvre_sujet": 0.33
+    },
+    {
+     "cote": "bas",
+     "score": 0.34,
+     "ton": "moyen",
+     "recouvre_sujet": 0
+    }
+   ],
+   "qualite": {
+    "nettete": 17.4,
+    "bruit": 0.41,
+    "compression": 2.15,
+    "faible": true,
+    "raisons": [
+     "681 px de large",
+     "compression visible"
+    ]
+   },
+   "lisible": false,
+   "empreinte": "efcf4f72307b3b0f",
+   "drapeaux": [
+    "produit",
+    "visage",
+    "petite",
+    "compression visible"
+   ]
+  },
+  {
+   "fichier": "pediatre.jpg",
+   "nom": "pediatre",
+   "drapeau": null,
+   "largeur": 397,
+   "hauteur": 396,
+   "ratio": "1:1",
+   "ratio_valeur": 1.003,
+   "orientation": "carre",
+   "format": "jpeg",
+   "poids": 32441,
+   "transparence": false,
+   "sujet": {
+    "x": 0,
+    "y": 0,
+    "l": 100,
+    "h": 100,
+    "source": "contrastes"
+   },
+   "visages": 0,
+   "cadrage": [
+    49,
+    44
+   ],
+   "cadrage_css": "49% 44%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.21,
+     "ton": "sombre",
+     "recouvre_sujet": 1
+    },
+    {
+     "cote": "droite",
+     "score": 0.19,
+     "ton": "moyen",
+     "recouvre_sujet": 1
+    },
+    {
+     "cote": "haut",
+     "score": 0.11,
+     "ton": "moyen",
+     "recouvre_sujet": 1
+    },
+    {
+     "cote": "gauche",
+     "score": 0.09,
+     "ton": "sombre",
+     "recouvre_sujet": 1
+    }
+   ],
+   "qualite": {
+    "nettete": 16.9,
+    "bruit": 0.82,
+    "compression": 1.53,
+    "faible": true,
+    "raisons": [
+     "397 px de large",
+     "compression visible"
+    ]
+   },
+   "lisible": null,
+   "empreinte": "e9d991b1b9b8311b",
+   "drapeaux": [
+    "petite",
+    "compression visible"
+   ]
+  }
+ ]
+}

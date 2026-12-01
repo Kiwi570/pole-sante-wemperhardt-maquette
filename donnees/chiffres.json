@@ -1,0 +1,23 @@
+[
+ {
+  "valeur": 12,
+  "unite": "",
+  "libelle": "professionnels de santé sous le même toit",
+  "compteur": true
+ },
+ {
+  "valeur": "1er",
+  "unite": "étage",
+  "libelle": "ascenseur extérieur et escalier"
+ },
+ {
+  "valeur": "8 h 30",
+  "unite": "– 18 h",
+  "libelle": "le secrétariat répond, du lundi au vendredi"
+ },
+ {
+  "valeur": "1",
+  "unite": "labo",
+  "libelle": "d’analyses médicales à la même entrée"
+ }
+]

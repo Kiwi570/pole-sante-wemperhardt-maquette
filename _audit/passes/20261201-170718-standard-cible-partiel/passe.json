@@ -1,0 +1,16 @@
+{
+ "id": "20261201-170718-standard-cible-partiel",
+ "date": "2026-12-01T17:08:43.279Z",
+ "niveau": "standard",
+ "pages": "/,/404,/le-pole,/rendez-vous",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 4,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

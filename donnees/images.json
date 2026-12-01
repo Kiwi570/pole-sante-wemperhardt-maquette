@@ -1,0 +1,1581 @@
+{
+  "equipe": {
+    "nom": "equipe",
+    "source": "recu/bienvenue-pole-sante-wemperhardt.jpg",
+    "role": "section-fond",
+    "alt": "L'équipe du Pôle Santé, huit professionnels souriants devant l'entrée, sous l'enseigne du pôle",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "9adf6e244218ff4e",
+    "ratio": "5:4",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 4.5,
+      "y": 26,
+      "l": 90.9,
+      "h": 73.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 211,
+      "top": 0,
+      "width": 1619,
+      "height": 1295,
+      "source": [
+        2000,
+        1295
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-640.webp",
+      "equipe-960.webp",
+      "equipe-1280.webp",
+      "equipe-1600.webp"
+    ],
+    "poids": {
+      "equipe-640.webp": 32032,
+      "equipe-960.webp": 53110,
+      "equipe-1280.webp": 75706,
+      "equipe-1600.webp": 99094
+    },
+    "media": "c.media({ nom: 'equipe', alt: \"L'équipe du Pôle Santé, huit professionnels souriants devant l'entrée, sous l'enseigne du pôle\", cadrage: '50% 52%', sizes: '100vw' })"
+  },
+  "equipe-large": {
+    "nom": "equipe-large",
+    "source": "recu/bienvenue-pole-sante-wemperhardt.jpg",
+    "role": "section-fond",
+    "alt": "L'équipe du Pôle Santé devant l'entrée",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "cdf00b27ee5e932e",
+    "ratio": "3:2",
+    "largeurs": [
+      960,
+      1440,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 12.1,
+      "y": 26,
+      "l": 75.8,
+      "h": 73.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 49,
+      "top": 0,
+      "width": 1943,
+      "height": 1295,
+      "source": [
+        2000,
+        1295
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-large-960.webp",
+      "equipe-large-1440.webp",
+      "equipe-large-1920.webp"
+    ],
+    "poids": {
+      "equipe-large-960.webp": 50366,
+      "equipe-large-1440.webp": 82058,
+      "equipe-large-1920.webp": 115736
+    },
+    "media": "c.media({ nom: 'equipe-large', alt: \"L'équipe du Pôle Santé devant l'entrée\", sizes: '100vw' })"
+  },
+  "entree": {
+    "nom": "entree",
+    "source": "recu/presentation.jpg",
+    "role": "vignette",
+    "alt": "L'entrée du Pôle Santé : enseignes du pôle et du laboratoire Ketterthill, plaques gravées et escalier vers le 1er étage",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e8a46178de41f531",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "44% 47%",
+    "sujet": {
+      "x": 18.9,
+      "y": 12,
+      "l": 66.8,
+      "h": 75
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1711
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "entree-480.webp",
+      "entree-800.webp"
+    ],
+    "poids": {
+      "entree-480.webp": 28770,
+      "entree-800.webp": 55066
+    },
+    "media": "c.media({ nom: 'entree', alt: \"L'entrée du Pôle Santé : enseignes du pôle et du laboratoire Ketterthill, plaques gravées et escalier vers le 1er étage\", cadrage: '44% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "secretariat": {
+    "nom": "secretariat",
+    "source": "recu/secretariat.jpg",
+    "role": "portrait",
+    "alt": "Michèle Heusdens, secrétaire médicale, à son bureau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b285abc6ebab3d5e",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "55% 36%",
+    "sujet": {
+      "x": 22.6,
+      "y": 9.7,
+      "l": 64.5,
+      "h": 68
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.59,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.56,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.47,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1331,
+      "height": 1664,
+      "source": [
+        1331,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "secretariat-480.webp",
+      "secretariat-800.webp"
+    ],
+    "poids": {
+      "secretariat-480.webp": 9800,
+      "secretariat-800.webp": 18934
+    },
+    "media": "c.media({ nom: 'secretariat', alt: \"Michèle Heusdens, secrétaire médicale, à son bureau\", cadrage: '55% 36%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "plan-acces": {
+    "nom": "plan-acces",
+    "source": "recu/acces-2.png",
+    "role": "vignette",
+    "alt": "Affiche du plan d'accès du Pôle Santé avec QR code pour l'itinéraire",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7f2df9856d264d8e",
+    "ratio": "0.707",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "46% 40%",
+    "sujet": {
+      "x": 10.6,
+      "y": 6.6,
+      "l": 89.3,
+      "h": 89.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plan-acces-480.webp",
+      "plan-acces-960.webp"
+    ],
+    "poids": {
+      "plan-acces-480.webp": 34494,
+      "plan-acces-960.webp": 75162
+    },
+    "media": "c.media({ nom: 'plan-acces', alt: \"Affiche du plan d'accès du Pôle Santé avec QR code pour l'itinéraire\", cadrage: '46% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '0.707' })"
+  },
+  "logo": {
+    "nom": "logo",
+    "source": "recu/bienvenue-pole-sante-wemperhardt-2.png",
+    "role": "logo",
+    "alt": "Pôle Santé Wemperhardt",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "8cae7a76244e74e8",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 4750,
+      "logo-480.webp": 10074
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Pôle Santé Wemperhardt\", sizes: '240px' })"
+  },
+  "danute-paulauskaite": {
+    "nom": "danute-paulauskaite",
+    "source": "recu/professionnels-sante-3.jpg",
+    "role": "portrait",
+    "alt": "Danute Paulauskaite, ergothérapeute",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3b5ba4ab9d73c37a",
+    "ratio": "3:4",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "57% 45%",
+    "sujet": {
+      "x": 7.9,
+      "y": 3.2,
+      "l": 92.1,
+      "h": 78
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 34,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1534,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "danute-paulauskaite-400.webp",
+      "danute-paulauskaite-800.webp"
+    ],
+    "poids": {
+      "danute-paulauskaite-400.webp": 9488,
+      "danute-paulauskaite-800.webp": 23252
+    },
+    "media": "c.media({ nom: 'danute-paulauskaite', alt: \"Danute Paulauskaite, ergothérapeute\", cadrage: '57% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "virgile-halbardier": {
+    "nom": "virgile-halbardier",
+    "source": "recu/professionnels-sante.jpg",
+    "role": "portrait",
+    "alt": "Virgile Halbardier, kinésithérapeute",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0ee5b83f8ed47494",
+    "ratio": "3:4",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "51% 40%",
+    "sujet": {
+      "x": 4.5,
+      "y": 0,
+      "l": 93.3,
+      "h": 74.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.62,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 114,
+      "width": 1353,
+      "height": 1804,
+      "source": [
+        1353,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "virgile-halbardier-400.webp",
+      "virgile-halbardier-800.webp"
+    ],
+    "poids": {
+      "virgile-halbardier-400.webp": 9508,
+      "virgile-halbardier-800.webp": 25068
+    },
+    "media": "c.media({ nom: 'virgile-halbardier', alt: \"Virgile Halbardier, kinésithérapeute\", cadrage: '51% 40%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "celine-baltaci": {
+    "nom": "celine-baltaci",
+    "source": "recu/professionnels-sante-2.jpg",
+    "role": "portrait",
+    "alt": "Céline Baltaci, psychologue clinicienne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2865427a9aadd59e",
+    "ratio": "3:4",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "54% 38%",
+    "sujet": {
+      "x": 16.1,
+      "y": 5.8,
+      "l": 75.2,
+      "h": 60.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 122,
+      "width": 1298,
+      "height": 1731,
+      "source": [
+        1298,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "celine-baltaci-400.webp",
+      "celine-baltaci-800.webp"
+    ],
+    "poids": {
+      "celine-baltaci-400.webp": 8954,
+      "celine-baltaci-800.webp": 26468
+    },
+    "media": "c.media({ nom: 'celine-baltaci', alt: \"Céline Baltaci, psychologue clinicienne\", cadrage: '54% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "thierry-paquay": {
+    "nom": "thierry-paquay",
+    "source": "recu/professionnels-sante-4.jpg",
+    "role": "portrait",
+    "alt": "Thierry Paquay, ostéopathe",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e64f0afb9cd7721e",
+    "ratio": "3:4",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 36%",
+    "sujet": {
+      "x": 4.6,
+      "y": 0,
+      "l": 92,
+      "h": 73.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 150,
+      "top": 0,
+      "width": 922,
+      "height": 1229,
+      "source": [
+        1272,
+        1229
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1272 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "thierry-paquay-400.webp",
+      "thierry-paquay-800.webp"
+    ],
+    "poids": {
+      "thierry-paquay-400.webp": 11092,
+      "thierry-paquay-800.webp": 28890
+    },
+    "media": "c.media({ nom: 'thierry-paquay', alt: \"Thierry Paquay, ostéopathe\", cadrage: '50% 36%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "nadia-bastos": {
+    "nom": "nadia-bastos",
+    "source": "recu/osteopathe-thierry-paquay-2.jpg",
+    "role": "portrait",
+    "alt": "Nadia Bastos, sage-femme",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "fd20de61b696f05f",
+    "ratio": "3:4",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "54% 40%",
+    "sujet": {
+      "x": 16.2,
+      "y": 8,
+      "l": 75.7,
+      "h": 60.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 118,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1618,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "nadia-bastos-400.webp",
+      "nadia-bastos-800.webp"
+    ],
+    "poids": {
+      "nadia-bastos-400.webp": 14488,
+      "nadia-bastos-800.webp": 43832
+    },
+    "media": "c.media({ nom: 'nadia-bastos', alt: \"Nadia Bastos, sage-femme\", cadrage: '54% 40%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "enaelle-graff": {
+    "nom": "enaelle-graff",
+    "source": "recu/osteopathe-thierry-paquay-3.jpg",
+    "role": "portrait",
+    "alt": "Enaelle Graff, psychomotricienne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b5c5c76b7d9ab6b5",
+    "ratio": "3:4",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 220,
+      "top": 0,
+      "width": 805,
+      "height": 1073,
+      "source": [
+        1198,
+        1073
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1198 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "enaelle-graff-400.webp",
+      "enaelle-graff-800.webp"
+    ],
+    "poids": {
+      "enaelle-graff-400.webp": 11746,
+      "enaelle-graff-800.webp": 33378
+    },
+    "media": "c.media({ nom: 'enaelle-graff', alt: \"Enaelle Graff, psychomotricienne\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "daria-bojanic": {
+    "nom": "daria-bojanic",
+    "source": "recu/osteopathe-thierry-paquay.jpg",
+    "role": "portrait",
+    "alt": "Daria Bojanic, diététicienne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ccbf3de057325ec2",
+    "ratio": "3:4",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "58% 38%",
+    "sujet": {
+      "x": 17.8,
+      "y": 3.6,
+      "l": 81.1,
+      "h": 65.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 33,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1533,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "daria-bojanic-400.webp",
+      "daria-bojanic-800.webp"
+    ],
+    "poids": {
+      "daria-bojanic-400.webp": 8102,
+      "daria-bojanic-800.webp": 22598
+    },
+    "media": "c.media({ nom: 'daria-bojanic', alt: \"Daria Bojanic, diététicienne\", cadrage: '58% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "benedicte-devillers": {
+    "nom": "benedicte-devillers",
+    "source": "recu/osteopathe-thierry-paquay-4.jpg",
+    "role": "portrait",
+    "alt": "Bénédicte Devillers, pédicure spécialisée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7347979ecc92a4e0",
+    "ratio": "3:4",
+    "largeurs": [
+      400,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 86
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 135,
+      "top": 0,
+      "width": 695,
+      "height": 926,
+      "source": [
+        1006,
+        926
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1006 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "benedicte-devillers-400.webp",
+      "benedicte-devillers-640.webp"
+    ],
+    "poids": {
+      "benedicte-devillers-400.webp": 18238,
+      "benedicte-devillers-640.webp": 36032
+    },
+    "media": "c.media({ nom: 'benedicte-devillers', alt: \"Bénédicte Devillers, pédicure spécialisée\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "brithany-lormiez": {
+    "nom": "brithany-lormiez",
+    "source": "recu/pedicure-specialisee-benedicte-devillers.jpg",
+    "role": "portrait",
+    "alt": "Brithany Lormiez, diététicienne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "70d19cc08d13183a",
+    "ratio": "3:4",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "52% 42%",
+    "sujet": {
+      "x": 17.6,
+      "y": 11.5,
+      "l": 70.4,
+      "h": 56.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 23,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1523,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "brithany-lormiez-400.webp",
+      "brithany-lormiez-800.webp"
+    ],
+    "poids": {
+      "brithany-lormiez-400.webp": 11418,
+      "brithany-lormiez-800.webp": 31194
+    },
+    "media": "c.media({ nom: 'brithany-lormiez', alt: \"Brithany Lormiez, diététicienne\", cadrage: '52% 42%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "alina-kholchenko": {
+    "nom": "alina-kholchenko",
+    "source": "recu/pedicure-specialisee-benedicte-devillers-3.jpg",
+    "role": "portrait",
+    "alt": "Alina Kholchenko, psychologue pour enfants",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ed288da5bce08b25",
+    "ratio": "3:4",
+    "largeurs": [
+      400,
+      680
+    ],
+    "mobile": null,
+    "cadrage": "57% 31%",
+    "sujet": {
+      "x": 27.3,
+      "y": 3.7,
+      "l": 58.5,
+      "h": 57.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.53,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 681,
+      "height": 908,
+      "source": [
+        681,
+        1020
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "681 px de large",
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "alina-kholchenko-400.webp",
+      "alina-kholchenko-680.webp"
+    ],
+    "poids": {
+      "alina-kholchenko-400.webp": 13306,
+      "alina-kholchenko-680.webp": 28048
+    },
+    "media": "c.media({ nom: 'alina-kholchenko', alt: \"Alina Kholchenko, psychologue pour enfants\", cadrage: '57% 31%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "sarah-ramos": {
+    "nom": "sarah-ramos",
+    "source": "recu/pedicure-specialisee-benedicte-devillers-2.jpg",
+    "role": "portrait",
+    "alt": "Sarah Ramos, sexologue",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3cbe4861342350f6",
+    "ratio": "3:4",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 31%",
+    "sujet": {
+      "x": 16.5,
+      "y": 2.6,
+      "l": 66.6,
+      "h": 53.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 14,
+      "top": 0,
+      "width": 1039,
+      "height": 1385,
+      "source": [
+        1136,
+        1385
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1136 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "sarah-ramos-400.webp",
+      "sarah-ramos-800.webp"
+    ],
+    "poids": {
+      "sarah-ramos-400.webp": 17470,
+      "sarah-ramos-800.webp": 48018
+    },
+    "media": "c.media({ nom: 'sarah-ramos', alt: \"Sarah Ramos, sexologue\", cadrage: '50% 31%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "evangelia-gkiougki": {
+    "nom": "evangelia-gkiougki",
+    "source": "recu/pediatre.jpg",
+    "role": "portrait",
+    "alt": "Dr Evangelia Gkiougki, pédiatre",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "fc3e68c65dc66e84",
+    "ratio": "3:4",
+    "largeurs": [
+      300
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 50,
+      "top": 0,
+      "width": 297,
+      "height": 396,
+      "source": [
+        397,
+        396
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "397 px de large",
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "evangelia-gkiougki-300.webp"
+    ],
+    "poids": {
+      "evangelia-gkiougki-300.webp": 11434
+    },
+    "media": "c.media({ nom: 'evangelia-gkiougki', alt: \"Dr Evangelia Gkiougki, pédiatre\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "grok/pole-ouverture": {
+    "nom": "grok/pole-ouverture",
+    "source": "recu/grok/pole-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "abf406a86e7e9ff7",
+    "ratio": "16:9",
+    "largeurs": [
+      960,
+      1440,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "32% 66%"
+    },
+    "cadrage": "70% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/pole-ouverture-960.webp",
+      "grok/pole-ouverture-1440.webp",
+      "grok/pole-ouverture-1920.webp",
+      "grok/pole-ouverture-mobile-640.webp",
+      "grok/pole-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/pole-ouverture-960.webp": 27210,
+      "grok/pole-ouverture-1440.webp": 86376,
+      "grok/pole-ouverture-1920.webp": 140806,
+      "grok/pole-ouverture-mobile-640.webp": 44490,
+      "grok/pole-ouverture-mobile-1080.webp": 163828
+    },
+    "media": "c.media({ nom: 'grok/pole-ouverture', alt: \"\", cadrage: '70% 58%', cadrageMobile: '32% 66%', sizes: '100vw', priorite: true })"
+  },
+  "grok/pole-hygiene": {
+    "nom": "grok/pole-hygiene",
+    "source": "recu/grok/pole-hygiene.jpg",
+    "role": "carte-service",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "8c7da5ccdb36e119",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1100
+    ],
+    "mobile": null,
+    "cadrage": "50% 63%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 10,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/pole-hygiene-640.webp",
+      "grok/pole-hygiene-1100.webp"
+    ],
+    "poids": {
+      "grok/pole-hygiene-640.webp": 22926,
+      "grok/pole-hygiene-1100.webp": 60996
+    },
+    "media": "c.media({ nom: 'grok/pole-hygiene', alt: \"\", cadrage: '50% 63%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "grok/pole-analyses": {
+    "nom": "grok/pole-analyses",
+    "source": "recu/grok/pole-analyses.jpg",
+    "role": "carte-service",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "ba082dfd0ee746c0",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1100
+    ],
+    "mobile": null,
+    "cadrage": "47% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/pole-analyses-640.webp",
+      "grok/pole-analyses-1100.webp"
+    ],
+    "poids": {
+      "grok/pole-analyses-640.webp": 13632,
+      "grok/pole-analyses-1100.webp": 29940
+    },
+    "media": "c.media({ nom: 'grok/pole-analyses', alt: \"\", cadrage: '47% 46%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "grok/domicile": {
+    "nom": "grok/domicile",
+    "source": "recu/grok/domicile.jpg",
+    "role": "carte-service",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "6e5fa304c27f17aa",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1100
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 131,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/domicile-640.webp",
+      "grok/domicile-1100.webp"
+    ],
+    "poids": {
+      "grok/domicile-640.webp": 49898,
+      "grok/domicile-1100.webp": 145992
+    },
+    "media": "c.media({ nom: 'grok/domicile', alt: \"\", cadrage: '50% 51%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "ouverture",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "0d251c974ca26318",
+    "ratio": "16:9",
+    "largeurs": [
+      960,
+      1440,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 55%"
+    },
+    "cadrage": "47% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-960.webp",
+      "grok/page-404-1440.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/page-404-960.webp": 17022,
+      "grok/page-404-1440.webp": 41852,
+      "grok/page-404-1920.webp": 69314,
+      "grok/page-404-mobile-640.webp": 14440
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"\", cadrage: '47% 55%', cadrageMobile: '50% 55%', sizes: '100vw', priorite: true })"
+  }
+}

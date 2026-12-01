@@ -1,0 +1,29 @@
+{
+ "@context": "https://schema.org",
+ "@type": "MedicalClinic",
+ "name": "Pôle Santé Wemperhardt",
+ "url": "https://pole-sante-wemperhardt-maquette.vercel.app/",
+ "telephone": "+35220331597",
+ "email": "pole.sante.w@gmail.com",
+ "description": "Centre médical et paramédical pluridisciplinaire, au 1er étage du Shopping Center Massen à Wemperhardt. Consultations au cabinet ou à domicile, uniquement sur rendez-vous.",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "28, Op der Haart",
+  "addressLocality": "Wemperhardt",
+  "addressCountry": "LU"
+ },
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "opens": "08:30",
+   "closes": "18:00"
+  }
+ ]
+}

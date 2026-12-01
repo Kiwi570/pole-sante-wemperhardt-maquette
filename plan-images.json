@@ -1,0 +1,351 @@
+[
+ {
+  "source": "recu/bienvenue-pole-sante-wemperhardt.jpg",
+  "nom": "equipe",
+  "role": "section-fond",
+  "ratio": "5:4",
+  "largeurs": [
+   640,
+   960,
+   1280,
+   1600
+  ],
+  "mobile": false,
+  "cadrage": [
+   51,
+   52
+  ],
+  "beaute": 5,
+  "page": "accueil",
+  "alt": "L'équipe du Pôle Santé, huit professionnels souriants devant l'entrée, sous l'enseigne du pôle"
+ },
+ {
+  "source": "recu/bienvenue-pole-sante-wemperhardt.jpg",
+  "nom": "equipe-large",
+  "role": "section-fond",
+  "ratio": "3:2",
+  "largeurs": [
+   960,
+   1440,
+   1920
+  ],
+  "mobile": false,
+  "cadrage": [
+   51,
+   50
+  ],
+  "beaute": 5,
+  "alt": "L'équipe du Pôle Santé devant l'entrée"
+ },
+ {
+  "source": "recu/presentation.jpg",
+  "nom": "entree",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   44,
+   45
+  ],
+  "beaute": 3,
+  "alt": "L'entrée du Pôle Santé : enseignes du pôle et du laboratoire Ketterthill, plaques gravées et escalier vers le 1er étage"
+ },
+ {
+  "source": "recu/secretariat.jpg",
+  "nom": "secretariat",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   55,
+   30
+  ],
+  "beaute": 4,
+  "alt": "Michèle Heusdens, secrétaire médicale, à son bureau"
+ },
+ {
+  "source": "recu/acces-2.png",
+  "nom": "plan-acces",
+  "role": "vignette",
+  "ratio": "0.707",
+  "largeurs": [
+   480,
+   960
+  ],
+  "mobile": false,
+  "beaute": 3,
+  "alt": "Affiche du plan d'accès du Pôle Santé avec QR code pour l'itinéraire"
+ },
+ {
+  "source": "recu/bienvenue-pole-sante-wemperhardt-2.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Pôle Santé Wemperhardt"
+ },
+ {
+  "source": "recu/professionnels-sante-3.jpg",
+  "nom": "danute-paulauskaite",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   400,
+   800
+  ],
+  "mobile": false,
+  "beaute": 4,
+  "alt": "Danute Paulauskaite, ergothérapeute"
+ },
+ {
+  "source": "recu/professionnels-sante.jpg",
+  "nom": "virgile-halbardier",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   400,
+   800
+  ],
+  "mobile": false,
+  "beaute": 4,
+  "alt": "Virgile Halbardier, kinésithérapeute"
+ },
+ {
+  "source": "recu/professionnels-sante-2.jpg",
+  "nom": "celine-baltaci",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   400,
+   800
+  ],
+  "mobile": false,
+  "beaute": 4,
+  "alt": "Céline Baltaci, psychologue clinicienne"
+ },
+ {
+  "source": "recu/professionnels-sante-4.jpg",
+  "nom": "thierry-paquay",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   400,
+   800
+  ],
+  "mobile": false,
+  "beaute": 4,
+  "alt": "Thierry Paquay, ostéopathe"
+ },
+ {
+  "source": "recu/osteopathe-thierry-paquay-2.jpg",
+  "nom": "nadia-bastos",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   400,
+   800
+  ],
+  "mobile": false,
+  "beaute": 4,
+  "alt": "Nadia Bastos, sage-femme"
+ },
+ {
+  "source": "recu/osteopathe-thierry-paquay-3.jpg",
+  "nom": "enaelle-graff",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   400,
+   800
+  ],
+  "mobile": false,
+  "beaute": 4,
+  "alt": "Enaelle Graff, psychomotricienne"
+ },
+ {
+  "source": "recu/osteopathe-thierry-paquay.jpg",
+  "nom": "daria-bojanic",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   400,
+   800
+  ],
+  "mobile": false,
+  "beaute": 4,
+  "alt": "Daria Bojanic, diététicienne"
+ },
+ {
+  "source": "recu/osteopathe-thierry-paquay-4.jpg",
+  "nom": "benedicte-devillers",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   400,
+   640
+  ],
+  "mobile": false,
+  "beaute": 3,
+  "alt": "Bénédicte Devillers, pédicure spécialisée"
+ },
+ {
+  "source": "recu/pedicure-specialisee-benedicte-devillers.jpg",
+  "nom": "brithany-lormiez",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   400,
+   800
+  ],
+  "mobile": false,
+  "beaute": 4,
+  "alt": "Brithany Lormiez, diététicienne"
+ },
+ {
+  "source": "recu/pedicure-specialisee-benedicte-devillers-3.jpg",
+  "nom": "alina-kholchenko",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   400,
+   680
+  ],
+  "mobile": false,
+  "cadrage": [
+   57,
+   28
+  ],
+  "beaute": 3,
+  "alt": "Alina Kholchenko, psychologue pour enfants"
+ },
+ {
+  "source": "recu/pedicure-specialisee-benedicte-devillers-2.jpg",
+  "nom": "sarah-ramos",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   400,
+   800
+  ],
+  "mobile": false,
+  "beaute": 4,
+  "alt": "Sarah Ramos, sexologue"
+ },
+ {
+  "source": "recu/pediatre.jpg",
+  "nom": "evangelia-gkiougki",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   300
+  ],
+  "mobile": false,
+  "beaute": 2,
+  "alt": "Dr Evangelia Gkiougki, pédiatre",
+  "cadrage": [
+   50,
+   45
+  ]
+ },
+ {
+  "source": "recu/grok/pole-ouverture.jpg",
+  "nom": "grok/pole-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   960,
+   1440,
+   1920
+  ],
+  "mobile": true,
+  "source_mobile": "recu/grok/pole-ouverture-mobile.jpg",
+  "zone_texte": "gauche",
+  "page": "le-pole",
+  "emplacement": "Le pôle · ouverture (fond plein cadre, titre à gauche)",
+  "priorite": "Indispensable",
+  "beaute": 5,
+  "gabarit": "ouverture",
+  "consigne_scene": "A pale sage green lime-plaster wall lit by soft morning daylight, the soft diffuse shadow of a tall window mullion and of a few eucalyptus leaves falling across the wall, a single eucalyptus branch in a clear glass vase standing on a small pale oak shelf placed to one side, a large calm empty wall area for a title, extremely minimal, no people.",
+  "alt": ""
+ },
+ {
+  "source": "recu/grok/pole-hygiene.jpg",
+  "nom": "grok/pole-hygiene",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1100
+  ],
+  "mobile": false,
+  "page": "le-pole",
+  "emplacement": "Le pôle · section « Votre santé, notre priorité » (grande carte à côté du texte)",
+  "priorite": "Conseillée",
+  "beaute": 5,
+  "gabarit": "scene-metier",
+  "consigne_scene": "A clean glazed white ceramic washbasin set against pale sage tiles, a thin stream of clear water running from a simple brushed steel tap, a fresh bar of white soap on a small oak dish, soft morning daylight from a side window, calm and fresh, no hands, no people.",
+  "alt": ""
+ },
+ {
+  "source": "recu/grok/pole-analyses.jpg",
+  "nom": "grok/pole-analyses",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1100
+  ],
+  "mobile": false,
+  "page": "le-pole",
+  "emplacement": "Le pôle · section laboratoire d'analyses (grande carte)",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "gabarit": "scene-metier",
+  "consigne_scene": "A neat row of clean, empty, unlabelled glass sample tubes standing in a simple white rack on a pale oak counter, soft morning daylight from a side window, a small eucalyptus sprig in the background softly out of focus, calm, clean and reassuring, no liquid, no blood, no needle, no people.",
+  "alt": ""
+ },
+ {
+  "source": "recu/grok/domicile.jpg",
+  "nom": "grok/domicile",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1100
+  ],
+  "mobile": false,
+  "page": "accueil",
+  "emplacement": "Accueil · prendre rendez-vous, carte « À domicile » (à côté de la photo de l'entrée)",
+  "priorite": "Conseillée",
+  "beaute": 5,
+  "gabarit": "scene-metier",
+  "consigne_scene": "The front door of a modest family house in a small village of northern Europe, a painted sage green wooden door with a simple brass handle, a doormat and a potted evergreen plant beside the step, soft winter morning light, light frost on the path, welcoming and calm, no people, no house number, no readable text.",
+  "alt": ""
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   960,
+   1440,
+   1920
+  ],
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "404",
+  "emplacement": "Page 404 · image en tête de page",
+  "priorite": "Indispensable",
+  "beaute": 5,
+  "gabarit": "404",
+  "consigne_scene": "A quiet corridor wall of pale sage lime plaster with a closed pale oak door at the far right, soft daylight falling diagonally across the wall, a single small eucalyptus branch in a glass vase on the floor beside the door, calm and slightly whimsical, as if someone took a wrong turn, the left half of the frame empty for a title, no people, no signs, no readable text.",
+  "alt": ""
+ }
+]

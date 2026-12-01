@@ -1,0 +1,317 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Prendre rendez-vous",
+    "actionBarre": "Rendez-vous",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Pratique",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de présentation : formulaires simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Centre médical et paramédical",
+    "nomCourt": "Pôle Santé",
+    "lieuCourt": "Wemperhardt",
+    "logoLien": "Pôle Santé Wemperhardt, accueil",
+    "mentions": "Mentions légales",
+    "confidentialite": "Politique de confidentialité",
+    "aCompleter": "à compléter",
+    "urgences": "Urgences : 112",
+    "secretariat": "Secrétariat",
+    "horairesCourts": "Du lundi au vendredi, 8 h 30 – 18 h",
+    "surRdv": "Uniquement sur rendez-vous",
+    "statutOuvert": "Secrétariat joignable maintenant",
+    "statutJusqua": "jusqu'à {heure}",
+    "statutBientot": "Secrétariat joignable encore {minutes} min",
+    "statutDemain": "Secrétariat joignable demain dès {heure}",
+    "statutJour": "Secrétariat joignable {jour} dès {heure}",
+    "statutPlusTard": "Secrétariat joignable aujourd'hui dès {heure}",
+    "statutDefaut": "Secrétariat : du lundi au vendredi, 8 h 30 – 18 h",
+    "jours": "dimanche,lundi,mardi,mercredi,jeudi,vendredi,samedi",
+    "voirFiche": "Voir la fiche",
+    "viaSecretariat": "Via le secrétariat",
+    "enLigne": "En ligne",
+    "enLigneLong": "Rendez-vous en ligne sur Doctena",
+    "nouvelOnglet": "s'ouvre dans un nouvel onglet",
+    "appelerPro": "Appeler {nom}",
+    "itineraire": "Itinéraire",
+    "fin": {
+      "surtitre": "Une question, un rendez-vous ?",
+      "titre1": "Le secrétariat",
+      "titre2": "vous répond.",
+      "texte": "Michèle Heusdens vous oriente vers le bon professionnel et prend les rendez-vous de la pédiatre et de la psychologue pour enfants.",
+      "professionnels": "Trouver un professionnel",
+      "urgence": "En cas d'urgence, appelez le 112."
+    }
+  },
+  "pages": {
+    "404": {
+      "titre": "Page introuvable : Pôle Santé Wemperhardt",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    },
+    "accueil": {
+      "titre": "Pôle Santé Wemperhardt : douze métiers du soin, une seule adresse",
+      "description": "Centre médical et paramédical pluridisciplinaire à Wemperhardt : pédiatre, kiné, ostéopathe, psychologues, sage-femme, diététiciennes… Sur rendez-vous, au cabinet ou à domicile.",
+      "nav": "Accueil",
+      "partageAlt": "L'équipe du Pôle Santé devant l'entrée, à Wemperhardt",
+      "accroche": "Douze métiers du soin, une seule adresse"
+    },
+    "professionnels": {
+      "titre": "Les professionnels du Pôle Santé Wemperhardt",
+      "description": "Pédiatre, ergothérapeute, kinésithérapeute, psychologues, ostéopathe, sage-femme, psychomotricienne, diététiciennes, pédicure, sexologue : qui consulte au pôle et comment les joindre.",
+      "nav": "Professionnels",
+      "partageAlt": "Les douze professionnels du Pôle Santé Wemperhardt",
+      "accroche": "Les professionnels du pôle"
+    },
+    "le-pole": {
+      "titre": "Le pôle : fonctionnement, laboratoire et accès",
+      "description": "Comment fonctionne le Pôle Santé Wemperhardt : uniquement sur rendez-vous, au cabinet ou à domicile, un secrétariat commun, le laboratoire Ketterthill à la même entrée.",
+      "nav": "Le pôle",
+      "partageAlt": "L'entrée du Pôle Santé Wemperhardt",
+      "accroche": "Un pôle, une porte, douze métiers"
+    },
+    "rendez-vous": {
+      "titre": "Prendre rendez-vous et venir au Pôle Santé Wemperhardt",
+      "description": "Secrétariat au +352 20 33 15 97, du lundi au vendredi de 8 h 30 à 18 h. 28, Op der Haart, Wemperhardt, au 1er étage du Shopping Center Massen.",
+      "nav": "Rendez-vous et accès",
+      "partageAlt": "Michèle Heusdens, secrétaire médicale du Pôle Santé",
+      "accroche": "Prendre rendez-vous au secrétariat du pôle"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Centre médical et paramédical · Wemperhardt",
+      "titre1": "Douze métiers du soin,",
+      "titre2a": "une seule",
+      "titre2b": "adresse.",
+      "texte": "Pédiatre, kiné, ostéopathe, psychologues, sage-femme, diététiciennes… au 1er étage du Shopping Center Massen, sur rendez-vous, au cabinet ou à domicile.",
+      "action": "Appeler le secrétariat",
+      "secondaire": "Trouver un professionnel",
+      "alt": "L'équipe du Pôle Santé, huit professionnels souriants devant l'entrée, sous l'enseigne du pôle",
+      "anneau": "Votre santé, notre priorité · Pôle Santé · "
+    },
+    "ruban": {
+      "ligne1": "Pédiatrie · Kinésithérapie · Ostéopathie · Psychologie · Maïeutique ·",
+      "ligne2": "Psychomotricité · Diététique · Ergothérapie · Pédicurie · Sexologie ·"
+    },
+    "pourqui": {
+      "surtitre": "Orientation",
+      "titre1": "Pour qui, pour quoi",
+      "titre2": "venez-vous ?",
+      "texte": "Choisissez ce qui vous amène : les professionnels concernés s'allument. Si vous hésitez, le secrétariat vous oriente.",
+      "groupe": "Ce qui vous amène",
+      "compteTous": "{n} professionnels au 1er étage",
+      "compte": "{n} pour « {besoin} »",
+      "note": "Orientation indicative, par métier : elle ne remplace pas l'avis d'un professionnel."
+    },
+    "rdv": {
+      "surtitre": "Prendre rendez-vous",
+      "titre1": "Trois façons",
+      "titre2": "de prendre rendez-vous.",
+      "texte": "Toutes les consultations se font sur rendez-vous. Selon le professionnel, vous passez par le secrétariat, sa ligne directe ou la réservation en ligne.",
+      "v1titre": "Le secrétariat",
+      "v1texte": "Pour la pédiatre, la psychologue pour enfants et toute question : du lundi au vendredi, de 8 h 30 à 18 h.",
+      "v2titre": "La ligne directe",
+      "v2texte": "La plupart des professionnels prennent eux-mêmes leurs rendez-vous : leur numéro est sur leur fiche.",
+      "v2lien": "Voir les numéros",
+      "v3titre": "En ligne",
+      "v3texte": "Cinq professionnels proposent la réservation sur Doctena : kiné, psychologues, diététicienne, sexologue.",
+      "v3lien": "Qui réserve en ligne ?",
+      "legende": "Michèle Heusdens, secrétaire médicale"
+    },
+    "lieux": {
+      "surtitre": "Où consulter",
+      "titre1": "Au cabinet",
+      "titre2": "ou chez vous.",
+      "cabinetTitre": "Au cabinet",
+      "cabinetTexte": "Au 1er étage, au-dessus du Shopping Center Massen, avec une entrée à côté de la station-service Aral.",
+      "domicileTitre": "À domicile",
+      "domicileTexte": "Le pôle propose aussi des consultations à domicile : précisez-le en prenant rendez-vous.",
+      "altCabinet": "L'entrée du Pôle Santé : enseignes du pôle et du laboratoire Ketterthill, plaques gravées et escalier",
+      "altDomicile": "Porte d'entrée d'une maison au petit matin"
+    },
+    "chiffres": {
+      "titre": "Le pôle en quelques repères"
+    },
+    "chemin": {
+      "surtitre": "Venir au pôle",
+      "titre1": "Du parking",
+      "titre2": "jusqu'à la porte.",
+      "texte": "28, Op der Haart, à Wemperhardt.",
+      "e1titre": "Garez-vous",
+      "e1texte": "Le parking est gratuit à chaque entrée de la galerie du Shopping Center Massen.",
+      "e2titre": "Trouvez l'entrée",
+      "e2texte": "Une entrée distincte, à côté de la station-service Aral, sous l'enseigne du Pôle Santé.",
+      "e3titre": "Montez au 1er étage",
+      "e3texte": "Par l'ascenseur extérieur, accessible en fauteuil roulant, ou par l'escalier.",
+      "e4titre": "Bienvenue au pôle",
+      "e4texte": "Le laboratoire d'analyses Ketterthill est à la même entrée.",
+      "lien": "Plan d'accès et horaires"
+    }
+  },
+  "professionnels": {
+    "tete": {
+      "surtitre": "Professionnels",
+      "titre1": "Les professionnels",
+      "titre2": "du pôle.",
+      "texte": "Douze professionnels de santé et une secrétaire médicale, au 1er étage du Shopping Center Massen.",
+      "action": "Prendre rendez-vous",
+      "mosaique": "Les visages des professionnels du pôle"
+    },
+    "annuaire": {
+      "titre": "Qui consulte au pôle",
+      "texte": "Filtrez par domaine ou cherchez un nom, un métier.",
+      "chercher": "Rechercher un nom ou un métier",
+      "exemple": "ex. kiné, Bastos…",
+      "domaines": "Domaines",
+      "compte": "{n} professionnels affichés",
+      "compteUn": "1 professionnel affiché",
+      "vide": "Aucun professionnel ne correspond à cette recherche.",
+      "toutAfficher": "Tout afficher",
+      "rdv": "Prendre rendez-vous",
+      "secretariatDetail": "Accueil téléphonique du lundi au vendredi, de 8 h 30 à 18 h. Rendez-vous de la pédiatre et de la psychologue pour enfants.",
+      "secretariatNom": "Michèle Heusdens",
+      "secretariatMetier": "Secrétaire médicale",
+      "secretariatAlt": "Michèle Heusdens, secrétaire médicale, à son bureau"
+    },
+    "faq": {
+      "surtitre": "Questions pratiques",
+      "titre": "Avant de venir"
+    }
+  },
+  "pole": {
+    "tete": {
+      "surtitre": "Le pôle",
+      "titre1": "Un pôle, une porte,",
+      "titre2a": "douze",
+      "titre2b": "métiers.",
+      "texte": "Centre médical et paramédical pluridisciplinaire, au premier étage du Shopping Center Massen. Consultations au cabinet ou à domicile, uniquement sur rendez-vous.",
+      "action": "Voir l'accès",
+      "info": "1er étage · ascenseur extérieur",
+      "alt": "L'entrée du Pôle Santé : enseignes du pôle et du laboratoire Ketterthill, plaques gravées et escalier vers le 1er étage"
+    },
+    "fonctionnement": {
+      "surtitre": "Fonctionnement",
+      "titre": "Comment ça marche",
+      "c1titre": "Uniquement sur rendez-vous",
+      "c1texte": "Chaque consultation se prend à l'avance : par le secrétariat, la ligne directe du professionnel ou en ligne.",
+      "c2titre": "Au cabinet ou à domicile",
+      "c2texte": "Les consultations ont lieu au pôle ou chez vous : précisez-le en prenant rendez-vous.",
+      "c3titre": "Un secrétariat commun",
+      "c3texte": "Michèle Heusdens répond du lundi au vendredi, de 8 h 30 à 18 h, au +352 20 33 15 97.",
+      "c4titre": "Plusieurs métiers, un étage",
+      "c4texte": "Médecin, kinésithérapeute, ostéopathe, psychologues, sage-femme, diététiciennes… réunis au même endroit."
+    },
+    "analyses": {
+      "surtitre": "Analyses",
+      "titre1": "Le laboratoire",
+      "titre2": "à la même entrée.",
+      "texte": "Le Pôle Santé collabore avec le laboratoire d'analyses médicales Ketterthill, installé à la même entrée, au 1er étage.",
+      "alt": "Tubes d'échantillon en verre, vides, alignés dans un portoir blanc"
+    },
+    "acces": {
+      "surtitre": "Accessibilité",
+      "titre": "Accessible à tous",
+      "a1titre": "Ascenseur extérieur",
+      "a1texte": "Accessible aux personnes à mobilité réduite.",
+      "a2titre": "Escalier",
+      "a2texte": "À côté de la station-service Aral.",
+      "a3titre": "Parking gratuit",
+      "a3texte": "À chaque entrée de la galerie.",
+      "lien": "Plan d'accès"
+    },
+    "priorite": {
+      "surtitre": "Un geste simple",
+      "titre1": "Votre santé,",
+      "titre2": "notre priorité.",
+      "texte": "Le pôle le rappelle à ses visiteurs : se laver les mains sauve des vies.",
+      "alt": "Lavabo en céramique blanche, filet d'eau claire et savon"
+    },
+    "equipe": {
+      "mot1": "Une équipe,",
+      "mot2": "un étage.",
+      "legende": "Une partie de l'équipe du pôle, devant l'entrée.",
+      "titre": "L'équipe du pôle",
+      "alt": "L'équipe du Pôle Santé, huit professionnels souriants devant l'entrée"
+    }
+  },
+  "rdv": {
+    "tete": {
+      "surtitre": "Secrétariat du Pôle Santé",
+      "titre": "Prendre rendez-vous",
+      "numeroLibelle": "Appeler le secrétariat au +352 20 33 15 97",
+      "texte": "Michèle Heusdens répond du lundi au vendredi, de 8 h 30 à 18 h, et vous oriente vers le bon professionnel.",
+      "legende": "Michèle Heusdens, secrétaire médicale",
+      "alt": "Michèle Heusdens, secrétaire médicale, à son bureau"
+    },
+    "qui": {
+      "surtitre": "Qui appeler ?",
+      "titre1": "Choisissez",
+      "titre2": "un professionnel.",
+      "texte": "Chaque professionnel a sa façon de prendre rendez-vous : le pôle vous montre la bonne.",
+      "choix": "Professionnel",
+      "aucun": "Choisissez un nom dans la liste.",
+      "secretariat": "Ses rendez-vous se prennent par le secrétariat.",
+      "direct": "Appelez directement sa ligne.",
+      "enLigne": "Ou réservez en ligne sur Doctena.",
+      "rappel": "Ou demandez à être rappelé"
+    },
+    "rappel": {
+      "surtitre": "Demande de rappel",
+      "titre": "Être rappelé par le secrétariat",
+      "texte": "Laissez votre numéro : le secrétariat vous rappelle pendant ses heures d'ouverture.",
+      "prenom": "Prénom",
+      "nom": "Nom",
+      "tel": "Téléphone",
+      "pro": "Professionnel souhaité",
+      "proIndifferent": "Je ne sais pas encore",
+      "moment": "Moment préféré pour le rappel",
+      "matin": "Le matin",
+      "apresMidi": "L'après-midi",
+      "indifferent": "Peu importe",
+      "message": "Message (facultatif)",
+      "messageAide": "Merci de ne pas détailler ici de motif médical.",
+      "donnees": "Vos coordonnées servent seulement à vous rappeler. Politique de confidentialité : à compléter.",
+      "envoyer": "Demander un rappel",
+      "simule": "Formulaire de démonstration : rien n'est envoyé."
+    },
+    "horaires": {
+      "surtitre": "Horaires",
+      "titre": "Quand appeler",
+      "secretariat": "Secrétariat téléphonique",
+      "semaine": "Du lundi au vendredi",
+      "plage": "8 h 30 – 18 h",
+      "weekend": "Le week-end : le secrétariat reprend le lundi à 8 h 30.",
+      "consultations": "Consultations uniquement sur rendez-vous, selon les disponibilités de chaque professionnel.",
+      "frise": "Journée du secrétariat, de minuit à minuit, avec l'heure actuelle à Wemperhardt",
+      "urgence": "En cas d'urgence",
+      "urgenceTexte": "Appelez le 112, jour et nuit."
+    },
+    "acces": {
+      "surtitre": "Accès",
+      "titre1": "28, Op der Haart",
+      "titre2": "Wemperhardt",
+      "texte": "Au 1er étage au-dessus du Shopping Center Massen. Entrée distincte à côté de la station-service Aral, ascenseur extérieur, parking gratuit à chaque entrée de la galerie.",
+      "plan": "Ouvrir le plan d'accès",
+      "planAlt": "Affiche du plan d'accès du Pôle Santé avec QR code pour l'itinéraire",
+      "email": "E-mail :"
+    }
+  },
+  "introuvable": {
+    "titre1": "Cette porte ne mène",
+    "titre2": "nulle part.",
+    "texte": "La page demandée n'existe pas ou plus. Le pôle, lui, est toujours au 1er étage.",
+    "retour": "Revenir à l'accueil",
+    "professionnels": "Voir les professionnels",
+    "alt": "Mur sauge et porte fermée en bois clair"
+  }
+}

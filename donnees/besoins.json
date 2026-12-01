@@ -1,0 +1,34 @@
+[
+ {
+  "cle": "tous",
+  "libelle": "Tout le pôle"
+ },
+ {
+  "cle": "bebe",
+  "libelle": "Bébé et enfant"
+ },
+ {
+  "cle": "grossesse",
+  "libelle": "Grossesse et naissance"
+ },
+ {
+  "cle": "douleurs",
+  "libelle": "Dos, douleurs, mouvement"
+ },
+ {
+  "cle": "alimentation",
+  "libelle": "Alimentation"
+ },
+ {
+  "cle": "emotions",
+  "libelle": "Émotions et relations"
+ },
+ {
+  "cle": "pieds",
+  "libelle": "Soin des pieds"
+ },
+ {
+  "cle": "quotidien",
+  "libelle": "Gestes du quotidien"
+ }
+]

@@ -1,0 +1,157 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "equipe-1280.webp",
+      "poids": 79738,
+      "sujet": {
+        "x": 600,
+        "y": 164,
+        "l": 600,
+        "h": 461
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "le-pole",
+      "langue": "fr",
+      "fichier": "assets/partage/le-pole-fr.jpg",
+      "gabarit": "droite",
+      "image": "entree-800.webp",
+      "poids": 71384,
+      "sujet": {
+        "x": 713,
+        "y": 30,
+        "l": 401,
+        "h": 563
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "professionnels",
+      "langue": "fr",
+      "fichier": "assets/partage/professionnels-fr.jpg",
+      "gabarit": "droite",
+      "image": "equipe-1280.webp",
+      "poids": 74094,
+      "sujet": {
+        "x": 600,
+        "y": 164,
+        "l": 600,
+        "h": 461
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "rendez-vous",
+      "langue": "fr",
+      "fichier": "assets/partage/rendez-vous-fr.jpg",
+      "gabarit": "droite",
+      "image": "secretariat-800.webp",
+      "poids": 49902,
+      "sujet": {
+        "x": 736,
+        "y": 20,
+        "l": 387,
+        "h": 510
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

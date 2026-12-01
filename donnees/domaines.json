@@ -1,0 +1,26 @@
+[
+ {
+  "cle": "tous",
+  "libelle": "Tous"
+ },
+ {
+  "cle": "enfance",
+  "libelle": "Enfance et famille"
+ },
+ {
+  "cle": "corps",
+  "libelle": "Corps et mouvement"
+ },
+ {
+  "cle": "nutrition",
+  "libelle": "Nutrition"
+ },
+ {
+  "cle": "psy",
+  "libelle": "Psychologie et relation"
+ },
+ {
+  "cle": "secretariat",
+  "libelle": "Secrétariat"
+ }
+]

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Pôle Santé Wemperhardt · directions</title>
+<style>
+@font-face{font-family:Fraunces;src:url(fraunces-latin-full-normal.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:Fraunces;src:url(fraunces-latin-full-italic.woff2) format('woff2');font-weight:100 900;font-style:italic}
+@font-face{font-family:Bricolage;src:url(bricolage-grotesque-latin-standard-normal.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:YoungSerif;src:url(young-serif-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Outfit;src:url(outfit-latin-400-normal.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Outfit;src:url(outfit-latin-600-normal.woff2) format('woff2');font-weight:600}
+@font-face{font-family:Figtree;src:url(figtree-latin-400-normal.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Figtree;src:url(figtree-latin-600-normal.woff2) format('woff2');font-weight:600}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1920px;background:#2a2d30;font-family:Figtree,sans-serif;color:#1F2B2F;padding:28px}
+h1{color:#fff;font:600 26px Figtree;margin-bottom:4px}
+.sous{color:#b9c2c4;font-size:15px;margin-bottom:22px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dir{background:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.tete{padding:18px 22px 14px}
+.lettre{font:600 13px Figtree;letter-spacing:.12em;text-transform:uppercase;color:#6b7678}
+.nom{font:600 24px Figtree;margin:4px 0 6px}
+.reco{display:inline-block;background:#386662;color:#fff;font:600 12px Figtree;padding:3px 9px;border-radius:99px;vertical-align:middle;margin-left:8px}
+.ambiance{font-size:14.5px;line-height:1.45;color:#3c474a}
+.esq{height:350px;position:relative;overflow:hidden}
+.bloc{padding:14px 22px;border-top:1px solid #eceeee}
+.bloc h3{font:600 12px Figtree;letter-spacing:.1em;text-transform:uppercase;color:#7a8486;margin-bottom:8px}
+.pal{display:flex;gap:6px}
+.sw{flex:1;border-radius:8px;height:58px;padding:6px 7px;font-size:11px;line-height:1.25;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid rgba(0,0,0,.08)}
+.typo{display:flex;flex-direction:column;gap:4px}
+ol,ul{padding-left:18px;font-size:13.5px;line-height:1.5;color:#2d383b}
+p.t{font-size:13.5px;line-height:1.5;color:#2d383b}
+.mini{font-size:12px;color:#6b7678}
+/* A */
+.A .esq{background:#F7F4EF}
+.A .esq .nav{position:absolute;top:0;left:0;right:0;height:38px;display:flex;align-items:center;gap:16px;padding:0 18px;font-size:11px;color:#1F2B2F;background:#F7F4EF;border-bottom:1px solid #e3ded6}
+.A .esq .nav b{margin-right:auto;display:flex;align-items:center;gap:6px;font-weight:600}
+.A .esq .nav img{width:20px;border-radius:4px}
+.A .esq .nav .bt{background:#386662;color:#fff;padding:5px 10px;border-radius:99px}
+.A .titreA{position:absolute;left:20px;top:62px;width:290px;font:400 33px/1.04 Fraunces;font-variation-settings:'SOFT' 100,'opsz' 72;letter-spacing:-.01em}
+.A .titreA em{color:#386662;font-style:italic}
+.A .chapo{position:absolute;left:20px;top:210px;width:270px;font-size:12px;line-height:1.45;color:#3c474a}
+.A .cta{position:absolute;left:20px;top:268px;display:flex;gap:8px;font-size:11px}
+.A .cta span{background:#386662;color:#fff;padding:7px 12px;border-radius:99px}
+.A .cta i{font-style:normal;border:1px solid #386662;color:#386662;padding:6px 11px;border-radius:99px}
+.A .statut{position:absolute;left:20px;top:312px;font-size:11px;color:#386662;display:flex;align-items:center;gap:6px}
+.A .statut:before{content:"";width:8px;height:8px;border-radius:50%;background:#4f9a72}
+.A .photoA{position:absolute;right:16px;top:54px;width:300px;height:280px;border-radius:150px 150px 22px 22px;overflow:hidden}
+.A .photoA img{width:100%;height:100%;object-fit:cover;object-position:52% 50%}
+.A .coeur{position:absolute;right:250px;top:46px;width:86px;opacity:.9}
+/* B */
+.B .esq{background:#1F2B2F;color:#F4F1EA}
+.B .esq .nav{position:absolute;top:0;left:0;right:0;height:38px;display:flex;align-items:center;gap:16px;padding:0 18px;font-size:11px;color:#dfe6e4;border-bottom:1px solid #33444a}
+.B .esq .nav b{margin-right:auto}
+.B .esq .nav .bt{background:#D9B45A;color:#1F2B2F;padding:5px 10px;border-radius:4px;font-weight:600}
+.B .titreB{position:absolute;left:20px;top:58px;font:800 46px/.92 Bricolage;letter-spacing:-.025em;text-transform:none;width:330px}
+.B .titreB em{font-style:normal;color:#D9B45A}
+.B .plaques{position:absolute;right:20px;top:58px;width:200px;display:flex;flex-direction:column;gap:6px;background:#141c1f;padding:10px;border-radius:6px}
+.B .plaque{height:18px;border-radius:2px;background:linear-gradient(100deg,#b8913f,#e8cf8a 45%,#b8913f);font:600 8.5px Figtree;color:#3a2d10;display:flex;align-items:center;padding:0 7px;letter-spacing:.02em}
+.B .plaque:nth-child(odd){transform:translateX(-6px)}
+.B .bas{position:absolute;left:20px;right:20px;bottom:16px;height:92px;border-radius:6px;overflow:hidden}
+.B .bas img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;filter:saturate(.9)}
+.B .chapo{position:absolute;left:20px;top:206px;width:270px;font-size:12px;line-height:1.45;color:#c9d2d0}
+/* C */
+.C .esq{background:#FAF5EC}
+.C .esq .nav{position:absolute;top:0;left:0;right:0;height:38px;display:flex;align-items:center;gap:16px;padding:0 18px;font-size:11px;font-family:Outfit;border-bottom:1px solid #eadfcd}
+.C .esq .nav b{margin-right:auto;font-weight:600}
+.C .esq .nav .bt{background:#2F5F5B;color:#fff;padding:5px 10px;border-radius:99px}
+.C .titreC{position:absolute;left:20px;top:56px;width:520px;font:400 34px/1.06 YoungSerif}
+.C .titreC em{font-style:normal;color:#B4532F}
+.C .frise{position:absolute;left:0;right:0;top:170px;height:170px}
+.C .frise svg{position:absolute;inset:0}
+.C .age{position:absolute;top:62px;width:84px;text-align:center;font:600 10.5px Outfit;color:#2F5F5B}
+.C .age img{width:62px;height:62px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 5px;border:3px solid #FAF5EC;box-shadow:0 0 0 1.5px #2F5F5B}
+.C .age small{display:block;font-weight:400;color:#6b5f52}
+</style></head><body>
+<h1>Pôle Santé Wemperhardt · trois directions</h1>
+<p class="sous">Toutes partent des vraies photos du pôle (équipe devant l'entrée, 12 portraits, plaques de l'entrée) et du logo « cœur dans les mains ». Esquisses du premier écran, ordinateur.</p>
+<div class="cols">
+
+<section class="dir A">
+<div class="tete"><p class="lettre">Direction A</p><p class="nom">La main tendue <span class="reco">Recommandé</span></p>
+<p class="ambiance">Clair, doux et rassurant, sans froideur d'hôpital. Le lin et la sauge du logo, de grandes photos de l'équipe, des titres ronds avec un mot en italique. On sent des gens, pas une clinique.</p></div>
+<div class="esq">
+<div class="nav"><b><img src="logo.png" alt="">Pôle Santé</b><span>Professionnels</span><span>Le pôle</span><span>Accès</span><span class="bt">Prendre rendez-vous</span></div>
+<p class="titreA">Douze métiers du soin, <em>une seule</em> adresse.</p>
+<p class="chapo">Médecin, kiné, ostéo, psys, sage-femme, diététiciennes… au 1er étage du Shopping Center Massen, sur rendez-vous.</p>
+<p class="cta"><span>Appeler le secrétariat</span><i>Trouver un professionnel</i></p>
+<p class="statut">Secrétariat joignable · jusqu'à 18 h</p>
+<div class="photoA"><img src="equipe.jpg" alt=""></div>
+</div>
+<div class="bloc"><h3>Palette</h3><div class="pal">
+<div class="sw" style="background:#F7F4EF">Lin<br>#F7F4EF<br>fond</div>
+<div class="sw" style="background:#E7EFED">Sauge<br>#E7EFED<br>2e fond</div>
+<div class="sw" style="background:#1F2B2F;color:#fff">Ardoise<br>#1F2B2F<br>texte, appel final</div>
+<div class="sw" style="background:#386662;color:#fff">Sapin<br>#386662<br>boutons · 6,5:1</div>
+<div class="sw" style="background:#6E9F9C;color:#1F2B2F">Logo<br>#6E9F9C<br>décor</div>
+<div class="sw" style="background:#F2B33D">Moutarde<br>#F2B33D<br>pastilles</div></div></div>
+<div class="bloc typo"><h3>Typographies</h3>
+<p style="font:400 26px/1.1 Fraunces;font-variation-settings:'SOFT' 100">Fraunces douce, <em style="color:#386662">italique</em></p>
+<p class="t">Figtree pour le texte : lisible, ronde, sobre. 17 px sur ordinateur.</p></div>
+<div class="bloc"><h3>Accueil (9 écrans)</h3><ol>
+<li>Ouverture : titre + photo d'équipe dans une arche, statut du secrétariat</li>
+<li>« Pour qui venez-vous ? » : 6 besoins, les portraits concernés s'allument</li>
+<li>L'équipe : 12 grands portraits qui glissent au défilement</li>
+<li>Prendre rendez-vous : 3 voies (secrétariat, ligne directe, en ligne) + à domicile</li>
+<li>Le lieu : entrée en grand, laboratoire Ketterthill sur place, accessibilité</li>
+<li>Accès : plan dessiné qui se trace jusqu'à la porte (Aral, ascenseur, parking)</li>
+<li>Appel final ardoise : secrétariat, horaires, 112</li></ol></div>
+<div class="bloc"><h3>Idée et animations</h3><p class="t">Le trait du logo (cœur dans les mains) se dessine à l'intro puis s'ouvre sur l'équipe ; il revient en petit au voile (vague sauge) et dans l'appel final. Portraits qui s'allument selon le besoin, cartes qui glissent, chemin d'accès tracé, titres qui montent ligne par ligne.</p>
+<p class="mini" style="margin-top:6px">Favorite la plus proche par le niveau : Nolanis (clair, cartes nettes, sommaire des métiers).</p></div>
+</section>
+
+<section class="dir B">
+<div class="tete"><p class="lettre">Direction B</p><p class="nom">Les plaques de l'entrée</p>
+<p class="ambiance">Plus graphique et contemporain : ouverture ardoise, grands titres serrés, le laiton des plaques gravées à côté de la porte comme fil. Sections claires pour tout le reste (annuaire, accès, formulaire).</p></div>
+<div class="esq">
+<div class="nav"><b>PÔLE SANTÉ · WEMPERHARDT</b><span>Professionnels</span><span>Le pôle</span><span>Accès</span><span class="bt">Rendez-vous</span></div>
+<p class="titreB">Douze portes, <em>une entrée.</em></p>
+<p class="chapo">Le centre médical et paramédical du Nord, au 1er étage du Shopping Center Massen.</p>
+<div class="plaques"><span class="plaque">Dr E. Gkiougki · Pédiatre</span><span class="plaque">V. Halbardier · Kiné</span><span class="plaque">T. Paquay · Ostéopathe</span><span class="plaque">C. Baltaci · Psychologue</span><span class="plaque">N. Bastos · Sage-femme</span><span class="plaque">D. Bojanic · Diététicienne</span></div>
+<div class="bas"><img src="equipe.jpg" alt=""></div>
+</div>
+<div class="bloc"><h3>Palette</h3><div class="pal">
+<div class="sw" style="background:#FBFAF8">Blanc cassé<br>#FBFAF8<br>fond</div>
+<div class="sw" style="background:#1F2B2F;color:#fff">Ardoise<br>#1F2B2F<br>ouvertures</div>
+<div class="sw" style="background:#E9EFEE">Brume<br>#E9EFEE<br>2e fond</div>
+<div class="sw" style="background:#D9B45A">Laiton<br>#D9B45A<br>boutons · 8:1</div>
+<div class="sw" style="background:#386662;color:#fff">Sapin<br>#386662<br>liens</div></div></div>
+<div class="bloc typo"><h3>Typographies</h3>
+<p style="font:800 28px/1 Bricolage;letter-spacing:-.02em">Bricolage Grotesque</p>
+<p class="t">Figtree pour le texte. Titres très grands et serrés, chiffres en grand.</p></div>
+<div class="bloc"><h3>Accueil (9 écrans)</h3><ol>
+<li>Ouverture ardoise : les plaques arrivent une à une, titre, photo d'équipe</li>
+<li>Annuaire en plaques : clic sur une plaque, la fiche s'ouvre (portrait, contact)</li>
+<li>Photo d'équipe plein cadre qui s'ouvre au défilement</li>
+<li>Rendez-vous en 3 voies, horaires du secrétariat</li>
+<li>Chiffres vrais en grand : 12 · 1er étage · 8 h 30–18 h</li>
+<li>Accès : l'entrée en grand, étapes jusqu'à la porte</li>
+<li>Appel final ardoise et laiton</li></ol></div>
+<div class="bloc"><h3>Idée et animations</h3><p class="t">Les vraies plaques gravées de l'entrée deviennent l'annuaire du site : elles glissent, brillent au passage, se retournent en fiche. Voile en rideau (deux portes qui s'ouvrent). Plus spectaculaire, un peu moins chaleureux.</p>
+<p class="mini" style="margin-top:6px">Favorite la plus proche par le niveau : Efficience Triathlon (ardoise, titres francs, chiffres).</p></div>
+</section>
+
+<section class="dir C">
+<div class="tete"><p class="lettre">Direction C</p><p class="nom">Au fil des âges</p>
+<p class="ambiance">Chaleureux et familial : papier crème, pêche, sapin. Le site se range par moments de la vie (grossesse, bébé, enfance, adulte) et montre qui accompagne à chaque étape.</p></div>
+<div class="esq">
+<div class="nav"><b>Pôle Santé Wemperhardt</b><span>Professionnels</span><span>Le pôle</span><span>Accès</span><span class="bt">Prendre rendez-vous</span></div>
+<p class="titreC">De la grossesse à l'âge adulte, <em>on vous suit</em> près de chez vous.</p>
+<div class="frise"><svg viewBox="0 0 620 170" preserveAspectRatio="none"><path d="M0 92 C120 40 200 140 320 90 S520 40 620 86" fill="none" stroke="#2F5F5B" stroke-width="2" stroke-dasharray="5 6"/></svg>
+<div class="age" style="left:28px"><img src="p-osteopathe-thierry-paquay-2.jpg" alt="">Grossesse<small>sage-femme</small></div>
+<div class="age" style="left:150px;top:80px"><img src="p-osteopathe-thierry-paquay-3.jpg" alt="">Bébé<small>pédiatre, psychomot.</small></div>
+<div class="age" style="left:272px;top:50px"><img src="p-professionnels-sante-3.jpg" alt="">Enfance<small>ergo, psy enfants</small></div>
+<div class="age" style="left:394px;top:34px"><img src="p-professionnels-sante.jpg" alt="">Adulte<small>kiné, ostéo, psy</small></div>
+<div class="age" style="left:516px;top:50px"><img src="p-osteopathe-thierry-paquay-4.jpg" alt="">Au quotidien<small>pieds, nutrition</small></div></div>
+</div>
+<div class="bloc"><h3>Palette</h3><div class="pal">
+<div class="sw" style="background:#FAF5EC">Papier<br>#FAF5EC<br>fond</div>
+<div class="sw" style="background:#F6E3D6">Pêche<br>#F6E3D6<br>2e fond</div>
+<div class="sw" style="background:#2F5F5B;color:#fff">Sapin<br>#2F5F5B<br>boutons · 7,2:1</div>
+<div class="sw" style="background:#B4532F;color:#fff">Terre cuite<br>#B4532F<br>mot du titre</div>
+<div class="sw" style="background:#1F2B2F;color:#fff">Ardoise<br>#1F2B2F<br>texte</div></div></div>
+<div class="bloc typo"><h3>Typographies</h3>
+<p style="font:400 26px/1.1 YoungSerif">Young Serif, <span style="color:#B4532F">ronde</span></p>
+<p class="t" style="font-family:Outfit">Outfit pour le texte : géométrique, aérée.</p></div>
+<div class="bloc"><h3>Accueil (9 écrans)</h3><ol>
+<li>Ouverture : titre + frise des âges qui se dessine, portraits posés au bon moment</li>
+<li>Rangée des âges qui glisse au défilement, pros de chaque étape</li>
+<li>Photo d'équipe en grand</li>
+<li>Rendez-vous : 3 voies, au cabinet ou à domicile</li>
+<li>Le lieu et le laboratoire sur place</li>
+<li>Accès : plan qui se trace</li>
+<li>Appel final</li></ol></div>
+<div class="bloc"><h3>Idée et animations</h3><p class="t">Une ligne de vie en pointillés traverse l'accueil et relie les pros par âge. Très parlant pour l'axe enfance du pôle (pédiatre néonat, sage-femme, psychomotricienne), moins pour les adultes (pieds, sexologie).</p>
+<p class="mini" style="margin-top:6px">Favorite la plus proche par le niveau : Tiki Cassis (frise, serif chaleureux, photos).</p></div>
+</section>
+</div></body></html>

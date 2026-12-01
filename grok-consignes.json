@@ -1,0 +1,86 @@
+{
+  "client": "Pôle Santé Wemperhardt",
+  "activite": "santé",
+  "direction": "La main tendue",
+  "date": "2026-12-01T15:52:04.664Z",
+  "images": [
+    {
+      "nom": "pole-ouverture",
+      "fichier": "pole-ouverture.jpg",
+      "page": "le-pole",
+      "emplacement": "Le pôle · ouverture (fond plein cadre, titre à gauche) (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A pale sage green lime-plaster wall lit by soft morning daylight, the soft diffuse shadow of a tall window mullion and of a few eucalyptus leaves falling across the wall, a single eucalyptus branch in a clear glass vase standing on a small pale oak shelf placed to one side, a large calm empty wall area for a title, extremely minimal, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, calm, warm and reassuring mood, palette of soft linen white, pale sage green, muted teal and a small touch of mustard yellow, soft morning daylight from a tall side window, tactile lime plaster, pale oak, raw linen and glazed white ceramic, set in a small town of northern Europe on a bright winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "pole-ouverture",
+      "fichier": "pole-ouverture-mobile.jpg",
+      "page": "le-pole",
+      "emplacement": "Le pôle · ouverture (fond plein cadre, titre à gauche) (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A pale sage green lime-plaster wall lit by soft morning daylight, the soft diffuse shadow of a tall window mullion and of a few eucalyptus leaves falling across the wall, a single eucalyptus branch in a clear glass vase standing on a small pale oak shelf placed to one side, a large calm empty wall area for a title, extremely minimal, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, calm, warm and reassuring mood, palette of soft linen white, pale sage green, muted teal and a small touch of mustard yellow, soft morning daylight from a tall side window, tactile lime plaster, pale oak, raw linen and glazed white ceramic, set in a small town of northern Europe on a bright winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "pole-hygiene",
+      "fichier": "pole-hygiene.jpg",
+      "page": "le-pole",
+      "emplacement": "Le pôle · section « Votre santé, notre priorité » (grande carte à côté du texte)",
+      "role": "carte-service",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A clean glazed white ceramic washbasin set against pale sage tiles, a thin stream of clear water running from a simple brushed steel tap, a fresh bar of white soap on a small oak dish, soft morning daylight from a side window, calm and fresh, no hands, no people. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, calm, warm and reassuring mood, palette of soft linen white, pale sage green, muted teal and a small touch of mustard yellow, soft morning daylight from a tall side window, tactile lime plaster, pale oak, raw linen and glazed white ceramic, set in a small town of northern Europe on a bright winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "pole-analyses",
+      "fichier": "pole-analyses.jpg",
+      "page": "le-pole",
+      "emplacement": "Le pôle · section laboratoire d'analyses (grande carte)",
+      "role": "carte-service",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A neat row of clean, empty, unlabelled glass sample tubes standing in a simple white rack on a pale oak counter, soft morning daylight from a side window, a small eucalyptus sprig in the background softly out of focus, calm, clean and reassuring, no liquid, no blood, no needle, no people. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, calm, warm and reassuring mood, palette of soft linen white, pale sage green, muted teal and a small touch of mustard yellow, soft morning daylight from a tall side window, tactile lime plaster, pale oak, raw linen and glazed white ceramic, set in a small town of northern Europe on a bright winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "domicile",
+      "fichier": "domicile.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · prendre rendez-vous, carte « À domicile » (à côté de la photo de l'entrée)",
+      "role": "carte-service",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "The front door of a modest family house in a small village of northern Europe, a painted sage green wooden door with a simple brass handle, a doormat and a potted evergreen plant beside the step, soft winter morning light, light frost on the path, welcoming and calm, no people, no house number, no readable text. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, calm, warm and reassuring mood, palette of soft linen white, pale sage green, muted teal and a small touch of mustard yellow, soft morning daylight from a tall side window, tactile lime plaster, pale oak, raw linen and glazed white ceramic, set in a small town of northern Europe on a bright winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "page-404.jpg",
+      "page": "404",
+      "emplacement": "Page 404 · image en tête de page",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A quiet corridor wall of pale sage lime plaster with a closed pale oak door at the far right, soft daylight falling diagonally across the wall, a single small eucalyptus branch in a glass vase on the floor beside the door, calm and slightly whimsical, as if someone took a wrong turn, the left half of the frame empty for a title, no people, no signs, no readable text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, calm, warm and reassuring mood, palette of soft linen white, pale sage green, muted teal and a small touch of mustard yellow, soft morning daylight from a tall side window, tactile lime plaster, pale oak, raw linen and glazed white ceramic, set in a small town of northern Europe on a bright winter morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}
