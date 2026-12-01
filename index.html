@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/fraunces-soft.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F7F4EF">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -138,146 +138,269 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="chapo">Choisissez ce qui vous amène : les professionnels concernés s&#39;allument. Si vous hésitez, le secrétariat vous oriente.</p>
     </div>
     <div class="orientation" data-orientation data-compte-tous="{n} professionnels au 1er étage" data-compte-besoin="{n} pour « {besoin} »">
-      <div class="besoins" data-effet="orientation" role="group" aria-label="Ce qui vous amène">
-        <button type="button" class="besoin" data-besoin="tous" aria-pressed="true">Tout le pôle</button><button type="button" class="besoin" data-besoin="bebe" aria-pressed="false">Bébé et enfant</button><button type="button" class="besoin" data-besoin="grossesse" aria-pressed="false">Grossesse et naissance</button><button type="button" class="besoin" data-besoin="douleurs" aria-pressed="false">Dos, douleurs, mouvement</button><button type="button" class="besoin" data-besoin="alimentation" aria-pressed="false">Alimentation</button><button type="button" class="besoin" data-besoin="emotions" aria-pressed="false">Émotions et relations</button><button type="button" class="besoin" data-besoin="pieds" aria-pressed="false">Soin des pieds</button><button type="button" class="besoin" data-besoin="quotidien" aria-pressed="false">Gestes du quotidien</button>
+      <div class="besoins-barre" data-besoins-barre>
+        <div class="besoins" data-effet="orientation" role="group" aria-label="Ce qui vous amène">
+          <button type="button" class="besoin" data-besoin="tous" aria-pressed="true">Tout le pôle</button><button type="button" class="besoin" data-besoin="bebe" aria-pressed="false">Bébé et enfant</button><button type="button" class="besoin" data-besoin="grossesse" aria-pressed="false">Grossesse et naissance</button><button type="button" class="besoin" data-besoin="douleurs" aria-pressed="false">Dos, douleurs, mouvement</button><button type="button" class="besoin" data-besoin="alimentation" aria-pressed="false">Alimentation</button><button type="button" class="besoin" data-besoin="emotions" aria-pressed="false">Émotions et relations</button><button type="button" class="besoin" data-besoin="pieds" aria-pressed="false">Soin des pieds</button><button type="button" class="besoin" data-besoin="quotidien" aria-pressed="false">Gestes du quotidien</button>
+        </div>
+        <p class="orientation-compte" aria-live="polite" data-orientation-compte>12 professionnels au 1er étage</p>
       </div>
-      <p class="orientation-compte" aria-live="polite" data-orientation-compte>12 professionnels au 1er étage</p>
-      <ul class="portraits" data-anime="cascade">
-        <li class="portrait" data-besoins="bebe grossesse">
-          <a class="portrait-lien" href="/professionnels#evangelia-gkiougki" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:50% 30%">
+      <p class="orientation-indice"><span class="indice-souris">Cliquez sur un visage pour le retourner</span><span class="indice-doigt">Touchez un visage pour le retourner</span></p>
+      <ul class="portraits" data-portraits data-anime="cascade">
+        <li class="portrait" data-besoins="douleurs" data-rang="0">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:51% 32%">
   <picture>
-    <img src="/assets/images/evangelia-gkiougki-300.webp" srcset="/assets/images/evangelia-gkiougki-300.webp 300w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="300" height="400" loading="lazy" decoding="async">
+    <img src="/assets/images/virgile-halbardier-800.webp" srcset="/assets/images/virgile-halbardier-400.webp 400w, /assets/images/virgile-halbardier-800.webp 800w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="800" height="1067" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Pédiatre</span>
-            <span class="portrait-nom">Dr Evangelia Gkiougki</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+35220331597"><span class="moyen-pic" aria-hidden="true">☏</span>Via le secrétariat</a></p>
-        </li><li class="portrait" data-besoins="quotidien">
-          <a class="portrait-lien" href="/professionnels#danute-paulauskaite" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:58% 35%">
+              <p class="portrait-metier">Kinésithérapeute</p>
+              <p class="portrait-nom">Virgile Halbardier</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#virgile-halbardier" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-virgile-halbardier" inert>
+              <p class="portrait-metier">Kinésithérapeute</p>
+              <p class="portrait-nom">Virgile Halbardier</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+352661470869" aria-label="Appeler Virgile Halbardier : +352 661 470 869"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 661 470 869</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/kinesitherapeute/virgile-halbardier-2155728#26405" target="_blank" rel="noopener" aria-label="Réserver sur Doctena, Virgile Halbardier (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>Réserver sur Doctena</a></p>
+              <a href="/professionnels#virgile-halbardier" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-virgile-halbardier" aria-label="Comment joindre Virgile Halbardier" data-superpose></button>
+        </li><li class="portrait" data-besoins="quotidien" data-rang="1">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:58% 35%">
   <picture>
-    <img src="/assets/images/danute-paulauskaite-800.webp" srcset="/assets/images/danute-paulauskaite-400.webp 400w, /assets/images/danute-paulauskaite-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+    <img src="/assets/images/danute-paulauskaite-800.webp" srcset="/assets/images/danute-paulauskaite-400.webp 400w, /assets/images/danute-paulauskaite-800.webp 800w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="800" height="1067" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Ergothérapeute</span>
-            <span class="portrait-nom">Danute Paulauskaite</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+352621794611" aria-label="Appeler Danute Paulauskaite : +352 621 794 611"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 621 794 611</span></a></p>
-        </li><li class="portrait" data-besoins="douleurs">
-          <a class="portrait-lien" href="/professionnels#virgile-halbardier" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:51% 32%">
+              <p class="portrait-metier">Ergothérapeute</p>
+              <p class="portrait-nom">Danute Paulauskaite</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#danute-paulauskaite" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-danute-paulauskaite" inert>
+              <p class="portrait-metier">Ergothérapeute</p>
+              <p class="portrait-nom">Danute Paulauskaite</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+352621794611" aria-label="Appeler Danute Paulauskaite : +352 621 794 611"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 621 794 611</span></a></p>
+              <a href="/professionnels#danute-paulauskaite" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-danute-paulauskaite" aria-label="Comment joindre Danute Paulauskaite" data-superpose></button>
+        </li><li class="portrait" data-besoins="emotions" data-rang="2">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:54% 32%">
   <picture>
-    <img src="/assets/images/virgile-halbardier-800.webp" srcset="/assets/images/virgile-halbardier-400.webp 400w, /assets/images/virgile-halbardier-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+    <img src="/assets/images/celine-baltaci-800.webp" srcset="/assets/images/celine-baltaci-400.webp 400w, /assets/images/celine-baltaci-800.webp 800w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="800" height="1067" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Kinésithérapeute</span>
-            <span class="portrait-nom">Virgile Halbardier</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+352661470869" aria-label="Appeler Virgile Halbardier : +352 661 470 869"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 661 470 869</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/kinesitherapeute/virgile-halbardier-2155728#26405" target="_blank" rel="noopener" aria-label="Rendez-vous en ligne sur Doctena, Virgile Halbardier (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>En ligne</a></p>
-        </li><li class="portrait" data-besoins="emotions">
-          <a class="portrait-lien" href="/professionnels#celine-baltaci" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:54% 32%">
+              <p class="portrait-metier">Psychologue clinicienne</p>
+              <p class="portrait-nom">Céline Baltaci</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#celine-baltaci" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-celine-baltaci" inert>
+              <p class="portrait-metier">Psychologue clinicienne</p>
+              <p class="portrait-nom">Céline Baltaci</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+352661465347" aria-label="Appeler Céline Baltaci : +352 661 465 347"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 661 465 347</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/psychologue-clinicien/celine-baltaci-1889417#24310" target="_blank" rel="noopener" aria-label="Réserver sur Doctena, Céline Baltaci (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>Réserver sur Doctena</a></p>
+              <a href="/professionnels#celine-baltaci" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-celine-baltaci" aria-label="Comment joindre Céline Baltaci" data-superpose></button>
+        </li><li class="portrait" data-besoins="grossesse" data-rang="3">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:57% 32%">
   <picture>
-    <img src="/assets/images/celine-baltaci-800.webp" srcset="/assets/images/celine-baltaci-400.webp 400w, /assets/images/celine-baltaci-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+    <img src="/assets/images/nadia-bastos-800.webp" srcset="/assets/images/nadia-bastos-400.webp 400w, /assets/images/nadia-bastos-800.webp 800w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="800" height="1067" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Psychologue clinicienne</span>
-            <span class="portrait-nom">Céline Baltaci</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+352661465347" aria-label="Appeler Céline Baltaci : +352 661 465 347"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 661 465 347</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/psychologue-clinicien/celine-baltaci-1889417#24310" target="_blank" rel="noopener" aria-label="Rendez-vous en ligne sur Doctena, Céline Baltaci (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>En ligne</a></p>
-        </li><li class="portrait" data-besoins="douleurs">
-          <a class="portrait-lien" href="/professionnels#thierry-paquay" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:48% 30%">
+              <p class="portrait-metier">Sage-femme</p>
+              <p class="portrait-nom">Nadia Bastos</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#nadia-bastos" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-nadia-bastos" inert>
+              <p class="portrait-metier">Sage-femme</p>
+              <p class="portrait-nom">Nadia Bastos</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+352691339272" aria-label="Appeler Nadia Bastos : +352 691 339 272"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 691 339 272</span></a></p>
+              <a href="/professionnels#nadia-bastos" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-nadia-bastos" aria-label="Comment joindre Nadia Bastos" data-superpose></button>
+        </li><li class="portrait" data-besoins="douleurs" data-rang="4">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:48% 30%">
   <picture>
-    <img src="/assets/images/thierry-paquay-800.webp" srcset="/assets/images/thierry-paquay-400.webp 400w, /assets/images/thierry-paquay-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="800" height="1066" loading="lazy" decoding="async">
+    <img src="/assets/images/thierry-paquay-800.webp" srcset="/assets/images/thierry-paquay-400.webp 400w, /assets/images/thierry-paquay-800.webp 800w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="800" height="1066" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Ostéopathe</span>
-            <span class="portrait-nom">Thierry Paquay</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+352661189407" aria-label="Appeler Thierry Paquay : +352 661 189 407"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 661 189 407</span></a></p>
-        </li><li class="portrait" data-besoins="grossesse">
-          <a class="portrait-lien" href="/professionnels#nadia-bastos" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:57% 32%">
+              <p class="portrait-metier">Ostéopathe</p>
+              <p class="portrait-nom">Thierry Paquay</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#thierry-paquay" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-thierry-paquay" inert>
+              <p class="portrait-metier">Ostéopathe</p>
+              <p class="portrait-nom">Thierry Paquay</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+352661189407" aria-label="Appeler Thierry Paquay : +352 661 189 407"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 661 189 407</span></a></p>
+              <a href="/professionnels#thierry-paquay" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-thierry-paquay" aria-label="Comment joindre Thierry Paquay" data-superpose></button>
+        </li><li class="portrait" data-besoins="bebe grossesse" data-rang="5">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:50% 30%">
   <picture>
-    <img src="/assets/images/nadia-bastos-800.webp" srcset="/assets/images/nadia-bastos-400.webp 400w, /assets/images/nadia-bastos-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+    <img src="/assets/images/evangelia-gkiougki-300.webp" srcset="/assets/images/evangelia-gkiougki-300.webp 300w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="300" height="400" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Sage-femme</span>
-            <span class="portrait-nom">Nadia Bastos</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+352691339272" aria-label="Appeler Nadia Bastos : +352 691 339 272"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 691 339 272</span></a></p>
-        </li><li class="portrait" data-besoins="bebe quotidien">
-          <a class="portrait-lien" href="/professionnels#enaelle-graff" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:52% 35%">
+              <p class="portrait-metier">Pédiatre</p>
+              <p class="portrait-nom">Dr Evangelia Gkiougki</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#evangelia-gkiougki" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-evangelia-gkiougki" inert>
+              <p class="portrait-metier">Pédiatre</p>
+              <p class="portrait-nom">Dr Evangelia Gkiougki</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+35220331597" aria-label="Appeler le secrétariat : +352 20 33 15 97"><span class="moyen-pic" aria-hidden="true">☏</span>Appeler le secrétariat</a></p>
+              <a href="/professionnels#evangelia-gkiougki" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-evangelia-gkiougki" aria-label="Comment joindre Dr Evangelia Gkiougki" data-superpose></button>
+        </li><li class="portrait" data-besoins="alimentation" data-rang="6">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:59% 30%">
   <picture>
-    <img src="/assets/images/enaelle-graff-800.webp" srcset="/assets/images/enaelle-graff-400.webp 400w, /assets/images/enaelle-graff-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="800" height="1066" loading="lazy" decoding="async">
+    <img src="/assets/images/daria-bojanic-800.webp" srcset="/assets/images/daria-bojanic-400.webp 400w, /assets/images/daria-bojanic-800.webp 800w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="800" height="1067" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Psychomotricienne</span>
-            <span class="portrait-nom">Enaelle Graff</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+32475297571" aria-label="Appeler Enaelle Graff : +32 475 29 75 71"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+32 475 29 75 71</span></a></p>
-        </li><li class="portrait" data-besoins="alimentation">
-          <a class="portrait-lien" href="/professionnels#daria-bojanic" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:59% 30%">
+              <p class="portrait-metier">Diététicienne</p>
+              <p class="portrait-nom">Daria Bojanic</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#daria-bojanic" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-daria-bojanic" inert>
+              <p class="portrait-metier">Diététicienne</p>
+              <p class="portrait-nom">Daria Bojanic</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+352621408267" aria-label="Appeler Daria Bojanic : +352 621 408 267"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 621 408 267</span></a></p>
+              <a href="/professionnels#daria-bojanic" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-daria-bojanic" aria-label="Comment joindre Daria Bojanic" data-superpose></button>
+        </li><li class="portrait" data-besoins="bebe quotidien" data-rang="7">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:52% 35%">
   <picture>
-    <img src="/assets/images/daria-bojanic-800.webp" srcset="/assets/images/daria-bojanic-400.webp 400w, /assets/images/daria-bojanic-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+    <img src="/assets/images/enaelle-graff-800.webp" srcset="/assets/images/enaelle-graff-400.webp 400w, /assets/images/enaelle-graff-800.webp 800w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="800" height="1066" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Diététicienne</span>
-            <span class="portrait-nom">Daria Bojanic</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+352621408267" aria-label="Appeler Daria Bojanic : +352 621 408 267"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 621 408 267</span></a></p>
-        </li><li class="portrait" data-besoins="pieds">
-          <a class="portrait-lien" href="/professionnels#benedicte-devillers" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:48% 38%">
+              <p class="portrait-metier">Psychomotricienne</p>
+              <p class="portrait-nom">Enaelle Graff</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#enaelle-graff" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-enaelle-graff" inert>
+              <p class="portrait-metier">Psychomotricienne</p>
+              <p class="portrait-nom">Enaelle Graff</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+32475297571" aria-label="Appeler Enaelle Graff : +32 475 29 75 71"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+32 475 29 75 71</span></a></p>
+              <a href="/professionnels#enaelle-graff" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-enaelle-graff" aria-label="Comment joindre Enaelle Graff" data-superpose></button>
+        </li><li class="portrait" data-besoins="alimentation" data-rang="8">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:53% 33%">
   <picture>
-    <img src="/assets/images/benedicte-devillers-640.webp" srcset="/assets/images/benedicte-devillers-400.webp 400w, /assets/images/benedicte-devillers-640.webp 640w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="640" height="853" loading="lazy" decoding="async">
+    <img src="/assets/images/brithany-lormiez-800.webp" srcset="/assets/images/brithany-lormiez-400.webp 400w, /assets/images/brithany-lormiez-800.webp 800w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="800" height="1067" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Pédicure spécialisée</span>
-            <span class="portrait-nom">Bénédicte Devillers</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+352621520878" aria-label="Appeler Bénédicte Devillers : +352 621 520 878"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 621 520 878</span></a></p>
-        </li><li class="portrait" data-besoins="alimentation">
-          <a class="portrait-lien" href="/professionnels#brithany-lormiez" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:53% 33%">
+              <p class="portrait-metier">Diététicienne</p>
+              <p class="portrait-nom">Brithany Lormiez</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#brithany-lormiez" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-brithany-lormiez" inert>
+              <p class="portrait-metier">Diététicienne</p>
+              <p class="portrait-nom">Brithany Lormiez</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+32491256598" aria-label="Appeler Brithany Lormiez : +32 491 25 65 98"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+32 491 25 65 98</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/dieteticien/brithany-lormiez-1960269#24697" target="_blank" rel="noopener" aria-label="Réserver sur Doctena, Brithany Lormiez (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>Réserver sur Doctena</a></p>
+              <a href="/professionnels#brithany-lormiez" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-brithany-lormiez" aria-label="Comment joindre Brithany Lormiez" data-superpose></button>
+        </li><li class="portrait" data-besoins="pieds" data-rang="9">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:48% 38%">
   <picture>
-    <img src="/assets/images/brithany-lormiez-800.webp" srcset="/assets/images/brithany-lormiez-400.webp 400w, /assets/images/brithany-lormiez-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+    <img src="/assets/images/benedicte-devillers-640.webp" srcset="/assets/images/benedicte-devillers-400.webp 400w, /assets/images/benedicte-devillers-640.webp 640w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="640" height="853" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Diététicienne</span>
-            <span class="portrait-nom">Brithany Lormiez</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+32491256598" aria-label="Appeler Brithany Lormiez : +32 491 25 65 98"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+32 491 25 65 98</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/dieteticien/brithany-lormiez-1960269#24697" target="_blank" rel="noopener" aria-label="Rendez-vous en ligne sur Doctena, Brithany Lormiez (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>En ligne</a></p>
-        </li><li class="portrait" data-besoins="bebe emotions">
-          <a class="portrait-lien" href="/professionnels#alina-kholchenko" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:57% 25%">
+              <p class="portrait-metier">Pédicure spécialisée</p>
+              <p class="portrait-nom">Bénédicte Devillers</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#benedicte-devillers" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-benedicte-devillers" inert>
+              <p class="portrait-metier">Pédicure spécialisée</p>
+              <p class="portrait-nom">Bénédicte Devillers</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+352621520878" aria-label="Appeler Bénédicte Devillers : +352 621 520 878"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 621 520 878</span></a></p>
+              <a href="/professionnels#benedicte-devillers" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-benedicte-devillers" aria-label="Comment joindre Bénédicte Devillers" data-superpose></button>
+        </li><li class="portrait" data-besoins="emotions" data-rang="10">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:47% 30%">
   <picture>
-    <img src="/assets/images/alina-kholchenko-680.webp" srcset="/assets/images/alina-kholchenko-400.webp 400w, /assets/images/alina-kholchenko-680.webp 680w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="680" height="907" loading="lazy" decoding="async">
+    <img src="/assets/images/sarah-ramos-800.webp" srcset="/assets/images/sarah-ramos-400.webp 400w, /assets/images/sarah-ramos-800.webp 800w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="800" height="1066" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Psychologue pour enfants</span>
-            <span class="portrait-nom">Alina Kholchenko</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+35220331597"><span class="moyen-pic" aria-hidden="true">☏</span>Via le secrétariat</a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/psychologue/alina-kholchenko-2099388#25674" target="_blank" rel="noopener" aria-label="Rendez-vous en ligne sur Doctena, Alina Kholchenko (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>En ligne</a></p>
-        </li><li class="portrait" data-besoins="emotions">
-          <a class="portrait-lien" href="/professionnels#sarah-ramos" data-libelle="Professionnels">
-            <figure class="media portrait-media" style="--cadrage:47% 30%">
+              <p class="portrait-metier">Sexologue</p>
+              <p class="portrait-nom">Sarah Ramos</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#sarah-ramos" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-sarah-ramos" inert>
+              <p class="portrait-metier">Sexologue</p>
+              <p class="portrait-nom">Sarah Ramos</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+352691540088" aria-label="Appeler Sarah Ramos : +352 691 540 088"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 691 540 088</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/psychologue/sarah-ramos-2118826#26054" target="_blank" rel="noopener" aria-label="Réserver sur Doctena, Sarah Ramos (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>Réserver sur Doctena</a></p>
+              <a href="/professionnels#sarah-ramos" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-sarah-ramos" aria-label="Comment joindre Sarah Ramos" data-superpose></button>
+        </li><li class="portrait" data-besoins="bebe emotions" data-rang="11">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              <figure class="media portrait-media" style="--cadrage:57% 25%">
   <picture>
-    <img src="/assets/images/sarah-ramos-800.webp" srcset="/assets/images/sarah-ramos-400.webp 400w, /assets/images/sarah-ramos-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px" alt="" width="800" height="1066" loading="lazy" decoding="async">
+    <img src="/assets/images/alina-kholchenko-680.webp" srcset="/assets/images/alina-kholchenko-400.webp 400w, /assets/images/alina-kholchenko-680.webp 680w" sizes="(max-width: 760px) 30vw, 200px" alt="" width="680" height="907" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <span class="portrait-metier">Sexologue</span>
-            <span class="portrait-nom">Sarah Ramos</span>
-          </a>
-          <p class="portrait-moyens"><a class="moyen" href="tel:+352691540088" aria-label="Appeler Sarah Ramos : +352 691 540 088"><span class="moyen-pic" aria-hidden="true">☏</span><span class="tel">+352 691 540 088</span></a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/psychologue/sarah-ramos-2118826#26054" target="_blank" rel="noopener" aria-label="Rendez-vous en ligne sur Doctena, Sarah Ramos (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>En ligne</a></p>
+              <p class="portrait-metier">Psychologue pour enfants</p>
+              <p class="portrait-nom">Alina Kholchenko</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              <a href="/professionnels#alina-kholchenko" class="portrait-sansjs lien-fort" data-libelle="Professionnels">Fiche et contacts</a>
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-alina-kholchenko" inert>
+              <p class="portrait-metier">Psychologue pour enfants</p>
+              <p class="portrait-nom">Alina Kholchenko</p>
+              <p class="portrait-moyens"><a class="moyen" href="tel:+35220331597" aria-label="Appeler le secrétariat : +352 20 33 15 97"><span class="moyen-pic" aria-hidden="true">☏</span>Appeler le secrétariat</a><a class="moyen moyen--ligne" href="https://www.doctena.lu/fr/specialite/psychologue/alina-kholchenko-2099388#25674" target="_blank" rel="noopener" aria-label="Réserver sur Doctena, Alina Kholchenko (s&#39;ouvre dans un nouvel onglet)"><span class="moyen-pic" aria-hidden="true">↗</span>Réserver sur Doctena</a></p>
+              <a href="/professionnels#alina-kholchenko" class="lien-fort portrait-fiche" data-libelle="Professionnels">Voir la fiche</a>
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-alina-kholchenko" aria-label="Comment joindre Alina Kholchenko" data-superpose></button>
         </li>
       </ul>
-      <p class="orientation-note">Orientation indicative, par métier : elle ne remplace pas l&#39;avis d&#39;un professionnel.</p>
+      <p class="orientation-pied"><span class="orientation-note">Orientation indicative, par métier : elle ne remplace pas l&#39;avis d&#39;un professionnel.</span><a href="/professionnels#annuaire" class="bouton bouton--contour" data-libelle="Professionnels">Voir l&#39;annuaire complet</a></p>
     </div>
   </div>
 </section>
@@ -334,7 +457,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur">
     <h2 class="visuellement-cache">Le pôle en quelques repères</h2>
     <ul class="reperes-liste" data-anime="cascade">
-      <li class="repere"><p class="repere-valeur"><strong data-compteur="12">12</strong></p><p class="repere-libelle">professionnels de santé sous le même toit</p></li><li class="repere"><p class="repere-valeur"><strong>1er</strong> <span>étage</span></p><p class="repere-libelle">ascenseur extérieur et escalier</p></li><li class="repere"><p class="repere-valeur"><strong>8 h 30</strong> <span>– 18 h</span></p><p class="repere-libelle">le secrétariat répond, du lundi au vendredi</p></li><li class="repere"><p class="repere-valeur"><strong>1</strong> <span>labo</span></p><p class="repere-libelle">d’analyses médicales à la même entrée</p></li>
+      <li class="repere"><p class="repere-valeur"><strong data-compteur="12">12</strong></p><p class="repere-libelle">professionnels de santé sous le même toit</p></li><li class="repere"><p class="repere-valeur"><strong>1er</strong> <span>étage</span></p><p class="repere-libelle">ascenseur extérieur et escalier</p></li><li class="repere"><p class="repere-valeur"><strong>8 h 30</strong> <span>– 18 h</span></p><p class="repere-libelle">le secrétariat répond, du lundi au vendredi</p></li><li class="repere"><p class="repere-valeur"><strong data-compteur="5">5</strong></p><p class="repere-libelle">professionnels réservables en ligne sur Doctena</p></li>
     </ul>
   </div>
 </section>
@@ -344,7 +467,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="surtitre">Venir au pôle</p>
       <h2 class="titre-l" data-anime="lignes">Du parking <em>jusqu&#39;à la porte.</em></h2>
       <p class="chapo">28, Op der Haart, à Wemperhardt.</p>
-      <p><a href="/rendez-vous#acces" class="bouton bouton--contour" data-libelle="Rendez-vous et accès">Plan d&#39;accès et horaires</a></p>
+      <p class="chemin-actions"><a class="bouton" href="https://www.google.com/maps/search/?api=1&amp;query=28%20Op%20der%20Haart%20Wemperhardt%20Luxembourg" target="_blank" rel="noopener">Itinéraire <span class="visuellement-cache">(s&#39;ouvre dans un nouvel onglet)</span></a><a href="/rendez-vous#acces" class="bouton bouton--contour" data-libelle="Rendez-vous et accès">Plan d&#39;accès et horaires</a></p>
       <a class="chemin-plan" href="/assets/images/plan-acces-960.webp" target="_blank" rel="noopener" data-sans-transition>
         <figure class="media chemin-plan-media" data-fx="vitesse" style="--cadrage:50% 50%">
   <picture>
@@ -362,20 +485,17 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
 </section>
-<section class="appel" id="appel">
+<section class="appel appel--secretariat" id="appel">
   <div class="conteneur appel-grille">
     <div class="appel-embleme" data-effet="coeur-trace"><svg class="embleme embleme--appel" viewBox="225 125 500 500" aria-hidden="true" focusable="false"><g transform="translate(4 5)" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><circle class="embleme-cercle" cx="475" cy="370" r="232" stroke-width="9" pathLength="1"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M402 352 C356 318 336 284 344 254 C352 222 384 204 418 210 C440 214 456 228 503 280"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M478 246 C496 228 520 212 552 214 C592 218 614 252 606 292 C601 318 586 332 509 402"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M304 413 C350 381 432 374 474 402 C488 412 496 424 500 438"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M407 436 L468 468 L612 410 C634 402 650 428 628 448 C624 452 618 455 612 458 L436 545 L334 491"/></g></svg></div>
-    <div class="appel-texte">
-      <p class="surtitre surtitre--clair">Une question, un rendez-vous ?</p>
+    <div class="appel-texte"><p class="surtitre surtitre--clair">Une question, un rendez-vous ?</p>
       <h2 class="appel-titre" data-anime="lignes">Le secrétariat <em>vous répond.</em></h2>
       <p class="appel-chapo">Michèle Heusdens vous oriente vers le bon professionnel et prend les rendez-vous de la pédiatre et de la psychologue pour enfants.</p>
       <p class="appel-actions">
         <a class="bouton bouton--clair" href="tel:+35220331597" data-survol="magnetique">Appeler <span class="tel">+352 20 33 15 97</span></a>
         <a href="/professionnels" class="bouton bouton--contour-clair" data-libelle="Professionnels">Trouver un professionnel</a>
       </p>
-      <p class="statut statut--clair" data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Secrétariat : du lundi au vendredi, 8 h 30 – 18 h</span></p>
-      <p class="appel-urgence"><span class="appel-112" aria-hidden="true">112</span>En cas d&#39;urgence, appelez le 112.</p>
-    </div>
+      <p class="statut statut--clair" data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Secrétariat : du lundi au vendredi, 8 h 30 – 18 h</span></p><p class="appel-urgence"><span class="appel-112" aria-hidden="true">112</span>En cas d&#39;urgence, appelez le 112.</p></div>
   </div>
 </section>
 </main>
@@ -383,27 +503,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur pied-grille">
     <div class="pied-marque">
       <p class="pied-logo"><img src="/assets/images/logo.svg" alt="" width="48" height="48"><span><b>Pôle Santé</b> Wemperhardt</span></p>
-      <p>28, Op der Haart · Wemperhardt<br>1er étage au-dessus du Shopping Center Massen</p>
-      <p><a href="tel:+35220331597"><span class="tel">+352 20 33 15 97</span></a><br><a href="mailto:pole.sante.w@gmail.com">pole.sante.w@gmail.com</a></p>
-    </div>
-    <div>
-      <p class="pied-titre">Secrétariat</p>
-      <p>Du lundi au vendredi, 8 h 30 – 18 h<br>Uniquement sur rendez-vous</p>
-      <p class="pied-urgence">Urgences : 112</p>
+      <p>28, Op der Haart · Wemperhardt · 1er étage au-dessus du Shopping Center Massen</p>
+      <p class="pied-contact"><a href="tel:+35220331597"><span class="tel">+352 20 33 15 97</span></a><a href="mailto:pole.sante.w@gmail.com">pole.sante.w@gmail.com</a></p>
     </div>
     <nav aria-label="Sommaire">
-      <p class="pied-titre">Sommaire</p>
-      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/le-pole" data-libelle="Le pôle">Le pôle</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous et accès">Rendez-vous et accès</a></li></ul>
+      <ul class="pied-liens"><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/le-pole" data-libelle="Le pôle">Le pôle</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous et accès">Rendez-vous et accès</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=28%20Op%20der%20Haart%20Wemperhardt%20Luxembourg" target="_blank" rel="noopener">Itinéraire <span class="visuellement-cache">(s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
     </nav>
-    <div>
-      <p class="pied-titre">Pratique</p>
-      <ul>
-        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
-        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=28%20Op%20der%20Haart%20Wemperhardt%20Luxembourg" target="_blank" rel="noopener">Itinéraire <span class="visuellement-cache">(s&#39;ouvre dans un nouvel onglet)</span></a></li>
-      </ul>
-    </div>
   </div>
   <div class="conteneur pied-bas">
+    <p><strong>Urgences : 112</strong><span class="pied-sep" aria-hidden="true"> · </span><br class="pied-br">Du lundi au vendredi, 8 h 30 – 18 h</p>
     <p>Mentions légales · à compléter<span class="pied-sep" aria-hidden="true"> · </span><br class="pied-br">Politique de confidentialité · à compléter</p>
     <p>Maquette de présentation : formulaires simulés, rien n&#39;est envoyé.</p>
   </div>

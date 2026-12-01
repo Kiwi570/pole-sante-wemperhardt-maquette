@@ -1148,7 +1148,7 @@
     "grok": false,
     "mention": null,
     "beaute": 2,
-    "empreinte": "fc3e68c65dc66e84",
+    "empreinte": "fd44f13307c4aa9a",
     "ratio": "3:4",
     "largeurs": [
       300
@@ -1159,17 +1159,17 @@
       "x": 0,
       "y": 0,
       "l": 100,
-      "h": 100
+      "h": 96.9
     },
     "zones_calmes": [
       {
         "cote": "bas",
-        "score": 0.21,
+        "score": 0.24,
         "ton": "sombre"
       },
       {
         "cote": "droite",
-        "score": 0.19,
+        "score": 0.2,
         "ton": "moyen"
       },
       {
@@ -1179,7 +1179,7 @@
       },
       {
         "cote": "gauche",
-        "score": 0.09,
+        "score": 0.1,
         "ton": "sombre"
       }
     ],
@@ -1204,7 +1204,7 @@
       "evangelia-gkiougki-300.webp"
     ],
     "poids": {
-      "evangelia-gkiougki-300.webp": 11434
+      "evangelia-gkiougki-300.webp": 11206
     },
     "media": "c.media({ nom: 'evangelia-gkiougki', alt: \"Dr Evangelia Gkiougki, pédiatre\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
   },

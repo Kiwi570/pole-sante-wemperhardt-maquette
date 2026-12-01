@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/fraunces-soft.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F7F4EF">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -127,27 +127,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur pied-grille">
     <div class="pied-marque">
       <p class="pied-logo"><img src="/assets/images/logo.svg" alt="" width="48" height="48"><span><b>Pôle Santé</b> Wemperhardt</span></p>
-      <p>28, Op der Haart · Wemperhardt<br>1er étage au-dessus du Shopping Center Massen</p>
-      <p><a href="tel:+35220331597"><span class="tel">+352 20 33 15 97</span></a><br><a href="mailto:pole.sante.w@gmail.com">pole.sante.w@gmail.com</a></p>
-    </div>
-    <div>
-      <p class="pied-titre">Secrétariat</p>
-      <p>Du lundi au vendredi, 8 h 30 – 18 h<br>Uniquement sur rendez-vous</p>
-      <p class="pied-urgence">Urgences : 112</p>
+      <p>28, Op der Haart · Wemperhardt · 1er étage au-dessus du Shopping Center Massen</p>
+      <p class="pied-contact"><a href="tel:+35220331597"><span class="tel">+352 20 33 15 97</span></a><a href="mailto:pole.sante.w@gmail.com">pole.sante.w@gmail.com</a></p>
     </div>
     <nav aria-label="Sommaire">
-      <p class="pied-titre">Sommaire</p>
-      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/le-pole" data-libelle="Le pôle">Le pôle</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous et accès">Rendez-vous et accès</a></li></ul>
+      <ul class="pied-liens"><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/le-pole" data-libelle="Le pôle">Le pôle</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous et accès">Rendez-vous et accès</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=28%20Op%20der%20Haart%20Wemperhardt%20Luxembourg" target="_blank" rel="noopener">Itinéraire <span class="visuellement-cache">(s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
     </nav>
-    <div>
-      <p class="pied-titre">Pratique</p>
-      <ul>
-        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
-        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=28%20Op%20der%20Haart%20Wemperhardt%20Luxembourg" target="_blank" rel="noopener">Itinéraire <span class="visuellement-cache">(s&#39;ouvre dans un nouvel onglet)</span></a></li>
-      </ul>
-    </div>
   </div>
   <div class="conteneur pied-bas">
+    <p><strong>Urgences : 112</strong><span class="pied-sep" aria-hidden="true"> · </span><br class="pied-br">Du lundi au vendredi, 8 h 30 – 18 h</p>
     <p>Mentions légales · à compléter<span class="pied-sep" aria-hidden="true"> · </span><br class="pied-br">Politique de confidentialité · à compléter</p>
     <p>Maquette de présentation : formulaires simulés, rien n&#39;est envoyé.</p>
   </div>

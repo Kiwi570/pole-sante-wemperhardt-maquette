@@ -16,8 +16,9 @@
   "libelle": "le secrétariat répond, du lundi au vendredi"
  },
  {
-  "valeur": "1",
-  "unite": "labo",
-  "libelle": "d’analyses médicales à la même entrée"
+  "valeur": 5,
+  "unite": "",
+  "libelle": "professionnels réservables en ligne sur Doctena",
+  "compteur": true
  }
 ]

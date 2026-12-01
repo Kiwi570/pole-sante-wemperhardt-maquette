@@ -39,21 +39,34 @@ export default (c) => {
       <p class="chapo">${c.t('accueil.pourqui.texte')}</p>
     </div>
     <div class="orientation" data-orientation data-compte-tous="${c.s('accueil.pourqui.compteTous')}" data-compte-besoin="${c.s('accueil.pourqui.compte')}">
-      <div class="besoins" data-effet="orientation" role="group" aria-label="${c.s('accueil.pourqui.groupe')}">
-        ${besoins.map((b, i) => html`<button type="button" class="besoin" data-besoin="${b.cle}" aria-pressed="${i === 0 ? 'true' : 'false'}">${b.libelle}</button>`)}
+      <div class="besoins-barre" data-besoins-barre>
+        <div class="besoins" data-effet="orientation" role="group" aria-label="${c.s('accueil.pourqui.groupe')}">
+          ${besoins.map((b, i) => html`<button type="button" class="besoin" data-besoin="${b.cle}" aria-pressed="${i === 0 ? 'true' : 'false'}">${b.libelle}</button>`)}
+        </div>
+        <p class="orientation-compte" aria-live="polite" data-orientation-compte>${c.t('accueil.pourqui.compteTous', { n: pros.length })}</p>
       </div>
-      <p class="orientation-compte" aria-live="polite" data-orientation-compte>${c.t('accueil.pourqui.compteTous', { n: pros.length })}</p>
-      <ul class="portraits" data-anime="cascade">
-        ${pros.map((p) => html`<li class="portrait" data-besoins="${p.besoins.join(' ')}">
-          <a class="portrait-lien" href="${c.url('professionnels', p.slug)}" data-libelle="${c.libelle('professionnels')}">
-            ${c.media({ nom: p.image, alt: '', cadrage: p.cadrage, classe: 'portrait-media', sizes: '(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 270px' })}
-            <span class="portrait-metier">${p.metier}</span>
-            <span class="portrait-nom">${p.nom}</span>
-          </a>
-          <p class="portrait-moyens">${moyens(c, p, { court: true })}</p>
+      <p class="orientation-indice"><span class="indice-souris">${c.t('accueil.pourqui.indiceSouris')}</span><span class="indice-doigt">${c.t('accueil.pourqui.indice')}</span></p>
+      <ul class="portraits" data-portraits data-anime="cascade">
+        ${[...pros].sort((x, y) => x.rang - y.rang).map((p) => html`<li class="portrait" data-besoins="${p.besoins.join(' ')}" data-rang="${p.rang}">
+          <div class="portrait-volet">
+            <div class="face face--avant">
+              ${c.media({ nom: p.image, alt: '', cadrage: p.cadrage, classe: 'portrait-media', sizes: '(max-width: 760px) 30vw, 200px' })}
+              <p class="portrait-metier">${p.metier}</p>
+              <p class="portrait-nom">${p.nom}</p>
+              <span class="portrait-indice" aria-hidden="true">↻</span>
+              ${c.lien('professionnels', { ancre: p.slug, classe: 'portrait-sansjs lien-fort', texte: c.t('accueil.pourqui.ficheContacts') })}
+            </div>
+            <div class="face face--dos" data-face="dos" id="dos-${p.slug}" inert>
+              <p class="portrait-metier">${p.metier}</p>
+              <p class="portrait-nom">${p.nom}</p>
+              <p class="portrait-moyens">${moyens(c, p)}</p>
+              ${c.lien('professionnels', { ancre: p.slug, classe: 'lien-fort portrait-fiche', texte: c.t('accueil.pourqui.fiche') })}
+            </div>
+          </div>
+          <button type="button" class="portrait-retourner" aria-expanded="false" aria-controls="dos-${p.slug}" aria-label="${c.s('accueil.pourqui.retourner', { nom: p.nom })}" data-superpose></button>
         </li>`)}
       </ul>
-      <p class="orientation-note">${c.t('accueil.pourqui.note')}</p>
+      <p class="orientation-pied"><span class="orientation-note">${c.t('accueil.pourqui.note')}</span>${c.lien('professionnels', { ancre: 'annuaire', classe: 'bouton bouton--contour', texte: c.t('accueil.pourqui.tous') })}</p>
     </div>
   </div>
 </section>
@@ -112,7 +125,7 @@ export default (c) => {
       <p class="surtitre">${c.t('accueil.chemin.surtitre')}</p>
       <h2 class="titre-l" data-anime="lignes">${c.t('accueil.chemin.titre1')} <em>${c.t('accueil.chemin.titre2')}</em></h2>
       <p class="chapo">${c.t('accueil.chemin.texte')}</p>
-      <p>${c.lien('rendez-vous', { ancre: 'acces', classe: 'bouton bouton--contour', texte: c.t('accueil.chemin.lien') })}</p>
+      <p class="chemin-actions"><a class="bouton" href="${c.site.contact.itineraire}" target="_blank" rel="noopener">${c.t('accueil.chemin.itineraire')} <span class="visuellement-cache">(${c.t('commun.nouvelOnglet')})</span></a>${c.lien('rendez-vous', { ancre: 'acces', classe: 'bouton bouton--contour', texte: c.t('accueil.chemin.lien') })}</p>
       <a class="chemin-plan" href="/assets/images/plan-acces-960.webp" target="_blank" rel="noopener" data-sans-transition>
         ${c.media({ nom: 'plan-acces', alt: c.s('rdv.acces.planAlt'), classe: 'chemin-plan-media', sizes: '190px', attrs: 'data-fx="vitesse"' })}
         <span>${c.t('rdv.acces.plan')} <span class="visuellement-cache">(${c.t('commun.nouvelOnglet')})</span></span>
@@ -127,6 +140,6 @@ export default (c) => {
   </div>
 </section>
 
-${appelFinal(c)}
+${appelFinal(c, { type: 'secretariat' })}
 `;
 };

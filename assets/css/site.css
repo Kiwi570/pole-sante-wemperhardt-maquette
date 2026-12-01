@@ -143,7 +143,6 @@ html.js:is([data-arrivee="intro"], [data-arrivee="voile"]):not(.secours) .hl { t
 .besoin:hover { box-shadow: inset 0 0 0 1.5px var(--sapin); }
 .besoin[aria-pressed="true"] { background: var(--sapin); color: var(--lin); box-shadow: none; }
 .orientation-compte { font-weight: 600; color: var(--sapin-fonce); margin-bottom: 22px; min-height: 1.6em; }
-.portraits { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2vw, 28px); }
 .portrait { display: flex; flex-direction: column; }
 .portrait-lien { display: grid; text-decoration: none; gap: 2px; }
 .portrait-media { aspect-ratio: 3 / 4; margin-bottom: 12px; transition: opacity .5s var(--courbe), filter .5s var(--courbe), box-shadow .4s var(--courbe); }
@@ -161,7 +160,8 @@ html.js:is([data-arrivee="intro"], [data-arrivee="voile"]):not(.secours) .hl { t
 .orientation-note { margin-top: 28px; font-size: .9rem; color: var(--texte-doux); }
 
 /* Trois façons de prendre rendez-vous. */
-.rdv { padding-block: clamp(64px, 9vw, 128px); background: var(--sauge); }
+.rdv { padding-block: clamp(64px, 9vw, 128px); }
+.lieux { padding-block: clamp(64px, 9vw, 128px); background: var(--sauge); }
 .rdv-grille { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 6vw, 96px); align-items: center; }
 .rdv-media { aspect-ratio: 4 / 5; }
 .voies { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 14px; }
@@ -172,7 +172,6 @@ html.js:is([data-arrivee="intro"], [data-arrivee="voile"]):not(.secours) .hl { t
 .voie-n { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--sapin); color: var(--lin); font-family: var(--police-titres); font-size: 1.4rem; }
 
 /* Au cabinet ou à domicile. */
-.lieux { padding-block: clamp(64px, 9vw, 128px); }
 .lieux-grille { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 4vw, 56px); align-items: start; }
 .lieu-carte--decale { margin-top: clamp(0px, 8vw, 110px); }
 .lieu-media { aspect-ratio: 4 / 3; margin-bottom: 18px; }
@@ -398,7 +397,6 @@ html.js:not(.secours):not([data-arrivee="retour"]) .journee-plage { stroke-dasha
 
 /* ===== Tablette ===== */
 @media (max-width: 1100px) {
-  .portraits { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .fiches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cartes-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .reperes-liste { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -413,7 +411,6 @@ html.js:not(.secours):not([data-arrivee="retour"]) .journee-plage { stroke-dasha
   .hero { padding-bottom: 72px; }
   .titre-xl { font-size: clamp(2.3rem, 10.4vw, 3.4rem); }
   .titre-l { font-size: clamp(1.9rem, 8.4vw, 2.8rem); }
-  .portraits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .portrait-moyens { gap: 4px; }
   .portrait-metier { text-transform: none; letter-spacing: 0; font-size: .86rem; }
   .moyen { font-size: .82rem; padding: 4px 10px; }
@@ -478,8 +475,156 @@ html.js:not(.secours):not([data-arrivee="retour"]) .journee-plage { stroke-dasha
   .medaillon, .rdv-tete-visuel { width: min(100%, calc((100svh - var(--entete-h) - 40px) * .8)); }
   .mosaique { padding-bottom: 16px; gap: 6px; }
   .mosaique .tuile:nth-child(n + 9) { display: none; }
+  .mosaique { width: min(100%, 300px); }
   .introuvable-embleme, .introuvable .chapo { display: none; }
 }
 
 /* Sans JavaScript : l'en-tête reste dans le flux, les ouvertures plein écran le prennent en compte. */
 html:not(.js) :is(.hero, .pole-tete, .introuvable) { min-height: calc(100svh - 120px); }
+
+
+/* ===================== V2 ===================== */
+:root { --sauge-clair: #EEF3F1; }
+/* Texte des cartes à 16 px. */
+.voie p, .carte-f p, .picto p, .fiche-detail, .lieu-carte p, .etape p, .faq-item p { font-size: 1rem; }
+.voie { box-shadow: inset 0 0 0 1px var(--ligne); }
+
+/* Sceau de l'accueil : sur le bord bas-gauche de l'arche, il bat au survol. */
+.hero-sceau { left: 6%; right: auto; bottom: calc(clamp(84px, 9vw, 124px) * -.42); }
+.hero-visuel:hover .hero-sceau .embleme--sceau, .hero-sceau:hover .embleme--sceau { animation: battement 1.1s ease-in-out infinite; }
+@keyframes battement { 0%, 100% { scale: 1; } 15% { scale: 1.14; } 30% { scale: 1; } 45% { scale: 1.08; } }
+
+/* Pour qui : fond sauge clair, barre des besoins collée sous l'en-tête. */
+.pourqui { background: var(--sauge-clair); }
+.ruban-geant p { color: #D5E2DE; }
+.ruban-geant p + p { color: color-mix(in srgb, var(--logo) 34%, var(--sauge-clair)); }
+.besoins-barre { position: sticky; top: calc(var(--entete-h) + 6px); z-index: 6; margin: 0 calc(var(--gouttiere) * -.5) 8px; padding: 10px calc(var(--gouttiere) * .5) 4px; background: color-mix(in srgb, var(--sauge-clair) 96%, transparent); border-radius: 18px; transition: top .35s var(--courbe), box-shadow .3s; }
+html.entete-cache .besoins-barre { top: 8px; }
+.besoins-barre.est-collee { box-shadow: 0 14px 30px -22px rgba(31, 43, 47, .45); }
+.besoins { margin-bottom: 8px; }
+.besoin[aria-pressed="true"]::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--moutarde); margin-right: 8px; display: inline-block; vertical-align: middle; }
+.orientation-compte { margin-bottom: 6px; }
+.orientation-indice { margin: 6px 0 18px; font-size: .95rem; color: var(--texte-doux); }
+.indice-doigt { display: none; }
+@media (hover: none) { .indice-doigt { display: inline; } .indice-souris { display: none; } }
+html:not(.js) .orientation-indice { display: none; }
+
+/* Portraits compacts en arche, qui se retournent (contacts au dos). */
+.portraits { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(10px, 1.4vw, 20px); }
+.portrait { position: relative; perspective: 1000px; }
+.portrait-volet { position: relative; height: 100%; transform-style: preserve-3d; transition: transform .7s var(--courbe); }
+.portrait.retourne .portrait-volet { transform: rotateY(180deg); }
+.face { display: flex; flex-direction: column; }
+.face--avant { position: relative; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.face--dos { position: absolute; inset: 0; transform: rotateY(180deg); justify-content: center; gap: 4px; padding: 14px 12px; border-radius: 999px 999px 18px 18px; background: var(--sapin); color: var(--lin); text-align: center; }
+.face--dos .portrait-metier { color: var(--sauge-clair); }
+.face--dos .portrait-nom { color: var(--lin); margin-bottom: 6px; }
+.face--dos .portrait-moyens { justify-content: center; flex-direction: column; align-items: stretch; gap: 6px; }
+.face--dos .moyen { justify-content: center; background: var(--lin); color: var(--sapin-fonce); font-size: .84rem; padding: 4px 8px; }
+.face--dos .moyen--ligne { background: transparent; color: var(--lin); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--lin) 60%, transparent); }
+.face--dos .portrait-fiche { color: var(--lin); justify-content: center; text-decoration-color: color-mix(in srgb, var(--lin) 50%, transparent); }
+.portrait-media { aspect-ratio: 3 / 4; border-radius: 999px 999px 18px 18px; margin-bottom: 10px; background: var(--sauge); transition: opacity .5s var(--courbe), filter .5s var(--courbe), box-shadow .4s var(--courbe), transform .5s var(--courbe); }
+.portrait-metier { margin: 0; font-size: .84rem; font-weight: 600; color: var(--sapin); line-height: 1.25; }
+.portrait-nom { margin: 2px 0 0; font-family: var(--police-titres); font-size: clamp(1.02rem, .95rem + .3vw, 1.18rem); line-height: 1.15; font-variation-settings: 'SOFT' 100; }
+.portrait-indice { position: absolute; right: 8px; top: 8px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: rgba(247, 244, 239, .92); color: var(--sapin); font-size: 1.05rem; box-shadow: 0 6px 16px -8px rgba(31, 43, 47, .5); transition: transform .4s var(--courbe); }
+.portrait:hover .portrait-indice { transform: rotate(180deg); }
+.portrait:hover .portrait-media { transform: translateY(-4px); }
+.portrait-retourner { position: absolute; inset: 0; z-index: 2; border: 0; padding: 0; background: transparent; border-radius: 999px 999px 18px 18px; cursor: pointer; }
+.portrait.retourne .portrait-retourner { inset: 8px 8px auto auto; width: 44px; height: 44px; border-radius: 50%; background: var(--lin); }
+.portrait.retourne .portrait-retourner::after { content: '↺'; color: var(--sapin); font-size: 1.2rem; }
+.portrait-sansjs { display: none; }
+:is(html.secours, html:not(.js)) .portrait-sansjs { display: inline-flex; font-size: .9rem; }
+:is(html.secours, html:not(.js)) :is(.portrait-retourner, .portrait-indice) { display: none; }
+.orientation.filtre-actif .portrait:not(.allume) .portrait-media { opacity: .3; filter: grayscale(1); transform: scale(.94); }
+.orientation.filtre-actif .portrait.allume .portrait-media { box-shadow: 0 0 0 3px var(--sapin), 0 18px 40px -20px rgba(31, 43, 47, .5); }
+.orientation-pied { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin-top: 28px; }
+.orientation-note { font-size: .9rem; color: var(--texte-doux); max-width: 38em; }
+
+/* Étalonnage commun des portraits. */
+:is(.portrait-media, .fiche-media, .tuile-media, .aiguillage-media, .appel-visage-media, .rdv-media, .rdv-tete-media) img { filter: saturate(.9) contrast(1.03); }
+
+/* Grain léger sur les images générées. */
+.media[data-grok]::before { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: .07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.media[data-grok] .mention-ia { z-index: 3; }
+.media.lieu-media img { filter: saturate(.92); }
+
+/* Repères : chiffres en moutarde. */
+.repere-valeur strong { color: var(--moutarde); font-weight: 450; }
+
+/* Chemin : actions. */
+.chemin-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* Mosaïque : le nom apparaît au survol ou au focus. */
+.tuile { position: relative; display: block; text-decoration: none; border-radius: 999px; }
+.tuile-nom { position: absolute; left: 50%; bottom: -6px; translate: -50% 0; display: grid; gap: 1px; min-width: 92%; padding: 6px 10px; border-radius: 14px; background: var(--ardoise); color: var(--lin); font-size: .78rem; line-height: 1.2; text-align: center; opacity: 0; visibility: hidden; transform: translateY(6px); transition: transform .3s var(--courbe), visibility 0s .3s; pointer-events: none; z-index: 2; }
+.tuile-nom b { font-family: var(--police-titres); font-weight: 500; font-size: .95rem; }
+.tuile:is(:hover, :focus-visible) .tuile-nom { opacity: 1; visibility: visible; transform: none; transition: transform .3s var(--courbe), visibility 0s; }
+.tuile:hover .tuile-media img { transform: scale(1.06); }
+.tuile-media img { transition: transform .5s var(--courbe); }
+
+/* Questions pratiques : vignette du plan. */
+.questions-plan { display: inline-grid; gap: 8px; width: min(180px, 46%); margin-top: 24px; text-decoration: none; font-weight: 600; font-size: .9rem; color: var(--sapin); rotate: 2deg; }
+.questions-plan .media { aspect-ratio: .707; border-radius: 12px; box-shadow: 0 20px 40px -24px rgba(31, 43, 47, .5); }
+.questions-plan span { min-height: 44px; display: inline-flex; align-items: center; }
+
+/* Le pôle : chiffre et pictogramme de chaque carte. */
+.carte-f-tete { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.carte-f-tete .carte-f-n { margin: 0; }
+.carte-f-picto, .picto-svg { width: 52px; height: 52px; color: var(--sapin); overflow: visible; }
+.picto .picto-svg { width: 64px; height: 64px; margin: 0 auto 14px; display: block; }
+.equipe-mobile { display: none; padding-block: 32px 56px; }
+.equipe-mobile-mots { font-family: var(--police-titres); font-size: clamp(1.8rem, 8vw, 2.4rem); line-height: 1.1; margin-bottom: 16px; font-variation-settings: 'SOFT' 100; }
+.equipe-mobile-mots em { color: var(--sapin); }
+.equipe-mobile-media { aspect-ratio: 3 / 2; }
+
+/* Rendez-vous : raccourcis du premier écran. */
+.raccourcis { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.raccourci { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 16px; border-radius: 999px; background: var(--sauge); color: var(--sapin-fonce); font-weight: 600; font-size: .95rem; text-decoration: none; }
+.raccourci:hover { background: var(--sauge-moyen); }
+
+/* Fin de page « trouver » : visages en arche. */
+.appel-visages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; max-width: 360px; width: 100%; justify-self: center; }
+.appel-visage:nth-child(3n + 2) { margin-top: 28px; }
+.appel-visage-media { aspect-ratio: 3 / 4; border-radius: 999px 999px 16px 16px; background: var(--sapin); }
+
+/* Pied de page allégé. */
+.pied-grille { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; }
+.pied-contact { display: flex; flex-wrap: wrap; gap: 0 22px; }
+.pied-liens { display: flex; flex-wrap: wrap; gap: 0 22px; justify-content: flex-end; }
+.pied-bas p { margin: 0; }
+
+@media (max-width: 1100px) {
+  .portraits { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .portraits { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.portrait-metier, .portrait-nom { hyphens: auto; overflow-wrap: break-word; }
+@media (max-width: 760px) {
+  .portraits { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 8px; }
+  .portrait-metier { font-size: .75rem; letter-spacing: 0; text-transform: none; }
+  .portrait-nom { font-size: .95rem; }
+  .portrait-indice { width: 28px; height: 28px; font-size: .9rem; right: 4px; top: 4px; }
+  .face--dos { padding: 10px 6px; gap: 2px; }
+  .face--dos .portrait-metier { display: none; }
+  .face--dos .portrait-nom { font-size: .85rem; }
+  .face--dos .moyen { font-size: 0; min-height: 44px; padding: 0; }
+  .face--dos .moyen-pic { font-size: 1.1rem; }
+  .face--dos .portrait-fiche { font-size: .82rem; min-height: 44px; }
+  .portrait.retourne .portrait-retourner { inset: 2px 2px auto auto; }
+  .besoins-barre { margin-inline: calc(var(--gouttiere) * -1); padding-inline: var(--gouttiere); border-radius: 0; }
+  .besoins { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; margin-inline: calc(var(--gouttiere) * -1); padding-inline: var(--gouttiere); }
+  .besoins::-webkit-scrollbar { display: none; }
+  .besoin { flex: none; }
+  .equipe-mobile { display: block; }
+  .equipe-ecran { display: none; }
+  .pied-grille { grid-template-columns: minmax(0, 1fr); }
+  .pied-liens { justify-content: flex-start; }
+  .appel-visages { max-width: 240px; justify-self: start; }
+}
+@media (min-width: 761px) { .equipe-mobile { display: none; } }
+
+@media (max-width: 360px) {
+  .portraits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

@@ -2,11 +2,27 @@
   "nom": "Pôle Santé Wemperhardt",
   "adresse": "https://pole-sante-wemperhardt-maquette.vercel.app",
   "siteActuel": "www.polesantewemperhardt.lu",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "professionnels", "le-pole", "rendez-vous"],
-  "actionEntete": { "page": "rendez-vous" },
-  "couleurs": { "fond": "#F7F4EF", "texte": "#1F2B2F", "voile": "#386662", "ouverture": "#F7F4EF", "menu": "#F7F4EF", "theme": "#F7F4EF" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "professionnels",
+    "le-pole",
+    "rendez-vous"
+  ],
+  "actionEntete": {
+    "page": "rendez-vous"
+  },
+  "couleurs": {
+    "fond": "#F7F4EF",
+    "texte": "#1F2B2F",
+    "voile": "#386662",
+    "ouverture": "#F7F4EF",
+    "menu": "#F7F4EF",
+    "theme": "#F7F4EF"
+  },
   "formeVoile": "vague",
   "contact": {
     "telephone": "+352 20 33 15 97",
@@ -18,10 +34,58 @@
   },
   "horaires": {
     "fuseau": "Europe/Luxembourg",
-    "semaine": { "1": [["08:30", "18:00"]], "2": [["08:30", "18:00"]], "3": [["08:30", "18:00"]], "4": [["08:30", "18:00"]], "5": [["08:30", "18:00"]] },
-    "feries": ["2026-12-25", "2026-12-26", "2027-01-01", "2027-03-29", "2027-05-01", "2027-05-06", "2027-05-09", "2027-05-17", "2027-06-23", "2027-08-15", "2027-11-01", "2027-12-25", "2027-12-26"]
+    "semaine": {
+      "1": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ]
+    },
+    "feries": [
+      "2026-12-25",
+      "2026-12-26",
+      "2027-01-01",
+      "2027-03-29",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-09",
+      "2027-05-17",
+      "2027-06-23",
+      "2027-08-15",
+      "2027-11-01",
+      "2027-12-25",
+      "2027-12-26"
+    ]
   },
-  "polices": ["/assets/fonts/fraunces-soft.woff2", "/assets/fonts/figtree-400.woff2"],
+  "polices": [
+    "/assets/fonts/fraunces-soft.woff2",
+    "/assets/fonts/figtree-400.woff2"
+  ],
   "imagePartage": "equipe-1280.webp",
   "curseur": false
 }

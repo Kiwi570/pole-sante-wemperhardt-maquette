@@ -21,8 +21,8 @@ export default (c) => {
         <a class="lien-fort" href="tel:${c.site.contact.telephoneLien}" data-info-cle>${c.t('commun.secretariat')} ${tel(c.site.contact.telephone)}</a>
       </p>
     </div>
-    <div class="mosaique" data-mosaique data-iris-centre role="img" aria-label="${c.s('professionnels.tete.mosaique')}">
-      ${pros.map((p, i) => html`<span class="tuile" style="--i:${i}" data-effet="mosaique">${c.media({ nom: p.image, alt: '', cadrage: p.cadrage, classe: 'tuile-media', sizes: '(max-width: 760px) 22vw, 140px', priorite: i < 4 })}</span>`)}
+    <div class="mosaique" data-mosaique data-iris-centre role="group" aria-label="${c.s('professionnels.tete.mosaique')}">
+      ${[...pros].sort((x, y) => x.rang - y.rang).map((p, i) => html`<a class="tuile" style="--i:${i}" data-effet="mosaique" href="#${p.slug}" data-sans-transition aria-label="${p.nom}, ${p.metier}">${c.media({ nom: p.image, alt: '', cadrage: p.cadrage, classe: 'tuile-media', sizes: '(max-width: 760px) 22vw, 140px', priorite: i < 4 })}<span class="tuile-nom" aria-hidden="true"><b>${p.nom.replace(/^Dr /, '')}</b>${p.metier}</span></a>`)}
     </div>
   </div>
 </section>
@@ -77,6 +77,10 @@ export default (c) => {
       <p class="surtitre">${c.t('professionnels.faq.surtitre')}</p>
       <h2 class="titre-l" data-anime="lignes">${c.t('professionnels.faq.titre')}</h2>
       <svg class="questions-trait" viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M4 30 C 70 6, 120 38, 180 18 S 270 8, 296 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      <a class="questions-plan" href="/assets/images/plan-acces-960.webp" target="_blank" rel="noopener" data-sans-transition>
+        ${c.media({ nom: 'plan-acces', alt: c.s('rdv.acces.planAlt'), classe: 'questions-plan-media', sizes: '200px', attrs: 'data-fx="vitesse"' })}
+        <span>${c.t('professionnels.faq.plan')} <span class="visuellement-cache">(${c.t('commun.nouvelOnglet')})</span></span>
+      </a>
     </div>
     <div class="faq-liste" data-anime="cascade">
       ${c.donnees.faq.map((f) => html`<details class="faq-item"><summary>${f.q}</summary><p>${f.r}</p></details>`)}
@@ -84,6 +88,6 @@ export default (c) => {
   </div>
 </section>
 
-${appelFinal(c, { id: 'appel', lienPro: false })}
+${appelFinal(c, { type: 'venir' })}
 `;
 };

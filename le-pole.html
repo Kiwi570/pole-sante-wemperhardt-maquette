@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/fraunces-soft.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F7F4EF">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -137,8 +137,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="surtitre">Fonctionnement</p>
       <h2 class="titre-l" data-anime="lignes">Comment ça marche</h2>
     </div>
-    <ol class="cartes-4" data-anime="cascade">
-      <li class="carte-f"><span class="carte-f-n" aria-hidden="true">01</span><h3>Uniquement sur rendez-vous</h3><p>Chaque consultation se prend à l&#39;avance : par le secrétariat, la ligne directe du professionnel ou en ligne.</p></li><li class="carte-f"><span class="carte-f-n" aria-hidden="true">02</span><h3>Au cabinet ou à domicile</h3><p>Les consultations ont lieu au pôle ou chez vous : précisez-le en prenant rendez-vous.</p></li><li class="carte-f"><span class="carte-f-n" aria-hidden="true">03</span><h3>Un secrétariat commun</h3><p>Michèle Heusdens répond du lundi au vendredi, de 8 h 30 à 18 h, au +352 20 33 15 97.</p></li><li class="carte-f"><span class="carte-f-n" aria-hidden="true">04</span><h3>Plusieurs métiers, un étage</h3><p>Médecin, kinésithérapeute, ostéopathe, psychologues, sage-femme, diététiciennes… réunis au même endroit.</p></li>
+    <ol class="cartes-4">
+      <li class="carte-f"><span class="carte-f-tete" aria-hidden="true"><span class="carte-f-n">01</span><svg class="picto-svg carte-f-picto" viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="14" width="44" height="40" rx="8"/><path d="M10 26 H54 M22 8 V18 M42 8 V18 M24 40 l6 6 l12 -12"/></svg></span><h3>Uniquement sur rendez-vous</h3><p>Chaque consultation se prend à l&#39;avance : par le secrétariat, la ligne directe du professionnel ou en ligne.</p></li><li class="carte-f"><span class="carte-f-tete" aria-hidden="true"><span class="carte-f-n">02</span><svg class="picto-svg carte-f-picto" viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30 L32 12 L54 30 M16 26 V54 H48 V26"/><path d="M27 54 V40 H37 V54"/></svg></span><h3>Au cabinet ou à domicile</h3><p>Les consultations ont lieu au pôle ou chez vous : précisez-le en prenant rendez-vous.</p></li><li class="carte-f"><span class="carte-f-tete" aria-hidden="true"><span class="carte-f-n">03</span><svg class="picto-svg carte-f-picto" viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12 h8 l4 12 l-6 5 c4 8 10 14 18 18 l5 -6 l12 4 v8 c0 4 -3 7 -7 7 C30 60 10 40 10 19 c0 -4 3 -7 7 -7 z"/></svg></span><h3>Un secrétariat commun</h3><p>Michèle Heusdens répond du lundi au vendredi, de 8 h 30 à 18 h, au +352 20 33 15 97.</p></li><li class="carte-f"><span class="carte-f-tete" aria-hidden="true"><span class="carte-f-n">04</span><svg class="picto-svg carte-f-picto" viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="22" r="8"/><circle cx="44" cy="22" r="8"/><path d="M8 52 c0 -10 6 -16 14 -16 s14 6 14 16 M30 52 c0 -10 6 -16 14 -16 s14 6 14 16"/></svg></span><h3>Plusieurs métiers, un étage</h3><p>Médecin, kinésithérapeute, ostéopathe, psychologues, sage-femme, diététiciennes… réunis au même endroit.</p></li>
     </ol>
   </div>
 </section>
@@ -163,7 +163,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h2 class="titre-l" data-anime="lignes">Accessible à tous</h2>
     </div>
     <ul class="pictos">
-      <li class="picto"><svg viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="6" width="36" height="52" rx="4"/><path d="M24 26 l8 -8 l8 8 M24 38 l8 8 l8 -8"/></svg><h3>Ascenseur extérieur</h3><p>Accessible aux personnes à mobilité réduite.</p></li><li class="picto"><svg viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 56 H18 V44 H30 V32 H42 V20 H58"/></svg><h3>Escalier</h3><p>À côté de la station-service Aral.</p></li><li class="picto"><svg viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="48" height="48" rx="10"/><path d="M26 44 V20 H35 a8 8 0 0 1 0 16 H26"/></svg><h3>Parking gratuit</h3><p>À chaque entrée de la galerie.</p></li>
+      <li class="picto"><svg class="picto-svg " viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="8" width="36" height="48" rx="8"/><path d="M24 28 l8 -8 l8 8 M24 38 l8 8 l8 -8"/></svg><h3>Ascenseur extérieur</h3><p>Accessible aux personnes à mobilité réduite.</p></li><li class="picto"><svg class="picto-svg " viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 54 H20 V42 H32 V30 H44 V18 H56"/></svg><h3>Escalier</h3><p>À côté de la station-service Aral.</p></li><li class="picto"><svg class="picto-svg " viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="44" height="44" rx="12"/><path d="M26 44 V20 H35 a8 8 0 0 1 0 16 H26"/></svg><h3>Parking gratuit</h3><p>À chaque entrée de la galerie.</p></li>
     </ul>
     <p class="centre"><a href="/rendez-vous#acces" class="bouton bouton--contour" data-libelle="Rendez-vous et accès">Plan d&#39;accès</a></p>
   </div>
@@ -182,6 +182,16 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
 </section>
+<section class="equipe-mobile" id="equipe-photo">
+  <div class="conteneur">
+    <p class="equipe-mobile-mots" aria-hidden="true"><em>Une équipe,</em> un étage.</p>
+    <figure class="media equipe-mobile-media" data-fx="zoom" style="--cadrage:51% 50%">
+  <picture>
+    <img src="/assets/images/equipe-large-1440.webp" srcset="/assets/images/equipe-large-960.webp 960w, /assets/images/equipe-large-1440.webp 1440w, /assets/images/equipe-large-1920.webp 1920w" sizes="92vw" alt="L&#39;équipe du Pôle Santé, huit professionnels souriants devant l&#39;entrée" width="1440" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Une partie de l&#39;équipe du pôle, devant l&#39;entrée.</figcaption>
+</figure>
+  </div>
+</section>
 <section class="equipe-ecran" id="equipe" data-fx="plein-ecran">
   <h2 class="visuellement-cache">L&#39;équipe du pôle</h2>
   <div class="equipe-collant" data-collant>
@@ -195,20 +205,40 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="equipe-legende" data-fx-apres>Une partie de l&#39;équipe du pôle, devant l&#39;entrée.</p>
   </div>
 </section>
-<section class="appel" id="appel">
+<section class="appel appel--trouver" id="appel">
   <div class="conteneur appel-grille">
-    <div class="appel-embleme" data-effet="coeur-trace"><svg class="embleme embleme--appel" viewBox="225 125 500 500" aria-hidden="true" focusable="false"><g transform="translate(4 5)" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><circle class="embleme-cercle" cx="475" cy="370" r="232" stroke-width="9" pathLength="1"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M402 352 C356 318 336 284 344 254 C352 222 384 204 418 210 C440 214 456 228 503 280"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M478 246 C496 228 520 212 552 214 C592 218 614 252 606 292 C601 318 586 332 509 402"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M304 413 C350 381 432 374 474 402 C488 412 496 424 500 438"/><path class="embleme-trait" stroke-width="19" pathLength="1" d="M407 436 L468 468 L612 410 C634 402 650 428 628 448 C624 452 618 455 612 458 L436 545 L334 491"/></g></svg></div>
-    <div class="appel-texte">
-      <p class="surtitre surtitre--clair">Une question, un rendez-vous ?</p>
-      <h2 class="appel-titre" data-anime="lignes">Le secrétariat <em>vous répond.</em></h2>
-      <p class="appel-chapo">Michèle Heusdens vous oriente vers le bon professionnel et prend les rendez-vous de la pédiatre et de la psychologue pour enfants.</p>
+    <div class="appel-visages" data-effet="visages" aria-hidden="true"><span class="appel-visage" style="--i:0"><figure class="media appel-visage-media" style="--cadrage:51% 32%">
+  <picture>
+    <img src="/assets/images/virgile-halbardier-800.webp" srcset="/assets/images/virgile-halbardier-400.webp 400w, /assets/images/virgile-halbardier-800.webp 800w" sizes="120px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="appel-visage" style="--i:1"><figure class="media appel-visage-media" style="--cadrage:58% 35%">
+  <picture>
+    <img src="/assets/images/danute-paulauskaite-800.webp" srcset="/assets/images/danute-paulauskaite-400.webp 400w, /assets/images/danute-paulauskaite-800.webp 800w" sizes="120px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="appel-visage" style="--i:2"><figure class="media appel-visage-media" style="--cadrage:54% 32%">
+  <picture>
+    <img src="/assets/images/celine-baltaci-800.webp" srcset="/assets/images/celine-baltaci-400.webp 400w, /assets/images/celine-baltaci-800.webp 800w" sizes="120px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="appel-visage" style="--i:3"><figure class="media appel-visage-media" style="--cadrage:57% 32%">
+  <picture>
+    <img src="/assets/images/nadia-bastos-800.webp" srcset="/assets/images/nadia-bastos-400.webp 400w, /assets/images/nadia-bastos-800.webp 800w" sizes="120px" alt="" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="appel-visage" style="--i:4"><figure class="media appel-visage-media" style="--cadrage:48% 30%">
+  <picture>
+    <img src="/assets/images/thierry-paquay-800.webp" srcset="/assets/images/thierry-paquay-400.webp 400w, /assets/images/thierry-paquay-800.webp 800w" sizes="120px" alt="" width="800" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="appel-visage" style="--i:5"><figure class="media appel-visage-media" style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/evangelia-gkiougki-300.webp" srcset="/assets/images/evangelia-gkiougki-300.webp 300w" sizes="120px" alt="" width="300" height="400" loading="lazy" decoding="async">
+  </picture>
+</figure></span></div>
+    <div class="appel-texte"><p class="surtitre surtitre--clair">Professionnels</p>
+      <h2 class="appel-titre" data-anime="lignes">Le bon professionnel, <em>en deux gestes.</em></h2>
+      <p class="appel-chapo">Choisissez un domaine ou cherchez un nom : chaque fiche donne la bonne façon de prendre rendez-vous.</p>
       <p class="appel-actions">
-        <a class="bouton bouton--clair" href="tel:+35220331597" data-survol="magnetique">Appeler <span class="tel">+352 20 33 15 97</span></a>
-        <a href="/professionnels" class="bouton bouton--contour-clair" data-libelle="Professionnels">Trouver un professionnel</a>
-      </p>
-      <p class="statut statut--clair" data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Secrétariat : du lundi au vendredi, 8 h 30 – 18 h</span></p>
-      <p class="appel-urgence"><span class="appel-112" aria-hidden="true">112</span>En cas d&#39;urgence, appelez le 112.</p>
-    </div>
+        <a href="/professionnels" class="bouton bouton--clair" data-libelle="Professionnels" data-survol="magnetique">Voir les professionnels</a>
+        <a class="bouton bouton--contour-clair" href="tel:+35220331597">Appeler le secrétariat</a>
+      </p><p class="appel-urgence"><span class="appel-112" aria-hidden="true">112</span>En cas d&#39;urgence, appelez le 112.</p></div>
   </div>
 </section>
 </main>
@@ -216,27 +246,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur pied-grille">
     <div class="pied-marque">
       <p class="pied-logo"><img src="/assets/images/logo.svg" alt="" width="48" height="48"><span><b>Pôle Santé</b> Wemperhardt</span></p>
-      <p>28, Op der Haart · Wemperhardt<br>1er étage au-dessus du Shopping Center Massen</p>
-      <p><a href="tel:+35220331597"><span class="tel">+352 20 33 15 97</span></a><br><a href="mailto:pole.sante.w@gmail.com">pole.sante.w@gmail.com</a></p>
-    </div>
-    <div>
-      <p class="pied-titre">Secrétariat</p>
-      <p>Du lundi au vendredi, 8 h 30 – 18 h<br>Uniquement sur rendez-vous</p>
-      <p class="pied-urgence">Urgences : 112</p>
+      <p>28, Op der Haart · Wemperhardt · 1er étage au-dessus du Shopping Center Massen</p>
+      <p class="pied-contact"><a href="tel:+35220331597"><span class="tel">+352 20 33 15 97</span></a><a href="mailto:pole.sante.w@gmail.com">pole.sante.w@gmail.com</a></p>
     </div>
     <nav aria-label="Sommaire">
-      <p class="pied-titre">Sommaire</p>
-      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/le-pole" data-libelle="Le pôle" aria-current="page">Le pôle</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous et accès">Rendez-vous et accès</a></li></ul>
+      <ul class="pied-liens"><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/le-pole" data-libelle="Le pôle" aria-current="page">Le pôle</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous et accès">Rendez-vous et accès</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=28%20Op%20der%20Haart%20Wemperhardt%20Luxembourg" target="_blank" rel="noopener">Itinéraire <span class="visuellement-cache">(s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
     </nav>
-    <div>
-      <p class="pied-titre">Pratique</p>
-      <ul>
-        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
-        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=28%20Op%20der%20Haart%20Wemperhardt%20Luxembourg" target="_blank" rel="noopener">Itinéraire <span class="visuellement-cache">(s&#39;ouvre dans un nouvel onglet)</span></a></li>
-      </ul>
-    </div>
   </div>
   <div class="conteneur pied-bas">
+    <p><strong>Urgences : 112</strong><span class="pied-sep" aria-hidden="true"> · </span><br class="pied-br">Du lundi au vendredi, 8 h 30 – 18 h</p>
     <p>Mentions légales · à compléter<span class="pied-sep" aria-hidden="true"> · </span><br class="pied-br">Politique de confidentialité · à compléter</p>
     <p>Maquette de présentation : formulaires simulés, rien n&#39;est envoyé.</p>
   </div>

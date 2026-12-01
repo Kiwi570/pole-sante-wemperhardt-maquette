@@ -1,7 +1,7 @@
 /* Pôle Santé Wemperhardt : effets propres au client. Le socle gère l'ouverture, le voile, l'en-tête, le menu,
    les mesures et la bibliothèque d'effets (lignes, cascade, rideau, parallaxe, zoom, trace, mots géants, plein écran…).
    Effets du plan (data-effet) : coeur-trace, arche, orientation, mosaique, chemin, numero, medaillon, aiguillage, journee. */
-import { demarrer, versObjet, boucle, rafraichir } from './socle/index.js?v=1';
+import { demarrer, versObjet, boucle, rafraichir, aller } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -129,6 +129,8 @@ function effetsDefilement() {
   if ($('.medaillon')) gsap.fromTo('.medaillon', { y: 0, rotate: 0 }, { y: 36, rotate: -3, ease: 'none', scrollTrigger: { trigger: '.pole-tete', start: 'top top', end: 'bottom top', scrub: 0.5 } });
   /* aiguillage : le panneau de réponse arrive avec la section. */
   if ($('.aiguillage')) gsap.fromTo('.aiguillage', { y: 50 }, { y: 0, ease: 'none', scrollTrigger: { trigger: '.qui', start: 'top bottom', end: 'top 25%', scrub: 0.5 } });
+  /* visages : les visages de la fin de page glissent chacun à sa vitesse. */
+  $$('.appel-visage').forEach((v, i) => gsap.fromTo(v, { yPercent: [10, -6, 14, -10, 6, -14][i % 6] }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '.appel', start: 'top bottom', end: 'center center', scrub: 0.5 } }));
   /* journee : la plage d'ouverture se trace et l'aiguille rejoint l'heure de Wemperhardt. */
   const aiguille = $('[data-journee-aiguille]');
   if (aiguille) {
@@ -140,25 +142,64 @@ function effetsDefilement() {
   }
 }
 
-/* ---------- Orientation de l'accueil : les besoins allument les bons portraits ---------- */
+/* ---------- Orientation de l'accueil : les besoins font passer les bons portraits devant ---------- */
+/* Déplacement en douceur (FLIP) : on mesure, on réordonne, puis chaque carte glisse de son ancienne place à la nouvelle. */
+function glisserVersOrdre(liste, cartes, ordre) {
+  const avant = new Map(cartes.map((c) => [c, c.getBoundingClientRect()]));
+  ordre.forEach((c) => liste.appendChild(c));
+  if (!gsap) return;
+  cartes.forEach((c) => {
+    const a = avant.get(c), b = c.getBoundingClientRect();
+    const dx = a.left - b.left, dy = a.top - b.top;
+    if (Math.abs(dx) > 1 || Math.abs(dy) > 1) gsap.fromTo(c, { x: dx, y: dy }, { x: 0, y: 0, duration: 0.6, ease: 'power3.inOut', overwrite: true });
+  });
+}
+
 function orientation() {
   const o = $('[data-orientation]');
   if (!o) return;
-  const boutons = $$('[data-besoin]', o), cartes = $$('.portrait', o), compte = $('[data-orientation-compte]', o);
+  const boutons = $$('[data-besoin]', o), liste = $('[data-portraits]', o), compte = $('[data-orientation-compte]', o), barre = $('[data-besoins-barre]', o);
+  const cartes = $$('.portrait', o);
+  const initial = [...cartes];
   const guillemets = (s) => s.replace(/« /g, `«${NB}`).replace(/ »/g, `${NB}»`);
   boutons.forEach((b) => b.addEventListener('click', () => {
     const k = b.dataset.besoin;
     boutons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    let n = 0;
-    cartes.forEach((c) => {
-      const ok = k === 'tous' || c.dataset.besoins.split(' ').includes(k);
-      c.classList.toggle('allume', ok && k !== 'tous');
-      if (ok) n++;
-    });
+    const garde = (c) => k === 'tous' || c.dataset.besoins.split(' ').includes(k);
+    const choisies = initial.filter(garde);
+    cartes.forEach((c) => c.classList.toggle('allume', garde(c) && k !== 'tous'));
     o.classList.toggle('filtre-actif', k !== 'tous');
-    compte.textContent = guillemets(k === 'tous' ? remplir(o.dataset.compteTous, { n: cartes.length }) : remplir(o.dataset.compteBesoin, { n, besoin: b.textContent.trim() }));
-    if (gsap && k !== 'tous') gsap.fromTo($$('.allume .portrait-media', o), { y: 0 }, { y: -10, duration: 0.22, yoyo: true, repeat: 1, ease: 'power2.out', stagger: 0.05 });
+    compte.textContent = guillemets(k === 'tous' ? remplir(o.dataset.compteTous, { n: cartes.length }) : remplir(o.dataset.compteBesoin, { n: choisies.length, besoin: b.textContent.trim() }));
+    glisserVersOrdre(liste, cartes, k === 'tous' ? initial : [...choisies, ...initial.filter((c) => !garde(c))]);
+    b.scrollIntoView({ block: 'nearest', inline: 'center' });
+    /* La réponse reste sous les yeux : la grille remonte juste sous la barre des besoins. */
+    const haut = liste.getBoundingClientRect().top, bas = barre ? barre.getBoundingClientRect().bottom : 0;
+    if (haut > innerHeight * 0.55 || haut < bas) aller(window.scrollY + haut - bas - 16);
   }));
+  if (barre && 'IntersectionObserver' in window) {
+    const repere = document.createElement('span');
+    repere.setAttribute('aria-hidden', 'true');
+    barre.before(repere);
+    new IntersectionObserver(([e]) => barre.classList.toggle('est-collee', !e.isIntersecting && e.boundingClientRect.top < 0), { rootMargin: '-90px 0px 0px 0px' }).observe(repere);
+  }
+}
+
+/* ---------- Portraits qui se retournent : les contacts au dos ---------- */
+function portraits() {
+  $$('.portrait-retourner').forEach((btn) => {
+    const carte = btn.closest('.portrait'), dos = $('.face--dos', carte);
+    const basculer = (ouvert) => {
+      carte.classList.toggle('retourne', ouvert);
+      btn.setAttribute('aria-expanded', String(ouvert));
+      if (dos) dos.inert = !ouvert;
+    };
+    btn.addEventListener('click', () => {
+      const ouvert = !carte.classList.contains('retourne');
+      if (ouvert) $$('.portrait.retourne').forEach((x) => { if (x !== carte) { x.classList.remove('retourne'); const b2 = $('.portrait-retourner', x); b2 && b2.setAttribute('aria-expanded', 'false'); const d2 = $('.face--dos', x); if (d2) d2.inert = true; } });
+      basculer(ouvert);
+    });
+    carte.addEventListener('keydown', (e) => { if (e.key === 'Escape' && carte.classList.contains('retourne')) { basculer(false); btn.focus(); } });
+  });
 }
 
 /* ---------- Annuaire : domaines et recherche (accents, majuscules et pluriels ignorés) ---------- */
@@ -200,6 +241,9 @@ function aiguillage() {
   const liste = $('[data-qui-liste]');
   if (!liste) return;
   const boutons = $$('[data-pro]', liste), cartes = $$('[data-carte-pro]'), vide = $('[data-aiguillage-vide]'), choixRappel = $('#r-pro');
+  const panneau = $('[data-aiguillage]'), place = panneau && panneau.parentElement, suivant = panneau && panneau.nextElementSibling;
+  const telephone = window.matchMedia('(max-width: 760px)');
+  telephone.addEventListener('change', () => { if (!telephone.matches && panneau && panneau.parentElement !== place) { place.insertBefore(panneau, suivant); rafraichir(); } });
   function choisir(slug, animer = true) {
     const carte = cartes.find((c) => c.dataset.cartePro === slug);
     if (!carte) return;
@@ -207,6 +251,9 @@ function aiguillage() {
     cartes.forEach((c) => { c.hidden = c !== carte; });
     if (vide) vide.hidden = true;
     if (choixRappel) choixRappel.value = slug;
+    /* Téléphone : la réponse s'ouvre sous le nom touché ; ordinateur : elle reste à côté de la liste. */
+    const bouton = boutons.find((b) => b.dataset.pro === slug);
+    if (telephone.matches && bouton) { bouton.after(panneau); if (animer) requestAnimationFrame(() => panneau.scrollIntoView({ block: 'nearest', behavior: 'smooth' })); }
     rafraichir();
     if (animer && gsap) gsap.fromTo(carte, { opacity: 0, x: 24 }, { opacity: 1, x: 0, duration: 0.45, ease: 'power3.out' });
   }
@@ -221,6 +268,7 @@ demarrer({
     majStatut();
     setInterval(majStatut, 60000);
     orientation();
+    portraits();
     annuaire();
     aiguillage();
     effetsDefilement();

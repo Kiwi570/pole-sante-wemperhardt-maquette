@@ -90,6 +90,52 @@
    ],
    "grilleDispenses": {},
    "notes": "pages construites pendant l attente des images"
+  },
+  {
+   "version": 2,
+   "skill": "v11.1",
+   "perimetre": [
+    "accueil",
+    "professionnels",
+    "le-pole",
+    "rendez-vous",
+    "404"
+   ],
+   "etapes": [
+    {
+     "etape": "audit UX et design de la v1 (document)",
+     "budget": 0,
+     "debut": "2026-12-01T18:55:00+01:00",
+     "fin": "2026-12-01T19:30:00+01:00"
+    },
+    {
+     "etape": "v2 : corrections du plan d audit",
+     "budget": 120,
+     "debut": "2026-12-01T19:35:49+01:00",
+     "fin": "2026-12-01T19:58:00+01:00"
+    },
+    {
+     "etape": "audit standard, passe des formats et corrections",
+     "budget": 25,
+     "debut": "2026-12-01T19:58:00+01:00",
+     "fin": "2026-12-01T20:06:14+01:00"
+    }
+   ],
+   "attentes": [],
+   "allersRetours": 1,
+   "modules": [],
+   "audit": {
+    "niveau": "standard puis passe des formats (complet : mesures et premier écran)",
+    "echecsPremierPassage": 9,
+    "relances": 2,
+    "corrections": [
+     "métiers des portraits sans capitales et colonnes adaptées",
+     "mosaïque assez grande pour être touchée sur téléphone à l horizontale"
+    ]
+   },
+   "effetsRetires": [],
+   "grilleDispenses": {},
+   "notes": "v2 tirée du document Audit UX et design"
   }
  ]
 }

@@ -1,6 +1,24 @@
 {
   "siteActuel": "www.polesantewemperhardt.lu",
-  "pagesTypes": ["/", "/professionnels", "/le-pole", "/rendez-vous"],
-  "effets": ["coeur-trace", "arche", "orientation", "mosaique", "chemin", "numero", "medaillon", "aiguillage", "journee"],
-  "grille": { "dispenses": {} }
+  "pagesTypes": [
+    "/",
+    "/professionnels",
+    "/le-pole",
+    "/rendez-vous"
+  ],
+  "effets": [
+    "coeur-trace",
+    "arche",
+    "orientation",
+    "mosaique",
+    "chemin",
+    "numero",
+    "medaillon",
+    "aiguillage",
+    "journee",
+    "visages"
+  ],
+  "grille": {
+    "dispenses": {}
+  }
 }

@@ -13,7 +13,8 @@
   ],
   "secretariat": true,
   "image": "evangelia-gkiougki",
-  "cadrage": "50% 30%"
+  "cadrage": "50% 30%",
+  "rang": 5
  },
  {
   "slug": "danute-paulauskaite",
@@ -28,7 +29,8 @@
   "tel": "+352 621 794 611",
   "image": "danute-paulauskaite",
   "cadrage": "58% 35%",
-  "telLien": "+352621794611"
+  "telLien": "+352621794611",
+  "rang": 1
  },
  {
   "slug": "virgile-halbardier",
@@ -44,7 +46,8 @@
   "doctena": "https://www.doctena.lu/fr/specialite/kinesitherapeute/virgile-halbardier-2155728#26405",
   "image": "virgile-halbardier",
   "cadrage": "51% 32%",
-  "telLien": "+352661470869"
+  "telLien": "+352661470869",
+  "rang": 0
  },
  {
   "slug": "celine-baltaci",
@@ -60,7 +63,8 @@
   "doctena": "https://www.doctena.lu/fr/specialite/psychologue-clinicien/celine-baltaci-1889417#24310",
   "image": "celine-baltaci",
   "cadrage": "54% 32%",
-  "telLien": "+352661465347"
+  "telLien": "+352661465347",
+  "rang": 2
  },
  {
   "slug": "thierry-paquay",
@@ -75,7 +79,8 @@
   "tel": "+352 661 189 407",
   "image": "thierry-paquay",
   "cadrage": "48% 30%",
-  "telLien": "+352661189407"
+  "telLien": "+352661189407",
+  "rang": 4
  },
  {
   "slug": "nadia-bastos",
@@ -90,7 +95,8 @@
   "tel": "+352 691 339 272",
   "image": "nadia-bastos",
   "cadrage": "57% 32%",
-  "telLien": "+352691339272"
+  "telLien": "+352691339272",
+  "rang": 3
  },
  {
   "slug": "enaelle-graff",
@@ -106,7 +112,8 @@
   "tel": "+32 475 29 75 71",
   "image": "enaelle-graff",
   "cadrage": "52% 35%",
-  "telLien": "+32475297571"
+  "telLien": "+32475297571",
+  "rang": 7
  },
  {
   "slug": "daria-bojanic",
@@ -121,7 +128,8 @@
   "tel": "+352 621 408 267",
   "image": "daria-bojanic",
   "cadrage": "59% 30%",
-  "telLien": "+352621408267"
+  "telLien": "+352621408267",
+  "rang": 6
  },
  {
   "slug": "benedicte-devillers",
@@ -136,7 +144,8 @@
   "tel": "+352 621 520 878",
   "image": "benedicte-devillers",
   "cadrage": "48% 38%",
-  "telLien": "+352621520878"
+  "telLien": "+352621520878",
+  "rang": 9
  },
  {
   "slug": "brithany-lormiez",
@@ -152,7 +161,8 @@
   "doctena": "https://www.doctena.lu/fr/specialite/dieteticien/brithany-lormiez-1960269#24697",
   "image": "brithany-lormiez",
   "cadrage": "53% 33%",
-  "telLien": "+32491256598"
+  "telLien": "+32491256598",
+  "rang": 8
  },
  {
   "slug": "alina-kholchenko",
@@ -169,7 +179,8 @@
   "secretariat": true,
   "doctena": "https://www.doctena.lu/fr/specialite/psychologue/alina-kholchenko-2099388#25674",
   "image": "alina-kholchenko",
-  "cadrage": "57% 25%"
+  "cadrage": "57% 25%",
+  "rang": 11
  },
  {
   "slug": "sarah-ramos",
@@ -185,6 +196,7 @@
   "doctena": "https://www.doctena.lu/fr/specialite/psychologue/sarah-ramos-2118826#26054",
   "image": "sarah-ramos",
   "cadrage": "47% 30%",
-  "telLien": "+352691540088"
+  "telLien": "+352691540088",
+  "rang": 10
  }
 ]

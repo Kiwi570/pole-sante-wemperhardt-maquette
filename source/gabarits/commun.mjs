@@ -19,33 +19,69 @@ export function statut(c, { classe = '', attrs = '' } = {}) {
 /* Numéro de téléphone insécable. */
 export const tel = (numero) => html`<span class="tel">${numero}</span>`;
 
-/* Appel final ardoise, en fin de chaque page : emblème qui se trace, secrétariat, urgences. */
-export function appelFinal(c, { id = 'appel', lienPro = true } = {}) {
-  return html`<section class="appel" id="${id}">
-  <div class="conteneur appel-grille">
-    <div class="appel-embleme" data-effet="coeur-trace">${embleme({ classe: 'embleme--appel' })}</div>
-    <div class="appel-texte">
-      <p class="surtitre surtitre--clair">${c.t('commun.fin.surtitre')}</p>
-      <h2 class="appel-titre" data-anime="lignes">${c.t('commun.fin.titre1')} <em>${c.t('commun.fin.titre2')}</em></h2>
-      <p class="appel-chapo">${c.t('commun.fin.texte')}</p>
+/* Fin de page ardoise, différente selon la page :
+   - 'secretariat' (accueil) : le secrétariat, le numéro et les urgences ;
+   - 'venir' (Professionnels) : l'adresse, l'itinéraire et le plan d'accès ;
+   - 'trouver' (Le pôle) : une rangée de visages et l'annuaire. */
+export function appelFinal(c, { id = 'appel', type = 'secretariat' } = {}) {
+  const tete = (cle) => html`<p class="surtitre surtitre--clair">${c.t(cle + '.surtitre')}</p>
+      <h2 class="appel-titre" data-anime="lignes">${c.t(cle + '.titre1')} <em>${c.t(cle + '.titre2')}</em></h2>
+      <p class="appel-chapo">${c.t(cle + '.texte')}</p>`;
+  const urgence = html`<p class="appel-urgence"><span class="appel-112" aria-hidden="true">112</span>${c.t('commun.fin.urgence')}</p>`;
+  let visuel, texte;
+  if (type === 'venir') {
+    visuel = html`<div class="appel-embleme" data-effet="coeur-trace">${embleme({ classe: 'embleme--appel' })}</div>`;
+    texte = html`${tete('commun.finVenir')}
+      <p class="appel-actions">
+        <a class="bouton bouton--clair" href="${c.site.contact.itineraire}" target="_blank" rel="noopener" data-survol="magnetique">${c.t('commun.itineraire')} <span class="visuellement-cache">(${c.t('commun.nouvelOnglet')})</span></a>
+        ${c.lien('rendez-vous', { ancre: 'acces', classe: 'bouton bouton--contour-clair', texte: c.t('commun.finVenir.acces') })}
+      </p>${urgence}`;
+  } else if (type === 'trouver') {
+    const visages = [...c.donnees.professionnels].sort((x, y) => x.rang - y.rang).slice(0, 6);
+    visuel = html`<div class="appel-visages" data-effet="visages" aria-hidden="true">${visages.map((p, i) => html`<span class="appel-visage" style="--i:${i}">${c.media({ nom: p.image, alt: '', cadrage: p.cadrage, classe: 'appel-visage-media', sizes: '120px' })}</span>`)}</div>`;
+    texte = html`${tete('commun.finTrouver')}
+      <p class="appel-actions">
+        ${c.lien('professionnels', { classe: 'bouton bouton--clair', texte: c.t('commun.finTrouver.action'), attrs: 'data-survol="magnetique"' })}
+        <a class="bouton bouton--contour-clair" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appelerSecretariat')}</a>
+      </p>${urgence}`;
+  } else {
+    visuel = html`<div class="appel-embleme" data-effet="coeur-trace">${embleme({ classe: 'embleme--appel' })}</div>`;
+    texte = html`${tete('commun.fin')}
       <p class="appel-actions">
         <a class="bouton bouton--clair" href="tel:${c.site.contact.telephoneLien}" data-survol="magnetique">${c.t('commun.appeler')} ${tel(c.site.contact.telephone)}</a>
-        ${lienPro ? c.lien('professionnels', { classe: 'bouton bouton--contour-clair', texte: c.t('commun.fin.professionnels') }) : c.lien('rendez-vous', { ancre: 'rappel', classe: 'bouton bouton--contour-clair', texte: c.t('rdv.rappel.envoyer') })}
+        ${c.lien('professionnels', { classe: 'bouton bouton--contour-clair', texte: c.t('commun.fin.professionnels') })}
       </p>
-      ${statut(c, { classe: 'statut--clair' })}
-      <p class="appel-urgence"><span class="appel-112" aria-hidden="true">112</span>${c.t('commun.fin.urgence')}</p>
-    </div>
+      ${statut(c, { classe: 'statut--clair' })}${urgence}`;
+  }
+  return html`<section class="appel appel--${type}" id="${id}">
+  <div class="conteneur appel-grille">
+    ${visuel}
+    <div class="appel-texte">${texte}</div>
   </div>
 </section>`;
 }
 
-/* Carte d'un professionnel (accueil : orientation ; rendez-vous : aiguillage). */
+/* Moyens de prendre rendez-vous : deux boutons de même forme (Appeler, Réserver sur Doctena). */
 export function moyens(c, p, { court = false } = {}) {
   const liens = [];
-  if (p.secretariat) liens.push(html`<a class="moyen" href="tel:${c.site.contact.telephoneLien}"><span class="moyen-pic" aria-hidden="true">☏</span>${c.t('commun.viaSecretariat')}</a>`);
-  if (p.tel) liens.push(html`<a class="moyen" href="tel:${p.telLien}" aria-label="${c.s('commun.appelerPro', { nom: p.nom })} : ${p.tel}"><span class="moyen-pic" aria-hidden="true">☏</span>${tel(p.tel)}</a>`);
-  if (p.doctena) liens.push(html`<a class="moyen moyen--ligne" href="${p.doctena}" target="_blank" rel="noopener" aria-label="${c.s('commun.enLigneLong')}, ${p.nom} (${c.s('commun.nouvelOnglet')})"><span class="moyen-pic" aria-hidden="true">↗</span>${court ? c.t('commun.enLigne') : c.t('commun.enLigneLong')}</a>`);
+  if (p.secretariat) liens.push(html`<a class="moyen" href="tel:${c.site.contact.telephoneLien}" aria-label="${c.s('commun.appelerSecretariat')} : ${c.site.contact.telephone}"><span class="moyen-pic" aria-hidden="true">☏</span>${court ? c.t('commun.secretariat') : c.t('commun.appelerSecretariat')}</a>`);
+  if (p.tel) liens.push(html`<a class="moyen" href="tel:${p.telLien}" aria-label="${c.s('commun.appelerPro', { nom: p.nom })} : ${p.tel}"><span class="moyen-pic" aria-hidden="true">☏</span>${court ? c.t('commun.appelerCourt') : tel(p.tel)}</a>`);
+  if (p.doctena) liens.push(html`<a class="moyen moyen--ligne" href="${p.doctena}" target="_blank" rel="noopener" aria-label="${c.s('commun.doctena')}, ${p.nom} (${c.s('commun.nouvelOnglet')})"><span class="moyen-pic" aria-hidden="true">↗</span>${court ? c.t('commun.doctenaCourt') : c.t('commun.doctena')}</a>`);
   return liens;
+}
+
+/* Pictogrammes dessinés dans le trait du logo (traits épais et arrondis), tracés au défilement. */
+const PICTOS = {
+  rdv: '<rect x="10" y="14" width="44" height="40" rx="8"/><path d="M10 26 H54 M22 8 V18 M42 8 V18 M24 40 l6 6 l12 -12"/>',
+  domicile: '<path d="M10 30 L32 12 L54 30 M16 26 V54 H48 V26"/><path d="M27 54 V40 H37 V54"/>',
+  secretariat: '<path d="M20 12 h8 l4 12 l-6 5 c4 8 10 14 18 18 l5 -6 l12 4 v8 c0 4 -3 7 -7 7 C30 60 10 40 10 19 c0 -4 3 -7 7 -7 z"/>',
+  metiers: '<circle cx="22" cy="22" r="8"/><circle cx="44" cy="22" r="8"/><path d="M8 52 c0 -10 6 -16 14 -16 s14 6 14 16 M30 52 c0 -10 6 -16 14 -16 s14 6 14 16"/>',
+  ascenseur: '<rect x="14" y="8" width="36" height="48" rx="8"/><path d="M24 28 l8 -8 l8 8 M24 38 l8 8 l8 -8"/>',
+  escalier: '<path d="M8 54 H20 V42 H32 V30 H44 V18 H56"/>',
+  parking: '<rect x="10" y="10" width="44" height="44" rx="12"/><path d="M26 44 V20 H35 a8 8 0 0 1 0 16 H26"/>',
+};
+export function picto(nom, { classe = '' } = {}) {
+  return html`<svg class="picto-svg ${classe}" viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${brut(PICTOS[nom] || '')}</svg>`;
 }
 
 function tete(c) {
@@ -135,27 +171,15 @@ function pied(c) {
   <div class="conteneur pied-grille">
     <div class="pied-marque">
       <p class="pied-logo"><img src="/assets/images/logo.svg" alt="" width="48" height="48"><span><b>${c.t('commun.nomCourt')}</b> ${c.t('commun.lieuCourt')}</span></p>
-      <p>${c.site.contact.adresse}<br>${c.site.contact.adresseDetail}</p>
-      <p><a href="tel:${c.site.contact.telephoneLien}">${tel(c.site.contact.telephone)}</a><br><a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p>
-    </div>
-    <div>
-      <p class="pied-titre">${c.t('commun.secretariat')}</p>
-      <p>${c.t('commun.horairesCourts')}<br>${c.t('commun.surRdv')}</p>
-      <p class="pied-urgence">${c.t('commun.urgences')}</p>
+      <p>${c.site.contact.adresse} · ${c.site.contact.adresseDetail}</p>
+      <p class="pied-contact"><a href="tel:${c.site.contact.telephoneLien}">${tel(c.site.contact.telephone)}</a><a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p>
     </div>
     <nav aria-label="${c.s('commun.sommaire')}">
-      <p class="pied-titre">${c.t('commun.sommaire')}</p>
-      <ul>${navigation(c).map((k) => html`<li>${c.lien(k)}</li>`)}</ul>
+      <ul class="pied-liens">${navigation(c).map((k) => html`<li>${c.lien(k)}</li>`)}<li><a href="${c.site.contact.itineraire}" target="_blank" rel="noopener">${c.t('commun.itineraire')} <span class="visuellement-cache">(${c.t('commun.nouvelOnglet')})</span></a></li><li><a href="#haut" data-sans-transition>${c.t('commun.retourHaut')}</a></li></ul>
     </nav>
-    <div>
-      <p class="pied-titre">${c.t('commun.confort')}</p>
-      <ul>
-        <li><a href="#haut" data-sans-transition>${c.t('commun.retourHaut')}</a></li>
-        <li><a href="${c.site.contact.itineraire}" target="_blank" rel="noopener">${c.t('commun.itineraire')} <span class="visuellement-cache">(${c.t('commun.nouvelOnglet')})</span></a></li>
-      </ul>
-    </div>
   </div>
   <div class="conteneur pied-bas">
+    <p><strong>${c.t('commun.urgenceCourte')}</strong><span class="pied-sep" aria-hidden="true"> · </span><br class="pied-br">${c.t('commun.horairesCourts')}</p>
     <p>${c.t('commun.mentions')} · ${c.t('commun.aCompleter')}<span class="pied-sep" aria-hidden="true"> · </span><br class="pied-br">${c.t('commun.confidentialite')} · ${c.t('commun.aCompleter')}</p>
     <p>${c.t('commun.maquette')}</p>
   </div>

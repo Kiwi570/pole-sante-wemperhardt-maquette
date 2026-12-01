@@ -48,7 +48,26 @@
       "texte": "Michèle Heusdens vous oriente vers le bon professionnel et prend les rendez-vous de la pédiatre et de la psychologue pour enfants.",
       "professionnels": "Trouver un professionnel",
       "urgence": "En cas d'urgence, appelez le 112."
-    }
+    },
+    "appelerCourt": "Appeler",
+    "doctena": "Réserver sur Doctena",
+    "doctenaCourt": "Doctena",
+    "appelerSecretariat": "Appeler le secrétariat",
+    "finVenir": {
+      "surtitre": "Venir au pôle",
+      "titre1": "28, Op der Haart,",
+      "titre2": "au 1er étage.",
+      "texte": "Entrée distincte à côté de la station-service Aral, ascenseur extérieur, parking gratuit à chaque entrée de la galerie du Shopping Center Massen.",
+      "acces": "Plan d'accès et horaires"
+    },
+    "finTrouver": {
+      "surtitre": "Professionnels",
+      "titre1": "Le bon professionnel,",
+      "titre2": "en deux gestes.",
+      "texte": "Choisissez un domaine ou cherchez un nom : chaque fiche donne la bonne façon de prendre rendez-vous.",
+      "action": "Voir les professionnels"
+    },
+    "urgenceCourte": "Urgences : 112"
   },
   "pages": {
     "404": {
@@ -111,7 +130,13 @@
       "groupe": "Ce qui vous amène",
       "compteTous": "{n} professionnels au 1er étage",
       "compte": "{n} pour « {besoin} »",
-      "note": "Orientation indicative, par métier : elle ne remplace pas l'avis d'un professionnel."
+      "note": "Orientation indicative, par métier : elle ne remplace pas l'avis d'un professionnel.",
+      "retourner": "Comment joindre {nom}",
+      "indice": "Touchez un visage pour le retourner",
+      "indiceSouris": "Cliquez sur un visage pour le retourner",
+      "fiche": "Voir la fiche",
+      "ficheContacts": "Fiche et contacts",
+      "tous": "Voir l'annuaire complet"
     },
     "rdv": {
       "surtitre": "Prendre rendez-vous",
@@ -155,7 +180,8 @@
       "e3texte": "Par l'ascenseur extérieur, accessible en fauteuil roulant, ou par l'escalier.",
       "e4titre": "Bienvenue au pôle",
       "e4texte": "Le laboratoire d'analyses Ketterthill est à la même entrée.",
-      "lien": "Plan d'accès et horaires"
+      "lien": "Plan d'accès et horaires",
+      "itineraire": "Itinéraire"
     }
   },
   "professionnels": {
@@ -185,7 +211,8 @@
     },
     "faq": {
       "surtitre": "Questions pratiques",
-      "titre": "Avant de venir"
+      "titre": "Avant de venir",
+      "plan": "Le plan d'accès"
     }
   },
   "pole": {
@@ -251,7 +278,11 @@
       "numeroLibelle": "Appeler le secrétariat au +352 20 33 15 97",
       "texte": "Michèle Heusdens répond du lundi au vendredi, de 8 h 30 à 18 h, et vous oriente vers le bon professionnel.",
       "legende": "Michèle Heusdens, secrétaire médicale",
-      "alt": "Michèle Heusdens, secrétaire médicale, à son bureau"
+      "alt": "Michèle Heusdens, secrétaire médicale, à son bureau",
+      "raccourcis": "Autres façons",
+      "lienQui": "Qui appeler ?",
+      "lienRappel": "Être rappelé",
+      "lienAcces": "Venir au pôle"
     },
     "qui": {
       "surtitre": "Qui appeler ?",

@@ -2,7 +2,7 @@
    « Qui appeler ? » (préréglé par ?pro=), demande de rappel simulée, horaires avec la journée du secrétariat
    et l'heure de Wemperhardt, accès, appel final. */
 import { html } from '../../outils/gabarit.mjs';
-import { statut, tel, appelFinal, moyens } from '../gabarits/commun.mjs';
+import { statut, tel, moyens } from '../gabarits/commun.mjs';
 
 export const page = { cle: 'rendez-vous', fichier: 'rendez-vous', imagePartage: 'secretariat-800.webp' };
 
@@ -18,6 +18,11 @@ export default (c) => {
       <a class="numero" href="tel:${c.site.contact.telephoneLien}" data-action-principale data-numero data-effet="numero" aria-label="${c.s('rdv.tete.numeroLibelle')}">${[...numero].map((ch) => ch === ' ' ? html`<span class="numero-espace"> </span>` : html`<span class="numero-chiffre">${ch}</span>`)}</a>
       <p class="chapo masque-ecran-bas" data-anime="gsap">${c.t('rdv.tete.texte')}</p>
       ${statut(c, { classe: 'hero-statut', attrs: 'data-info-cle data-anime="gsap"' })}
+      <nav class="raccourcis" aria-label="${c.s('rdv.tete.raccourcis')}" data-anime="gsap">
+        <a class="raccourci" href="#qui-appeler">${c.t('rdv.tete.lienQui')}</a>
+        <a class="raccourci" href="#rappel">${c.t('rdv.tete.lienRappel')}</a>
+        <a class="raccourci" href="#acces">${c.t('rdv.tete.lienAcces')}</a>
+      </nav>
     </div>
     <div class="rdv-tete-visuel">
       ${c.media({ nom: 'secretariat', alt: c.s('rdv.tete.alt'), cadrage: '55% 30%', priorite: true, classe: 'rdv-tete-media', sizes: '(max-width: 760px) 70vw, 34vw', attrs: 'data-iris-centre data-fx="parallaxe" data-fx-force="6"', legende: c.t('rdv.tete.legende') })}
@@ -134,6 +139,5 @@ export default (c) => {
   </div>
 </section>
 
-${appelFinal(c)}
 `;
 };

@@ -1,16 +1,13 @@
 /* Le pôle : ouverture plein cadre (mur sauge) avec la photo de l'entrée en médaillon, fonctionnement en quatre cartes,
    laboratoire à la même entrée, accessibilité (pictogrammes qui se tracent), « Votre santé, notre priorité »,
    l'équipe qui s'ouvre en plein écran, appel final. */
-import { html, brut } from '../../outils/gabarit.mjs';
-import { appelFinal } from '../gabarits/commun.mjs';
+import { html } from '../../outils/gabarit.mjs';
+import { appelFinal, picto } from '../gabarits/commun.mjs';
 
 export const page = { cle: 'le-pole', fichier: 'le-pole', imagePartage: 'entree-800.webp' };
 
-const PICTOS = {
-  a1: '<rect x="14" y="6" width="36" height="52" rx="4"/><path d="M24 26 l8 -8 l8 8 M24 38 l8 8 l8 -8"/>',
-  a2: '<path d="M6 56 H18 V44 H30 V32 H42 V20 H58"/>',
-  a3: '<rect x="8" y="8" width="48" height="48" rx="10"/><path d="M26 44 V20 H35 a8 8 0 0 1 0 16 H26"/>',
-};
+const ICONES_F = ['rdv', 'domicile', 'secretariat', 'metiers'];
+const ICONES_A = { a1: 'ascenseur', a2: 'escalier', a3: 'parking' };
 
 export default (c) => html`
 <section class="pole-tete" id="debut">
@@ -37,8 +34,8 @@ export default (c) => html`
       <p class="surtitre">${c.t('pole.fonctionnement.surtitre')}</p>
       <h2 class="titre-l" data-anime="lignes">${c.t('pole.fonctionnement.titre')}</h2>
     </div>
-    <ol class="cartes-4" data-anime="cascade">
-      ${[1, 2, 3, 4].map((n) => html`<li class="carte-f"><span class="carte-f-n" aria-hidden="true">0${n}</span><h3>${c.t(`pole.fonctionnement.c${n}titre`)}</h3><p>${c.t(`pole.fonctionnement.c${n}texte`)}</p></li>`)}
+    <ol class="cartes-4">
+      ${[1, 2, 3, 4].map((n) => html`<li class="carte-f"><span class="carte-f-tete" aria-hidden="true"><span class="carte-f-n">0${n}</span>${picto(ICONES_F[n - 1], { classe: 'carte-f-picto' })}</span><h3>${c.t(`pole.fonctionnement.c${n}titre`)}</h3><p>${c.t(`pole.fonctionnement.c${n}texte`)}</p></li>`)}
     </ol>
   </div>
 </section>
@@ -61,7 +58,7 @@ export default (c) => html`
       <h2 class="titre-l" data-anime="lignes">${c.t('pole.acces.titre')}</h2>
     </div>
     <ul class="pictos">
-      ${['a1', 'a2', 'a3'].map((k) => html`<li class="picto"><svg viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${brutSvg(PICTOS[k])}</svg><h3>${c.t(`pole.acces.${k}titre`)}</h3><p>${c.t(`pole.acces.${k}texte`)}</p></li>`)}
+      ${['a1', 'a2', 'a3'].map((k) => html`<li class="picto">${picto(ICONES_A[k])}<h3>${c.t(`pole.acces.${k}titre`)}</h3><p>${c.t(`pole.acces.${k}texte`)}</p></li>`)}
     </ul>
     <p class="centre">${c.lien('rendez-vous', { ancre: 'acces', classe: 'bouton bouton--contour', texte: c.t('pole.acces.lien') })}</p>
   </div>
@@ -78,6 +75,13 @@ export default (c) => html`
   </div>
 </section>
 
+<section class="equipe-mobile" id="equipe-photo">
+  <div class="conteneur">
+    <p class="equipe-mobile-mots" aria-hidden="true"><em>${c.t('pole.equipe.mot1')}</em> ${c.t('pole.equipe.mot2')}</p>
+    ${c.media({ nom: 'equipe-large', alt: c.s('pole.equipe.alt'), cadrage: '51% 50%', classe: 'equipe-mobile-media', sizes: '92vw', attrs: 'data-fx="zoom"', legende: c.t('pole.equipe.legende') })}
+  </div>
+</section>
+
 <section class="equipe-ecran" id="equipe" data-fx="plein-ecran">
   <h2 class="visuellement-cache">${c.t('pole.equipe.titre')}</h2>
   <div class="equipe-collant" data-collant>
@@ -88,7 +92,6 @@ export default (c) => html`
   </div>
 </section>
 
-${appelFinal(c)}
+${appelFinal(c, { type: 'trouver' })}
 `;
 
-function brutSvg(s) { return brut(s); }
